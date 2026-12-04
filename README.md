@@ -38,6 +38,8 @@ The executed results are stored in [`outputs/tables/model_evaluation.csv`](outpu
 
 The app uses relative paths, `requirements.txt`, cached loading and no secrets. The compressed saved joblib model is approximately 85 MB and is below GitHub's 100 MB per-file limit. The project is uploaded to the Shahad-owned GitHub repository; Streamlit Community Cloud publication remains intentionally pending. Keep `.venv/`, credentials and temporary model files excluded; the synthetic raw/processed data and compressed model are included so the application has its required local artifacts after cloning.
 
+The saved model was verified in the project environment with Python 3.13.16, scikit-learn 1.9.1 and joblib 1.6.0. The artifact does not store a standalone training-environment manifest, so these are the verified project runtime versions rather than metadata recovered from the pickle. Streamlit Community Cloud supports Python 3.13; select Python 3.13 in its advanced deployment settings so the pinned dependencies match the tested environment.
+
 ## AI coding assistance declaration
 
 AI coding assistance supported scaffolding, code review, debugging suggestions and documentation structure. The student reviewed and executed the code, inspected the real outputs, and remains responsible for all technical decisions. In accordance with the CDS4003 policy, AI-generated prose must not be submitted as the student's individual written assessment; the individual report and reflection must be written independently and honestly.
