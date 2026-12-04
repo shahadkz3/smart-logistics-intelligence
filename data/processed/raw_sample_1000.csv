@@ -1,0 +1,1001 @@
+delivery_id,dispatch_date,dispatch_hour,dispatch_minute,emirate,delivery_zone,hub_code,distance_km,traffic_level,weather_condition,vehicle_type,service_type,package_category,package_weight_kg,package_size,payment_method,planned_stops_before_delivery,driver_workload,driver_experience_months,driver_prior_avg_delivery_minutes,road_type,address_quality,building_access,promised_delivery_minutes,delivery_time_minutes
+DLV0038684,2025-05-17,12,29,Abu Dhabi,Urban,AUH-3,9.11,Light,Rain,Van,Standard,Household,3.56,Medium,Cash on Delivery,1,17,115.0,37.6,Local Roads,Verified,Moderate,46,55.5
+DLV0064940,2024-09-24,22,19,Sharjah,Suburban,SHJ-1,19.86,Moderate,Fog,Motorcycle,Express,Documents,0.2,Small,Cash on Delivery,1,10,23.0,38.8,Highway,Verified,Easy,50,83.0
+DLV0003955,2026-02-11,20,53,Abu Dhabi,Suburban,AUH-1,12.2,Moderate,Hot,Motorcycle,Standard,Household,5.92,Medium,Cash on Delivery,3,4,13.0,37.8,Highway,Partial,Easy,79,27.5
+DLV0120375,2024-07-09,10,51,Dubai,Suburban,DXB-1,24.55,Moderate,Rain,Electric Van,Standard,Clothing,4.81,Medium,Prepaid,1,5,41.0,39.3,Mixed,Verified,Moderate,82,122.3
+DLV0172862,2025-07-06,10,24,Abu Dhabi,Rural,AUH-1,44.76,Moderate,Clear,Van,Standard,Grocery,1.22,Small,Prepaid,5,9,2.0,28.0,Local Roads,Verified,Easy,136,119.0
+DLV0149304,2025-05-20,7,7,Abu Dhabi,Urban,AUH-1,10.4,Moderate,Hot,Car,Standard,Grocery,2.97,Medium,Card on Delivery,0,12,3.0,41.3,Local Roads,Verified,Easy,53,34.0
+DLV0111627,2025-09-07,7,17,Dubai,Suburban,DXB-3,18.78,Light,Hot,Electric Van,Express,Food,1.76,Medium,Prepaid,0,8,136.0,24.1,Highway,Verified,Moderate,45,19.9
+DLV0164554,2025-09-02,16,39,Dubai,Rural,DXB-3,14.81,Moderate,Hot,Van,Express,Food,2.02,Medium,Prepaid,1,9,65.0,41.2,Mixed,,Easy,49,39.3
+DLV0055780,2025-04-21,7,34,Fujairah,Urban,FUJ-1,6.81,Heavy,Clear,Van,Express,Clothing,1.89,Medium,Prepaid,0,12,97.0,31.7,Mixed,Partial,Easy,27,36.9
+DLV0141991,2026-02-30,7,34,Ras Al Khaimah,Suburban,RAK-1,15.52,Heavy,Hot,Van,Standard,Clothing,3.21,Medium,Prepaid,7,7,104.0,30.4,Local Roads,Verified,Easy,97,116.7
+DLV0176729,2024-01-09,14,30,Ras Al Khaimah,Urban,RAK-1,7.07,Moderate,,Car,Standard,Documents,0.39,Small,Cash on Delivery,0,6,91.0,44.5,Local Roads,Verified,Easy,42,22.3
+DLV0022050,2024-01-26,7,53,Fujairah,Urban,FUJ-1,10.49,Moderate,Hot,Motorcycle,Express,Food,1.02,Small,Prepaid,1,2,108.0,37.3,Mixed,Verified,Easy,21,50.5
+DLV0077432,2024-11-05,12,40,Dubai,Urban,DXB-3,10.2,Light,Clear,Motorcycle,Same Day,Grocery,0.58,Small,Prepaid,1,12,131.0,40.5,Mixed,Verified,Moderate,42,42.7 min
+DLV0111500,2025-03-12,8,40,Abu Dhabi,Suburban,AUH-3,13.6,Moderate,Clear,Motorcycle,Standard,Household,5.5,Medium,Prepaid,1,8,108.0,37.6,Highway,Verified,Difficult,63,60.0
+DLV0228765,2024-01-20,18,36,Dubai,Urban,DXB-2,8.18,Moderate,Clear,Car,Standard,Clothing,0.92,Small,Prepaid,5,17,78.0,20.7,Mixed,Verified,Difficult,76,67.1
+DLV0029676,2024-06-25,22,8,Dubai,Urban,DXB-3,-7.5,Moderate,Clear,Car,Express,Household,10.73,Large,Cash on Delivery,0,18,96.0,29.6,Mixed,Verified,Easy,47,73.1
+DLV0036727,2024-01-16,15,4,Sharjah,Suburban,SHJ-1,14.94,Moderate,Hot,Van,Express,Electronics,0.12,Small,Cash on Delivery,0,3,127.0,37.5,Mixed,Verified,Difficult,39,52.6
+DLV0075960,2025-04-10,9,30,Dubai,Suburban,DXB-2,14.96,Heavy,Clear,Motorcycle,Standard,Clothing,1.21,Small,Prepaid,4,12,129.0,42.5,Highway,Verified,Easy,93,70.5
+DLV0247466,2024-04-12,14,41,Ajman,Urban,AJM-1,8.38,Heavy,Clear,Van,Express,Grocery,2.18,Medium,Cash on Delivery,1,18,63.0,43.9,Highway,Verified,Difficult,45,62.9
+DLV0128857,2025-09-18,21,49,Ras Al Khaimah,Rural,RAK-3,17.1,Light,Rain,Car,Standard,Documents,0.2,Small,Prepaid,4,18,100.0,23.0,Local Roads,Verified,Moderate,104,96.3
+DLV0034525,2025-11-28,18,18,Sharjah,Urban,SHJ-3,11.4,Heavy,Dust,Motorcycle,Standard,Grocery,1.05,Small,Prepaid,7,11,135.0,39.0,Local Roads,Verified,Difficult,93,93.3
+DLV0114952,2025-10-03,13,0,Abu Dhabi,Urban,AUH-1,7.06,Light,Hot,Motorcycle,Same Day,Grocery,7.02,Large,Prepaid,4,6,52.0,28.3,Highway,Verified,Easy,75,58.9
+DLV0101079,2026-06-30,14,41,Ajman,Rural,AJM-2,28.33,Light,Fog,Van,Standard,Documents,0.31,Small,Prepaid,1,15,1.0,48.0,Local Roads,Verified,Moderate,102,109.6
+DLV0209307,2026-03-30,8,16,Abu Dhabi,Urban,AUH-2,1.15,Heavy,Rain,Motorcycle,Standard,Clothing,0.89,Small,Prepaid,2,5,55.0,39.3,Local Roads,Verified,Easy,46,38.3
+DLV0123692,2025-02-26,15,24,Abu Dhabi,Urban,AUH-2,12.91,Light,Clear,Van,Standard,Grocery,1.0,Small,Cash on Delivery,2,7,19.0,42.1,Local Roads,Verified,Difficult,63,62.8
+DLV0120450,2024-08-30,12,16,Dubai,Urban,DXB-2,4.45,Light,Rain,Motorcycle,Standard,Food,0.39,Small,Prepaid,1,1,15.0,35.7,Highway,Verified,Difficult,62,36.6
+DLV0098056,2026-07-08,13,39,Ras Al Khaimah,Urban,RAK-2,14.86,Heavy,Dust,Electric Van,Standard,Electronics,0.86,Small,Prepaid,3,4,42.0,31.2,Highway,Verified,Easy,87,79.5
+DLV0198905,2024-05-04,9,5,Abu Dhabi,Rural,AUH-1,28.82,Heavy,Clear,Van,Standard,Documents,0.12,Small,Cash on Delivery,2,8,142.0,36.9,Mixed,Verified,Moderate,99,124.7
+DLV0113369,2024-04-08,9,55,Abu Dhabi,Urban,AUH-2,14.54,Heavy,Clear,Car,Same Day,Food,0.64,Small,Cash on Delivery,3,16,91.0,36.3,Local Roads,Partial,Easy,80,95.6
+DLV0015502,2024-02-07,17,1,Fujairah,Urban,FUJ-3,6.51,Heavy,Clear,Car,Standard,Food,1.53,Medium,Prepaid,6,2,122.0,38.5,Mixed,Verified,Easy,86,67.9
+DLV0180180,2024-05-22,9,58,Dubai,Urban,DXB-2,12.57,Heavy,Clear,Motorcycle,Standard,Clothing,0.83,Small,Prepaid,7,8,144.0,34.0,Mixed,Verified,Difficult,91,104.0
+DLV0111014,2025-04-22,10,47,Sharjah,Urban,SHJ-2,10.06,Heavy,Hot,Van,Standard,Household,2.96,Medium,Prepaid,1,11,122.0,29.8,Mixed,Verified,Moderate,51,62.0
+DLV0208705,2024-11-14,7,24,Abu Dhabi,Suburban,AUH-2,24.0,Light,Clear,Motorcycle,Standard,Household,9.22,Large,Prepaid,0,2,25.0,26.5,Mixed,Partial,Moderate,83,55.5
+DLV0138105,2026-09-16,12,54,Abu Dhabi,Suburban,AUH-2,9.22,Light,Hot,Motorcycle,Express,Household,1.59,Medium,Card on Delivery,1,6,25.0,46.6,Local Roads,Verified,Easy,27,35.5
+DLV0155477,2025-01-25,17,25,Fujairah,Urban,FUJ-1,20.89,Heavy,Clear,Van,Same Day,Grocery,1.22,Small,Prepaid,5,4,39.0,25.0,Mixed,Verified,Easy,99,77.6
+DLV0060728,2026-03-26,14,16,Ras Al Khaimah,Suburban,RAK-2,8.04,Light,Clear,Motorcycle,Express,Household,4.85,Medium,Card on Delivery,1,14,39.0,35.3,Local Roads,Verified,Moderate,34,57.2
+DLV0175430,2024-06-25,18,14,Sharjah,Suburban,SHJ-1,32.69,Heavy,Clear,Motorcycle,Standard,Food,1.36,Small,Cash on Delivery,4,1,57.0,29.7,Local Roads,Verified,Difficult,112,137.9
+DLV0024992,2025-03-28,15,27,Sharjah,Suburban,SHJ-1,52.9,Moderate,Hot,Car,Standard,Food,1.82,Medium,Prepaid,5,3,115.0,33.9,Mixed,Verified,Easy,149,116.8
+DLV0121662,2025-04-17,8,5,Abu Dhabi,Urban,AUH-3,22.52,Moderate,Hot,Motorcycle,Standard,Electronics,1.45,Small,Prepaid,7,4,8.0,35.8,Mixed,Verified,Moderate,122,62.8
+DLV0042898,2024-02-21,8,36,Abu Dhabi,Urban,AUH-2,37.07,Light,Clear,Car,Express,Clothing,0.7,Small,Prepaid,2,2,82.0,31.9,Highway,Verified,Easy,100,41.0
+DLV0065708,2025-08-08,13,26,Abu Dhabi,Urban,AUH-1,6.36,Moderate,Clear,Van,Standard,Household,11.74,Large,Prepaid,3,9,112.0,28.4,Mixed,Verified,Easy,71,39.7
+DLV0024630,2025-09-10,16,2,Abu Dhabi,Urban,AUH-3,13.4,Moderate,Clear,Car,Standard,Grocery,2.94,Medium,Cash on Delivery,4,8,128.0,28.4,Mixed,Verified,Easy,87,55.3
+DLV0038490,2024-03-28,10,56,Sharjah,Suburban,SHJ-1,12.72,Moderate,Fog,Car,Same Day,Electronics,1.55,Medium,Prepaid,1,4,75.0,39.7,Mixed,Verified,Easy,59,48.7
+DLV0043701,2026-09-25,16,47,Abu Dhabi,Urban,AUH-2,33.3,Heavy,Clear,Car,Standard,Food,1.27,Small,Cash on Delivery,3,18,122.0,30.9,Highway,Verified,Easy,107,128.7
+DLV0081628,2026-07-13,13,32,Abu Dhabi,Suburban,AUH-2,25.93,Moderate,Clear,Van,Standard,Clothing,0.86,Small,Prepaid,4,6,85.0,29.0,Mixed,Verified,Easy,110,72.6
+DLV0103297,2024-09-23,17,6,Sharjah,Urban,SHJ-3,12.19,Heavy,Hot,Motorcycle,Standard,Grocery,0.89,Small,Prepaid,7,3,14.0,43.0,Local Roads,Verified,Easy,105,102.8
+DLV0120292,2025-10-29,19,49,Dubai,Urban,DXB-2,12.62,Heavy,Hot,Car,Standard,Food,1.58,Medium,Prepaid,3,2,134.0,31.6,Local Roads,Verified,Easy,73,85.8
+DLV0006125,2025-01-22,14,0,Abu Dhabi,Suburban,AUH-2,18.7,Heavy,Clear,Electric Van,Standard,Clothing,2.17,Medium,Prepaid,4,13,5.0,,Mixed,Verified,Moderate,108,105.9
+DLV0205284,2026-04-26,21,46,Abu Dhabi,Urban,AUH-3,10.86,Moderate,Hot,Motorcycle,Same Day,Food,1.13,Small,Prepaid,4,12,31.0,28.7,Mixed,Verified,Easy,87,60.6
+DLV0014439,2026-06-11,10,22,Dubai,Urban,DXB-3,1.99,Moderate,Hot,Van,Standard,Food,2.68,Medium,Prepaid,4,13,144.0,31.5,Local Roads,Verified,Easy,55,61.2
+DLV0112759,2024-11-06,12,43,Sharjah,Urban,SHJ-2,11.67,Light,Hot,Motorcycle,Express,Grocery,1.24,Small,Prepaid,1,18,42.0,42.7,Highway,Partial,Easy,43,45.3
+DLV0155038,2024-03-08,8,17,Sharjah,Urban,SHJ-1,2.0,Heavy,Clear,Van,Same Day,Food,1.31,Small,Prepaid,5,7,13.0,39.5,Local Roads,Verified,Easy,62,45.8
+DLV0163614,2025-11-25,22,17,Sharjah,Urban,SHJ-3,3.84,Light,Clear,Car,standard ,Clothing,0.32,Small,Prepaid,4,13,97.0,22.6,Mixed,Verified,Difficult,59,47.7
+DLV0168089,2025-07-02,11,38,Abu Dhabi,Suburban,AUH-1,26.36,Light,Clear,Car,Express,Food,0.94,Small,Prepaid,2,13,79.0,26.7,Highway,Verified,Difficult,75,73.6
+DLV0089086,2024-03-10,15,33,Dubai,Urban,DXB-3,2.95,Light,Clear,Van,Express,Clothing,1.35,Small,Prepaid,2,10,141.0,34.0,Highway,Partial,Easy,31,39.4
+DLV0178221,2024-12-06,21,27,Dubai,Rural,DXB-2,25.83,Light,Clear,Car,Standard,Food,2.16,Medium,Cash on Delivery,3,3,67.0,43.4,Mixed,,Easy,94,78.5
+DLV0044623,2025-12-30,13,15,Sharjah,Urban,SHJ-3,10.73,Light,Clear,Motorcycle,Express,Food,1.6,Medium,Prepaid,1,16,107.0,27.4,Mixed,Verified,Easy,39,21.4
+DLV0181519,27/08/2026,7,27,Ras Al Khaimah,Urban,RAK-3,8.13,Moderate,Rain,Van,Standard,Food,1.37,Small,Prepaid,2,4,57.0,31.3,Mixed,Unverified,Moderate,64,73.8
+DLV0110183,2024-09-09,8,35,Dubai,Suburban,DXB-1,7.58,Heavy,Clear,Motorcycle,Standard,Grocery,0.75,Small,Prepaid,7,15,115.0,37.7,Mixed,Partial,Easy,83,81.5
+DLV0236011,2025-03-02,15,55,Abu Dhabi,Urban,AUH-1,2.4,Light,Hot,Car,Standard,Electronics,1.45,Small,Prepaid,5,10,120.0,27.7,Highway,Verified,Easy,73,53.0
+DLV0105084,2024-11-11,13,54,Abu Dhabi,Urban,AUH-3,14.65,Light,Clear,Motorcycle,Standard,Electronics,1.85,Medium,Prepaid,4,3,135.0,29.0,Local Roads,Verified,Moderate,87,31.8
+DLV0015231,2026-09-25,16,53,Sharjah,Suburban,SHJ-1,12.51,Light,Rain,Van,Same Day,Grocery,0.56,Small,Cash on Delivery,3,2,58.0,37.7,Mixed,Verified,Moderate,79,45.7
+DLV0001190,2025-04-27,7,18,Sharjah,Urban,SHJ-3,17.62,HEAVY ,Hot,Van,Standard,Food,2.83,Medium,Card on Delivery,1,3,66.0,29.9,Mixed,Verified,Difficult,83,87.8
+DLV0155434,2024-06-17,20,55,Dubai,Urban,DXB-1,25.22,Heavy,Clear,Motorcycle,Standard,Electronics,3.22,Medium,Prepaid,3,8,33.0,45.1,Mixed,Verified,Difficult,100,126.3
+DLV0107705,2026-07-27,17,25,Abu Dhabi,Urban,AUH-3,7.89,Heavy,Clear,Motorcycle,Standard,Electronics,0.54,Small,Prepaid,5,13,52.0,22.5,Highway,Verified,Difficult,72,65.0
+DLV0111048,2025-10-15,14,28,Abu Dhabi,Suburban,AUH-1,10.96,Heavy,Hot,motor cycle,Standard,Household,6.81,Large,Prepaid,3,1,122.0,29.9,Highway,Verified,Easy,67,66.1
+DLV0068068,2026-05-09,22,15,Sharjah,Suburban,SHJ-1,23.44,Light,Hot,Motorcycle,Standard,Grocery,1.29,Small,Prepaid,2,8,48.0,35.1,Mixed,Verified,Easy,79,66.0
+DLV0100474,2024-11-13,11,53,Sharjah,Urban,SHJ-3,14.7,Light,Clear,Motorcycle,Standard,Household,4.4,Medium,Prepaid,2,9,102.0,29.0,Mixed,Verified,Moderate,71,32.7
+DLV0152020,2024-03-26,8,48,Umm Al Quwain,Rural,UAQ-1,22.49,Heavy,Fog,Motorcycle,Standard,Clothing,2.1,Medium,Prepaid,4,9,91.0,25.3,Local Roads,Partial,Easy,95,169.9
+DLV0199818,2024-12-07,19,15,Dubai,Suburban,DXB-1,14.13,Heavy,Hot,Van,Same Day,Grocery,1.3,Small,Card on Delivery,7,15,100.0,23.9,Highway,Verified,Easy,94,80.4
+DLV0068529,2026-01-10,7,46,Dubai,Suburban,DXB-1,21.44,Heavy,Clear,Motorcycle,Same Day,Electronics,0.56,Small,Prepaid,4,12,17.0,36.7,Local Roads,Partial,Moderate,101,99.0
+DLV0124988,2025-01-29,20,46,Dubai,Urban,DXB-2,13.92,Heavy,Hot,Van,Standard,Grocery,0.93,Small,Prepaid,2,17,78.0,23.0,Mixed,Partial,Easy,67,71.1
+DLV0020282,2024-02-18,9,13,Dubai,Urban,DXB-2,0.4,Light,,Electric Van,Standard,Household,10.22,Large,Prepaid,4,3,44.0,50.1,Highway,Partial,Moderate,54,49.3
+DLV0160850,2025-02-17,19,53,Ras Al Khaimah,Urban,RAK-2,20.24,Heavy,Clear,Van,Same Day,Food,2.89,Medium,Card on Delivery,4,7,62.0,36.8,Mixed,Verified,Easy,92,92.2
+DLV0125906,2026-05-08,18,57,Umm Al Quwain,Urban,UAQ-3,5.99,Heavy,Clear,Motorcycle,Standard,Clothing,1.09,Small,Prepaid,1,9,68.0,20.7,Mixed,Verified,Easy,57,37.3
+DLV0093085,2024-02-21,19,6,Dubai,Urban,DXB-1,10.05,Heavy,Clear,Motorcycle,Standard,Documents,0.19,Small,Cash on Delivery,7,5,136.0,30.0,Highway,Partial,Easy,102,80.0
+DLV0012671,2025-02-24,13,56,Abu Dhabi,Suburban,AUH-1,11.73,Moderate,Clear,Van,Same Day,Food,1.14,Small,Prepaid,0,7,85.0,23.8,Mixed,Verified,Difficult,43,45.9
+DLV0233663,2026-05-04,10,57,Ajman,Urban,AJM-3,22.19,Moderate,Hot,Motorcycle,Express,Grocery,0.71,Small,Prepaid,0,10,89.0,23.7,Mixed,Verified,Moderate,65,56.8
+DLV0071255,2024-12-11,22,37,Dubai,Urban,DXB-3,19.87,Light,Hot,Electric Van,Standard,Electronics,0.59,Small,Prepaid,6,2,78.0,24.7,Highway,Verified,Easy,108,44.3
+DLV0012955,2025-12-29,8,14,Ras Al Khaimah,Urban,RAK-3,12.87,Heavy,Rain,Van,Standard,Food,1.82,Medium,Prepaid,4,5,11.0,44.2,Mixed,Verified,Moderate,78,83.9
+DLV0101823,2025-01-03,12,7,Fujairah,Urban,FUJ-1,8.31,Light,Clear,Electric Van,Express,Electronics,1.21,Small,Cash on Delivery,0,17,7.0,35.8,Mixed,Partial,Easy,18,14.3
+DLV0095829,2024-07-07,14,33,Abu Dhabi,Urban,AUH-3,8.83,Moderate,Clear,Car,Standard,Clothing,3.4,Medium,Prepaid,5,2,57.0,47.0,Local Roads,Verified,Easy,85,70.7
+DLV0135248,2025-03-15,15,16,Dubai,Rural,DXB-3,15.69,Moderate,Hot,Electric Van,Same Day,Grocery,1.53,Medium,Prepaid,6,1,110.0,34.6,Highway,Verified,Easy,98,51.3
+DLV0026910,2025-06-05,18,12,Ajman,Urban,AJM-1,3.05,Moderate,Clear,Motorcycle,Standard,Grocery,1.88,Medium,Prepaid,4,10,11.0,26.2,Mixed,Verified,Difficult,71,58.5
+DLV0121177,2026-03-30,12,33,Abu Dhabi,Suburban,AUH-3,11.84,Light,Hot,Motorcycle,Standard,Electronics,1.55,Medium,Card on Delivery,1,7,136.0,42.1,Mixed,Partial,Easy,61,25.1
+DLV0072157,2024-02-21,11,26,Ras Al Khaimah,Urban,RAK-3,8.04,Light,Hot,Car,Standard,electronicS,1.5,Small,Prepaid,3,5,53.0,31.7,Mixed,Verified,Moderate,66,43.7
+DLV0020622,2025-11-25,14,56,Sharjah,Urban,SHJ-1,10.26,Moderate,Clear,Electric Van,Standard,Household,3.89,Medium,Prepaid,3,7,63.0,38.8,Local Roads,Verified,Easy,75,
+DLV0080046,2024-05-19,18,8,Ras Al Khaimah,Rural,RAK-1,18.22,Heavy,Clear,Van,Same Day,Food,6.4,Large,Prepaid,1,17,72.0,45.2,Mixed,Verified,Easy,74,88.8
+DLV0081276,2024-12-10,9,58,Abu Dhabi,Urban,AUH-1,5.9,Moderate,Clear,Motorcycle,Same Day,Food,2.37,Medium,Cash on Delivery,1,17,123.0,34.6,Highway,Partial,Easy,64,55.9
+DLV0161594,2024-03-05,20,54,Sharjah,Suburban,SHJ-2,15.37,Light,Fog,Motorcycle,Standard,Clothing,1.64,Medium,Prepaid,3,12,57.0,33.1,Local Roads,Verified,Easy,82,-30.0
+DLV0194246,2025-12-20,7,4,Umm Al Quwain,Urban,UAQ-3,6.71,Heavy,Clear,Motorcycle,Express,Grocery,0.99,Small,Prepaid,2,10,62.0,36.6,Local Roads,Verified,Moderate,43,47.8
+DLV0167958,2024-10-28,20,27,Sharjah,Suburban,SHJ-1,24.36,Moderate,Rain,Car,Standard,Grocery,3.34,Medium,Prepaid,0,8,103.0,32.4,Mixed,Verified,Easy,80,84.6
+DLV0057525,2026-04-06,13,42,Abu Dhabi,Rural,AUH-1,22.86,Moderate,Hot,Car,Standard,Grocery,0.67,Small,Card on Delivery,1,12,86.0,25.8,Highway,Partial,Moderate,76,77.1
+DLV0210119,2026-07-16,20,8,Abu Dhabi,Suburban,AUH-2,11.77,Moderate,Hot,Car,Standard,Grocery,0.6,Small,Cash on Delivery,2,1,58.0,29.1,Local Roads,Verified,Easy,51,34.4
+DLV0080722,2024-04-25,12,32,Dubai,Urban,DXB-2,6.61,Moderate,Clear,Van,Standard,Grocery,3.66,Medium,Prepaid,4,18,134.0,25.2,Mixed,Verified,Moderate,64,60.4
+DLV0156221,2024-10-20,7,43,Dubai,Urban,DXB-3,13.76,Heavy,Clear,Van,Standard,Documents,0.28,Small,Card on Delivery,3,8,34.0,20.8,Local Roads,Verified,Easy,87,71.5
+DLV0230116,2025-10-11,9,36,Umm Al Quwain,Urban,UAQ-2,17.09,Moderate,Clear,Electric Van,Same Day,Household,8.33,Large,Prepaid,6,5,39.0,37.7,Mixed,Verified,Easy,100,56.8
+DLV0114917,2026-02-10,9,28,Dubai,Urban,DXB-3,25.56,Heavy,Hot,Electric Van,Standard,Documents,0.39,Small,Card on Delivery,2,17,62.0,30.5,Mixed,Verified,Easy,98,124.5
+DLV0035693,2024-03-02,10,5,Abu Dhabi,Urban,AUH-3,6.53,Light,Clear,Car,Standard,Documents,0.07,Small,Prepaid,0,14,32.0,27.7,Mixed,Verified,Easy,41,36.2
+DLV0139738,2025-01-08,22,38,abu dhabi ,Urban,AUH-3,19.48,Moderate,Hot,Van,Standard,Grocery,3.0,Medium,Cash on Delivery,6,15,61.0,26.7,Mixed,Partial,Easy,100,90.6
+DLV0221841,2026-09-13,12,31,Sharjah,Urban,SHJ-1,5.9,Moderate,Hot,Van,Standard,Food,1.39,Small,Prepaid,3,11,110.0,43.6,Local Roads,Verified,Easy,63,46.9
+DLV0069583,2026-08-17,14,37,Ras Al Khaimah,Urban,RAK-3,10.61,Moderate,Hot,Car,Standard,Household,13.21,Large,Prepaid,3,3,120.0,29.9,Highway,Partial,Moderate,79,44.0
+DLV0032924,2026-08-12,16,47,Sharjah,Urban,SHJ-3,6.37,Moderate,Clear,Electric Van,Standard,Food,2.16,Medium,Prepaid,0,13,93.0,34.2,Mixed,Verified,Easy,47,45.8
+DLV0230747,2026-03-14,10,24,Dubai,Urban,DXB-1,8.32,Moderate,,Car,Standard,Food,1.61,Medium,Card on Delivery,7,5,124.0,37.9,Local Roads,Verified,Easy,86,84.1
+DLV0198762,2025-07-12,18,42,Abu Dhabi,Urban,AUH-2,17.07,Heavy,Hot,Van,Standard,Food,0.59,Small,Prepaid,3,11,124.0,40.2,Mixed,Verified,Easy,76,67.9
+DLV0169666,2025-07-10,22,37,Umm Al Quwain,Urban,UAQ-3,23.98,Heavy,Clear,Motorcycle,Standard,Electronics,1.64,Medium,Cash on Delivery,1,14,23.0,43.8,Local Roads,Verified,Easy,74,131.1
+DLV0229620,2025-09-02,10,32,Dubai,Rural,DXB-1,16.77,Light,Hot,Motorcycle,Same Day,Clothing,1.53,Medium,Prepaid,4,17,15.0,34.3,Mixed,Verified,Difficult,83,77.1
+DLV0013859,2026-06-14,11,43,Dubai,Urban,DXB-1,7.76,Moderate,Rain,Motorcycle,Same Day,Clothing,2.4,Medium,Prepaid,5,2,38.0,34.9,Mixed,Verified,Easy,96,50.6
+DLV0063094,2025-04-04,22,35,Ras Al Khaimah,Urban,RAK-2,6.22,Moderate,Hot,Van,Standard,Grocery,3.08 kg,Medium,Prepaid,2,16,30.0,42.0,Mixed,Verified,Moderate,58,41.7
+DLV0176366,2025-02-02,8,25,Dubai,Suburban,DXB-1,10.24,Heavy,Clear,Van,Express,Food,0.64,Small,Cash on Delivery,2,15,125.0,36.7,Mixed,Verified,Easy,36,66.8
+DLV0087569,2025-08-03,20,24,Dubai,Urban,DXB-2,11.23,Moderate,Clear,Car,Standard,Electronics,0.83,Small,Cash on Delivery,3,3,113.0,33.8,Highway,Verified,Easy,76,39.9
+DLV0125539,2024-01-13,15,3,Dubai,Rural,DXB-1,18.6,Heavy,Rain,Car,Express,Electronics,1.12,Small,Prepaid,2,12,40.0,36.6,Local Roads,Verified,Easy,66,82.1
+DLV0238784,2025-01-28,10,45,Dubai,Urban,DXB-2,6.94,Moderate,Clear,Car,Same Day,Electronics,4.74,Medium,Cash on Delivery,7,18,91.0,33.2,Highway,Verified,Easy,77,50.7
+DLV0045551,2024-01-15,11,25,Sharjah,Urban,SHJ-2,14.88,Moderate,Clear,Motorcycle,Express,Grocery,1.42,Small,Prepaid,1,6,51.0,31.0,Mixed,Verified,Easy,41,33.4
+DLV0197862,2024-08-01,15,22,Ras Al Khaimah,Suburban,RAK-2,15.4,Light,Clear,Motorcycle,Standard,Food,1.44,Small,Prepaid,1,13,30.0,39.9,Mixed,Verified,Moderate,58,57.6
+DLV0201860,2026-02-16,12,6,Dubai,Urban,DXB-1,10.81,Moderate,Hot,Motorcycle,Same Day,Grocery,2.79,Medium,Prepaid,1,1,110.0,34.3,Mixed,Verified,Difficult,57,59.8
+DLV0226610,2025-04-11,22,3,Dubai,Suburban,DXB-3,18.34,Light,Clear,Van,Standard,Food,1.26,Small,Prepaid,1,18,119.0,33.2,Mixed,Verified,Moderate,60,55.8
+DLV0044713,2026-02-30,16,15,Dubai,Suburban,DXB-2,17.77,Heavy,Hot,Van,Standard,Clothing,1.36,Small,Cash on Delivery,5,15,101.0,40.7,Local Roads,Partial,Easy,86,136.7
+DLV0077888,2024-06-18,22,44,Abu Dhabi,Suburban,AUH-1,7.5,Moderate,Clear,Motorcycle,Standard,Documents,0.53,Small,Prepaid,7,16,53.0,30.0,Local Roads,Verified,Easy,91,79.5
+DLV0111285,2024-09-06,7,12,Dubai,Urban,DXB-2,4.84,Moderate,Clear,Motorcycle,Standard,Food,1.31 kg,Small,Prepaid,4,12,136.0,34.5,Mixed,Partial,Easy,76,74.4
+DLV0234145,2024-08-06,16,34,Sharjah,Urban,SHJ-1,6.34,Light,Clear,Van,Same Day,Grocery,5.15,Medium,Prepaid,6,4,34.0,18.6,Highway,Verified,Easy,92,55.5
+DLV0207863,2024-09-29,16,19,Dubai,Suburban,DXB-2,17.12,Heavy,Clear,Motorcycle,Standard,Household,5.01,Medium,Cash on Delivery,5,5,9.0,38.3,Local Roads,Verified,Moderate,97,78.5
+DLV0007159,2024-01-30,13,28,Abu Dhabi,Urban,AUH-1,6.74,Moderate,Hot,Motorcycle,Same Day,Food,1.44,Small,Prepaid,4,9,52.0,43.9,Highway,Verified,Easy,74,53.9
+DLV0044541,2026-02-09,10,42,Ras Al Khaimah,Urban,RAK-2,5.71,Light,Clear,Van,standard ,Clothing,0.81,Small,Prepaid,1,4,116.0,34.0,Highway,Verified,Moderate,62,40.7
+DLV0093833,2024-09-07,15,27,Dubai,Urban,DXB-1,5.82,Moderate,Dust,Motorcycle,Standard,Food,0.48,Small,Cash on Delivery,2,8,53.0,43.0,Mixed,Verified,Easy,42,45.9
+DLV0099368,2024-06-10,12,15,Abu Dhabi,Urban,AUH-1,6.83,Moderate,Clear,Motorcycle,Standard,Documents,0.29,Small,Prepaid,5,14,95.0,33.8,Local Roads,Verified,Difficult,71,57.4
+DLV0015157,2025-05-27,9,42,Dubai,Suburban,DXB-3,5.74,Heavy,Clear,Motorcycle,Express,Food,1.82,Medium,Prepaid,2,16,66.0,34.2,Highway,Verified,Easy,31,42.6
+DLV0024019,2025-08-21,10,19,Abu Dhabi,Urban,AUH-3,20.14,Light,Hot,Van,Standard,Documents,0.47,Small,Prepaid,2,8,39.0,43.2,Local Roads,Verified,Moderate,82,66.6
+DLV0050732,2025-06-06,14,38,Dubai,Urban,DXB-2,4.97,Heavy,Clear,Van,Express,Documents,1.46,Small,Prepaid,1,16,135.0,22.8,Mixed,Verified,Easy,32,36.0
+DLV0195215,2026-09-27,15,31,Sharjah,Urban,SHJ-3,24.1,Moderate,Clear,Car,Standard,Clothing,0.97,Small,Prepaid,6,14,86.0,22.8,Highway,Unverified,Moderate,108,99.2
+DLV0171593,2024-07-07,7,24,Dubai,Urban,DXB-1,22.4,Light,Clear,Motorcycle,Express,Food,3.94,Medium,Prepaid,2,2,138.0,27.8,Highway,Verified,Easy,81,36.0
+DLV0036255,2024-02-16,12,36,Ajman,Suburban,AJM-2,20.56,Light,Hot,Motorcycle,Standard,Grocery,1.56,Medium,Prepaid,0,11,26.0,28.0,Mixed,Verified,Easy,90,45.8
+DLV0117581,2025-07-13,16,5,Fujairah,Urban,FUJ-1,11.72,Heavy,Hot,Van,Standard,Food,1.2,Small,Cash on Delivery,1,4,42.0,35.1,Highway,Verified,Easy,55,59.0
+DLV0113099,2026-01-27,17,13,Dubai,Suburban,DXB-2,30.41,Heavy,Hot,Van,Express,Documents,0.67,Small,Cash on Delivery,1,14,78.0,36.4,Mixed,Partial,Easy,89,99.9
+DLV0045962,2025-08-05,18,21,Sharjah,Suburban,SHJ-2,10.07,Heavy,Clear,Car,Express,Household,2.6,Medium,Prepaid,0,10,121.0,31.7,Local Roads,Verified,Easy,29,54.5
+DLV0238700,2026-05-24,17,2,Sharjah,Urban,SHJ-3,6.78,Heavy,Rain,Motorcycle,Standard,Grocery,1.99,Medium,Prepaid,1,11,108.0,40.8,Mixed,Partial,Moderate,51,65.2
+DLV0150968,2026-05-25,15,45,Sharjah,Urban,SHJ-2,3.59,Moderate,Clear,Motorcycle,Express,Documents,0.07,Small,Card on Delivery,2,8,87.0,31.3,Mixed,Verified,Easy,28,29.6
+DLV0137693,2025-12-08,21,56,Fujairah,Urban,FUJ-2,6.59,Light,Clear,Car,Standard,Clothing,0.92,Small,Prepaid,1,15,137.0,30.0,Mixed,Verified,Easy,57,33.6
+DLV0110562,2026-02-28,8,7,Dubai,Urban,DXB-3,18.03,Heavy,Clear,Motorcycle,Express,Food,1.46,Small,Cash on Delivery,2,1,14.0,46.1,Mixed,Verified,Moderate,60,66.7
+DLV0066854,2024-06-30,21,16,Abu Dhabi,Urban,AUH-1,4.67,Moderate,Rain,Car,Express,Household,4.23,Medium,Cash on Delivery,2,16,117.0,26.5,Local Roads,Verified,Easy,43,31.5
+DLV0038972,24/03/2025,9,19,Fujairah,Urban,FUJ-1,5.37,Heavy,Clear,Motorcycle,Standard,Grocery,0.67,Small,Prepaid,4,17,39.0,31.5,Highway,Verified,Moderate,70,54.7
+DLV0142670,2026-03-14,10,21,Ajman,Urban,AJM-2,6.67,Heavy,Rain,Van,Same Day,Clothing,0.89,Small,Cash on Delivery,4,11,62.0,27.1,Local Roads,Verified,Difficult,71,75.8
+DLV0085240,2025-03-07,10,33,Dubai,Urban,DXB-1,34.22,Light,Hot,Motorcycle,Standard,Clothing,0.53,Small,Prepaid,4,5,87.0,38.5,Highway,Verified,Moderate,116,74.5
+DLV0136514,2024-09-30,9,30,Dubai,Urban,DXB-2,13.21,Light,Hot,Electric Van,Standard,Household,2.23,Medium,Prepaid,4,18,83.0,35.2,Mixed,Verified,Easy,82,63.6
+DLV0179823,2025-04-27,8,9,Abu Dhabi,Rural,AUH-2,24.77,Light,Hot,Motorcycle,Express,Clothing,1.12,Small,Prepaid,0,9,88.0,38.9,Highway,Verified,Easy,68,36.4
+DLV0029589,2024-06-06,16,15,Dubai,Suburban,DXB-1,31.46,Moderate,Clear,Motorcycle,Standard,Clothing,0.66,Small,Prepaid,3,18,118.0,25.7,Local Roads,Verified,Moderate,118,124.0
+DLV0228036,2025-08-20,21,13,Abu Dhabi,Rural,AUH-1,30.68,Moderate,Rain,Motorcycle,Express,Electronics,2.81,Medium,Prepaid,1,15,119.0,41.4,Mixed,Partial,Easy,74,103.0
+DLV0036217,2025-05-03,18,36,Dubai,Urban,DXB-3,31.22,Heavy,Hot,Motorcycle,Standard,Household,5.29,Medium,Cash on Delivery,0,2,97.0,35.1,Mixed,Partial,Moderate,90,99.4
+DLV0187121,2025-05-18,11,17,Abu Dhabi,Suburban,AUH-2,29.9,Light,Hot,Van,Standard,Documents,0.2,Small,Cash on Delivery,1,17,68.0,38.9,Mixed,Verified,Moderate,94,69.4
+DLV0037284,2024-06-29,18,26,Fujairah,Urban,FUJ-3,10.9,Heavy,Hot,Car,Standard,Food,2.57,Medium,Prepaid,1,1,104.0,40.3,Mixed,Partial,Difficult,45,58.9
+DLV0015273,2025-08-28,14,15,Abu Dhabi,Urban,AUH-2,3.06,Moderate,Rain,Motorcycle,Express,Household,4.56,Medium,Prepaid,0,12,56.0,33.3,Local Roads,Verified,Moderate,15,28.5
+DLV0086251,2024-11-04,22,22,Abu Dhabi,Suburban,AUH-1,16.35,Heavy,Hot,Van,Standard,Documents,0.31,Small,Cash on Delivery,1,2,26.0,37.4,Local Roads,Verified,Difficult,87,74.6
+DLV0045340,04/08/2026,21,15,Abu Dhabi,Urban,AUH-1,14.2,Heavy,Clear,Motorcycle,Standard,Grocery,0.79,Small,Prepaid,0,3,139.0,44.4,Local Roads,Verified,Easy,71,72.6
+DLV0236644,2024-02-06,11,39,Dubai,Rural,DXB-1,17.01,Moderate,Clear,Motorcycle,Standard,Clothing,0.81,Small,Prepaid,7,17,130.0,33.3,Highway,Verified,Easy,96,71.7
+DLV0243562,2025-07-11,16,59,Ajman,Suburban,AJM-2,17.93,Heavy,Clear,Motorcycle,Standard,Electronics,0.61,Small,Cash on Delivery,6,1,117.0,37.9,Local Roads,Partial,Easy,102,97.4
+DLV0215496,2025-06-21,20,47,Dubai,Suburban,DXB-1,19.16,Moderate,Hot,Car,Same Day,Grocery,0.84,Small,Cash on Delivery,6,11,92.0,25.1,Mixed,Verified,Moderate,103,103.2
+DLV0237151,2025-04-24,12,24,Sharjah,Urban,SHJ-3,10.72,Light,Clear,Motorcycle,Standard,Grocery,1.53,Medium,Prepaid,5,13,18.0,34.5,Local Roads,Verified,Moderate,81,67.0
+DLV0155185,2025-05-20,17,11,Abu Dhabi,Urban,AUH-1,3.54,Moderate,Hot,Van,Standard,Grocery,1.7,Medium,Prepaid,1,3,19.0,32.0,Local Roads,Verified,Easy,40,20.2
+DLV0187249,2025-07-12,9,45,Dubai,Urban,DXB-1,17.56,Light,Hot,Car,Same Day,Food,2.61,Medium,Prepaid,5,11,53.0,42.2,Local Roads,Verified,Moderate,82,76.3
+DLV0157929,2024-09-07,15,48,Dubai,Urban,DXB-2,14.05,Light,Clear,Motorcycle,Standard,Household,7.2 kg,Large,Prepaid,7,18,57.0,33.8,Mixed,Verified,Easy,91,70.5
+DLV0134936,2025-02-12,9,59,Abu Dhabi,Suburban,AUH-1,20.49,Heavy,Hot,Motorcycle,Standard,Electronics,1.51,Medium,Cash on Delivery,7,3,124.0,32.0,Mixed,Verified,Difficult,110,127.6
+DLV0062171,2026-02-21,11,46,Dubai,Suburban,DXB-1,13.16,Heavy,Clear,Car,Standard,Electronics,0.82,Small,Prepaid,7,3,134.0,28.2,Local Roads,Partial,Difficult,95,118.6
+DLV0055182,2024-09-04,11,12,Umm Al Quwain,Rural,UAQ-1,15.59,Moderate,Hot,Van,Express,Documents,0.19,Small,Cash on Delivery,0,11,86.0,39.7,Local Roads,Verified,Easy,32,52.9
+DLV0000118,22/03/2026,19,18,Sharjah,Urban,SHJ-3,13.06,Heavy,Fog,Motorcycle,Same Day,Grocery,0.95,Small,Prepaid,0,2,104.0,20.0,Mixed,Verified,Easy,72,65.8
+DLV0011547,2024-08-09,18,42,Dubai,Urban,DXB-3,3.24,HEAVY ,Clear,Motorcycle,Standard,Household,5.99,Medium,Prepaid,3,17,126.0,19.3,Highway,Verified,Difficult,49,46.2
+DLV0202034,2025-06-07,15,54,Dubai,Urban,DXB-2,3.71,Light,Hot,Van,Standard,Food,1.53,Medium,Prepaid,6,17,83.0,35.6,Local Roads,Verified,Moderate,67,67.0
+DLV0127415,2025-08-17,19,4,Dubai,Rural,DXB-2,17.28,Light,Clear,Car,Standard,Documents,0.27,Small,Card on Delivery,3,3,,36.4,Local Roads,Verified,Easy,90,56.9
+DLV0056138,2024-09-09,12,12,Ajman,Urban,AJM-2,11.4,Moderate,Clear,Motorcycle,Standard,Clothing,0.69,Small,Prepaid,2,8,111.0,29.0,Local Roads,Verified,Moderate,72,63.1
+DLV0108063,2026-03-12,14,9,Dubai,Suburban,DXB-2,12.11,Light,Hot,Motorcycle,Standard,Food,2.13,Medium,Cash on Delivery,6,13,103.0,25.0,Mixed,Verified,Moderate,81,77.6
+DLV0126808,2025-08-13,10,51,Abu Dhabi,Urban,AUH-1,10.34,Light,Hot,Van,Express,Documents,0.14,Small,Prepaid,2,17,5.0,42.0,Highway,Verified,Easy,42,40.5
+DLV0215902,2025-10-03,14,56,Sharjah,Urban,SHJ-2,15.44,Moderate,Hot,Van,Same Day,Electronics,1.56,Medium,Prepaid,4,18,142.0,22.6,Mixed,Partial,Moderate,77,89.5
+DLV0073123,2025-08-17,16,8,Sharjah,Rural,SHJ-1,30.85,Heavy,Fog,Motorcycle,Standard,Clothing,1.09,Small,Cash on Delivery,0,10,140.0,28.0,Mixed,,Easy,88,152.0
+DLV0197599,2024-01-14,11,37,Abu Dhabi,Urban,AUH-3,5.84,Light,Clear,Van,Standard,Grocery,2.51,Medium,Prepaid,3,4,133.0,44.0,Highway,Verified,Easy,64,43.0
+DLV0030158,2026-03-26,17,27,Abu Dhabi,Urban,AUH-3,23.87,Heavy,Hot,Van,Same Day,Documents,0.9,Small,Prepaid,0,7,136.0,34.7,Highway,Verified,Easy,88,81.3
+DLV0133699,2026-09-22,8,18,Abu Dhabi,Rural,AUH-1,16.99,Heavy,Clear,Car,Standard,Documents,0.53,Small,Card on Delivery,3,7,134.0,33.6,Mixed,,Easy,76,126.5
+DLV0048289,2025-12-29,22,6,Umm Al Quwain,Urban,UAQ-1,9.36,Light,Hot,Electric Van,Standard,Electronics,1.67,Medium,Prepaid,5,11,108.0,22.1,Local Roads,Verified,Easy,67,53.1
+DLV0079599,2025-02-26,12,35,Ras Al Khaimah,Urban,RAK-3,8.62,Moderate,Rain,Electric Van,Standard,Grocery,2.44,Medium,Prepaid,4,11,18.0,26.4,Mixed,Verified,Easy,80,48.8
+DLV0195562,2024-08-10,16,46,Sharjah,Urban,SHJ-1,9.41,Light,Clear,Van,Express,Electronics,1.31,Small,Prepaid,1,7,144.0,43.0,Mixed,Verified,Moderate,45,16.4
+DLV0200804,2024-07-27,18,25,Fujairah,Urban,FUJ-2,13.13,Heavy,Clear,Van,Express,Grocery,1.75,Medium,Cash on Delivery,2,13,40.0,34.9,Highway,Verified,Easy,52,
+DLV0197738,2026-08-22,10,54,Sharjah,Urban,SHJ-1,15.04,Heavy,Clear,Car,Same Day,Documents,0.13,Small,Prepaid,3,1,49.0,40.6,Mixed,Partial,Moderate,89,75.9
+DLV0181213,2026-06-13,16,30,Sharjah,Urban,SHJ-2,4.01,Heavy,Clear,Van,Standard,Clothing,0.64,Small,Cash on Delivery,2,10,16.0,26.7,Highway,Verified,Difficult,73,65.4
+DLV0029209,2024-08-14,9,14,Sharjah,Urban,SHJ-2,20.11,Heavy,Hot,Van,Same Day,Food,0.97,Small,Prepaid,2,4,103.0,22.5,Mixed,Verified,Moderate,79,95.8
+DLV0034791,2026-01-29,18,36,Dubai,Urban,DXB-2,7.53,Moderate,Clear,Car,Standard,electronicS,1.64,Medium,Prepaid,6,12,30.0,34.9,Mixed,Verified,Moderate,75,79.8
+DLV0124864,2026-03-17,19,54,Sharjah,Urban,SHJ-1,23.15,,Hot,Motorcycle,Standard,Clothing,0.77,Small,Prepaid,6,16,122.0,30.2,Local Roads,Partial,Moderate,103,149.4
+DLV0238482,2025-06-03,17,40,Ras Al Khaimah,Urban,RAK-3,12.21,Heavy,Clear,Electric Van,Same Day,Food,0.92,Small,Card on Delivery,3,4,98.0,35.7,Highway,Verified,Easy,75,65.7
+DLV0000716,2025-09-07,18,59,Abu Dhabi,Rural,AUH-2,20.31,Heavy,Hot,Motorcycle,Standard,Grocery,0.92,Small,Cash on Delivery,7,18,83.0,19.7,Mixed,Verified,Easy,117,111.2
+DLV0190433,2025-11-15,11,56,Abu Dhabi,Urban,AUH-2,4.75,Light,Clear,Motorcycle,Standard,Household,2.03,Medium,Prepaid,5,18,107.0,26.0,Mixed,Verified,Easy,68,39.4
+DLV0104834,2026-03-06,11,52,Fujairah,Urban,FUJ-3,11.26,Light,Clear,Motorcycle,Standard,Clothing,1.4,Small,Prepaid,2,11,94.0,23.5,Mixed,Verified,Moderate,61,38.1
+DLV0235720,2026-04-08,11,17,Dubai,Urban,DXB-3,-7.5,Heavy,Clear,Van,Same Day,Food,0.6,Small,Prepaid,7,6,54.0,29.9,Mixed,Verified,Moderate,88,83.6
+DLV0157253,2024-01-23,17,5,Dubai,Urban,DXB-1,450.0,Moderate,Clear,Car,Express,Clothing,1.08,Small,Cash on Delivery,0,8,21.0,44.1,Highway,Verified,Moderate,67,62.4
+DLV0112664,2025-11-17,17,20,Ajman,Suburban,AJM-3,18.14,Heavy,Hot,Motorcycle,Standard,Food,1.25,Small,Prepaid,1,15,56.0,43.7,Mixed,Partial,Easy,70,75.1
+DLV0106799,2025-11-19,15,19,Dubai,Urban,DXB-2,37.56,Moderate,Clear,Electric Van,Express,Grocery,0.43,Small,Prepaid,0,8,29.0,42.2,Mixed,Verified,Easy,78,65.7
+DLV0018564,2025-03-02,21,26,Abu Dhabi,Urban,AUH-1,5.58,Moderate,Dust,Van,Express,Clothing,2.03,Medium,Prepaid,2,10,80.0,43.8,Local Roads,Partial,Easy,37,46.7
+DLV0050993,2024-04-01,21,16,Abu Dhabi,Urban,AUH-3,22.11,Moderate,Hot,Van,Standard,Clothing,1.55,Medium,Cash on Delivery,0,5,108.0,26.6,Local Roads,Verified,Difficult,84,73.9
+DLV0191417,2024-04-04,17,53,Ajman,Suburban,AJM-3,11.89,Heavy,Clear,Motorcycle,Standard,Food,1.21,Small,Prepaid,0,7,33.0,38.0,Mixed,Verified,Easy,67,49.9
+DLV0169129,2024-09-27,11,24,Abu Dhabi,Urban,AUH-1,3.88,Heavy,Clear,Car,Standard,Food,1.6,Medium,Prepaid,6,16,40.0,45.6,Local Roads,Verified,Moderate,79,92.7
+DLV0013695,2026-01-04,21,10,Abu Dhabi,Rural,AUH-2,30.1,Light,Clear,Motorcycle,Express,Grocery,2.23,Medium,Cash on Delivery,1,13,61.0,44.1,Highway,Verified,Moderate,86,43.6
+DLV0125879,2024-10-06,10,13,Dubai,Urban,DXB-2,18.51,Moderate,Clear,Electric Van,Standard,Food,0.68,Small,Prepaid,1,14,12.0,38.9,Mixed,Verified,Moderate,79,60.5
+DLV0197500,2026-07-16,14,43,Dubai,Urban,DXB-1,25.93,Moderate,Dust,Van,Express,Household,6.12,Large,Prepaid,0,16,4.0,29.9,Local Roads,Verified,Difficult,54,101.7
+DLV0242422,2025-02-09,22,2,Dubai,Urban,DXB-2,11.7,Light,Clear,Motorcycle,Standard,Grocery,0.89,Small,Prepaid,3,18,6.0,,Highway,Partial,Difficult,46,68.4
+DLV0173301,2025-05-08,20,51,Dubai,Urban,DXB-2,18.32,Heavy,Clear,Car,Standard,Electronics,0.4,Small,Prepaid,0,5,6.0,48.9,Mixed,Verified,Moderate,63,73.6
+DLV0127849,2026-01-25,17,56,Ras Al Khaimah,Urban,RAK-3,4.24,Heavy,Clear,Electric Van,Standard,Electronics,1.21,Small,Prepaid,6,17,90.0,23.7,Local Roads,Verified,Easy,82,55.1
+DLV0092553,2024-10-08,8,44,Abu Dhabi,Urban,AUH-2,20.82,Heavy,Hot,Motorcycle,Express,Clothing,0.85,Small,Prepaid,0,1,22.0,52.1,Local Roads,Verified,Moderate,39,101.0
+DLV0046617,2024-01-08,19,13,Dubai,Rural,DXB-1,33.46,Moderate,Hot,Van,Standard,Clothing,0.43,Small,Cash on Delivery,0,3,37.0,32.4,Mixed,Verified,Easy,115,98.6
+DLV0228549,2024-08-23,8,58,Dubai,Urban,DXB-1,7.68,Heavy,Hot,Motorcycle,Same Day,Clothing,2.68,Medium,Cash on Delivery,6,5,78.0,35.9,Highway,Verified,Easy,77,76.5
+DLV0197155,2025-01-28,11,56,Dubai,Rural,DXB-2,28.0,Moderate,Clear,Motorcycle,Express,Electronics,3.47,Medium,Cash on Delivery,1,14,142.0,25.3,Mixed,Verified,Moderate,68,71.2
+DLV0059550,2024-02-18,17,27,Abu Dhabi,Urban,AUH-2,9.23,Moderate,Hot,Car,Express,Grocery,1.99,Medium,Prepaid,2,4,96.0,32.1,Mixed,Verified,Easy,39,34.8
+DLV0080343,2024-09-27,9,0,Dubai,Urban,DXB-2,11.23,Moderate,Clear,Van,standard ,Electronics,2.69,Medium,Prepaid,2,9,104.0,28.1,Mixed,Partial,Moderate,65,46.3
+DLV0070426,2025-02-10,12,25,Dubai,Urban,DXB-1,14.43,Moderate,Hot,Car,Standard,Household,9.66,Large,Prepaid,3,3,49.0,28.0,Mixed,Verified,Easy,87,55.9
+DLV0072547,2026-09-20,16,21,Sharjah,Urban,SHJ-1,4.58,Moderate,Hot,Car,Standard,Household,2.79,Medium,Prepaid,4,14,16.0,32.1,Local Roads,Verified,Easy,61,45.3
+DLV0100003,2024-09-06,15,0,Dubai,Urban,DXB-1,7.79,Moderate,Hot,Car,Standard,Grocery,1.31,Small,Prepaid,5,7,99.0,35.8,Local Roads,Verified,Moderate,78,59.1
+DLV0071488,2025-06-06,22,29,Abu Dhabi,Suburban,AUH-3,17.19,Heavy,Clear,Motorcycle,Standard,Clothing,4.06,Medium,Prepaid,6,18,80.0,38.2,Local Roads,Verified,Easy,92,113.2
+DLV0129630,2025-07-24,20,25,Sharjah,Urban,SHJ-1,,Light,Hot,Electric Van,Standard,Clothing,1.13,Small,Prepaid,6,2,69.0,27.4,Highway,Verified,Easy,69,28.5
+DLV0002681,2024-02-14,9,4,Ajman,Urban,AJM-1,6.64,Heavy,Hot,Electric Van,Standard,Grocery,0.99,Small,Card on Delivery,1,1,118.0,31.4,Highway,Verified,Easy,40,38.2
+DLV0034795,2026-08-18,18,38,Abu Dhabi,Urban,AUH-3,11.7,Heavy,Clear,Car,Standard,Electronics,0.95,Small,Cash on Delivery,3,6,50.0,43.3,Mixed,Partial,Moderate,80,91.5
+DLV0180857,2025-11-19,16,17,Dubai,Rural,DXB-3,19.09,Heavy,Clear,Car,Standard,Clothing,4.77,Medium,Prepaid,0,11,114.0,39.2,Highway,,Moderate,71,62.5
+DLV0032250,2024-03-02,8,3,Sharjah,Urban,SHJ-2,27.45,Light,Clear,Motorcycle,Standard,Household,6.82,Large,Prepaid,5,15,122.0,29.7,Mixed,Verified,Moderate,119,91.3
+DLV0088687,2024-07-11,12,11,Abu Dhabi,Suburban,AUH-1,23.82,Light,Clear,Car,Same Day,Electronics,3.68,Medium,Prepaid,4,18,87.0,33.8,Mixed,Partial,Moderate,114,88.6
+DLV0031171,2026-03-03,7,26,Sharjah,Urban,SHJ-1,18.4,Heavy,Clear,Motorcycle,Standard,Clothing,0.52,Small,Cash on Delivery,1,11,141.0,44.8,Highway,Verified,Moderate,78,75.4
+DLV0016701,2026-04-25,15,29,Dubai,Urban,DXB-2,16.21,Moderate,Clear,Car,Standard,Clothing,2.28 kg,Medium,Prepaid,3,2,93.0,36.3,Highway,Verified,Easy,89,55.8
+DLV0068332,2025-02-17,13,1,Dubai,Urban,DXB-1,10.13,Light,Hot,Car,Same Day,Documents,0.21,Small,Prepaid,0,9,135.0,17.5,Local Roads,Verified,Difficult,64,54.1
+DLV0167806,2026-06-01,20,16,Abu Dhabi,Suburban,AUH-3,20.36,Light,Hot,Car,Same Day,Documents,1.17,Small,Prepaid,5,15,24.0,27.3,Mixed,Verified,Moderate,107,88.7
+DLV0070005,2025-05-14,9,39,Abu Dhabi,Suburban,AUH-2,18.48,Heavy,Hot,Van,Standard,Documents,0.11,Small,Prepaid,0,12,142.0,31.3,Mixed,Verified,Difficult,74,102.1
+DLV0051069,2025-06-12,9,48,Dubai,Suburban,DXB-2,18.65,Heavy,Dust,Motorcycle,Standard,Electronics,0.97,Small,Card on Delivery,7,12,50.0,37.9,Mixed,Verified,Moderate,106,109.5
+DLV0019954,2026-07-04,12,3,Umm Al Quwain,Urban,UAQ-1,15.39,Heavy,Clear,Car,Standard,Clothing,0.38,Small,Cash on Delivery,1,10,49.0,27.1,Mixed,Verified,Moderate,62,95.7
+DLV0156696,2025-07-04,18,49,Fujairah,Urban,FUJ-1,12.14,Heavy,Hot,Car,Express,Food,1.41,Small,Cash on Delivery,2,3,37.0,34.5,Mixed,Verified,Easy,43,64.6
+DLV0053682,2026-05-09,19,53,Abu Dhabi,Suburban,AUH-1,13.72,Heavy,Clear,Motorcycle,Standard,Food,1.18,Small,Cash on Delivery,2,4,100.0,23.4,Mixed,Verified,Easy,68,74.0
+DLV0229840,2024-02-03,14,39,Dubai,Suburban,DXB-3,13.99,Light,Clear,Motorcycle,Standard,Household,5.85,Medium,Prepaid,1,5,81.0,35.2,Mixed,Partial,Easy,55,45.4
+DLV0226452,2026-01-11,7,58,Sharjah,Suburban,SHJ-3,16.27,Heavy,Hot,Motorcycle,Express,Electronics,6.6,Large,Prepaid,2,13,5.0,48.7,Mixed,Partial,Easy,51,95.6
+DLV0221607,2024-01-28,17,12,Dubai,Suburban,DXB-3,13.58,Heavy,Hot,Motorcycle,Standard,Documents,0.58,Small,Prepaid,5,2,89.0,31.7,Mixed,Verified,Easy,87,69.7
+DLV0134290,2024-12-31,18,20,Fujairah,Suburban,FUJ-1,12.53,Light,Clear,Van,Express,Electronics,1.62,Medium,Prepaid,1,7,45.0,51.3,Local Roads,Verified,Easy,18,63.9
+DLV0101252,2024-10-27,21,50,Abu Dhabi,Rural,AUH-2,20.02,Moderate,Hot,Motorcycle,Standard,Food,2.66,Medium,Cash on Delivery,3,7,96.0,31.9,Local Roads,Verified,Easy,93,83.1
+DLV0225727,2025-12-17,7,26,Dubai,Urban,DXB-1,2.9,Heavy,Clear,Motorcycle,Same Day,Grocery,1.98,Medium,Prepaid,2,2,20.0,24.8,Local Roads,Partial,Easy,46,41.3
+DLV0057259,2024-04-30,14,1,Abu Dhabi,Urban,AUH-1,22.4,Heavy,Clear,Van,Express,Clothing,1.9,Medium,Prepaid,0,7,2.0,36.9,Mixed,Partial,Easy,63,91.8
+DLV0091446,2025-01-09,12,54,Ras Al Khaimah,Urban,RAK-2,14.91,Light,Dust,Van,Same Day,Electronics,1.27,Small,Prepaid,4,3,4.0,33.9,Mixed,Verified,Difficult,79,89.5
+DLV0177960,2025-04-17,20,33,Dubai,Suburban,DXB-3,12.07,Moderate,Hot,Motorcycle,Standard,Food,0.36,Small,Cash on Delivery,0,2,22.0,44.2,Local Roads,Verified,Easy,58,47.8
+DLV0122213,2026-04-04,13,10,Abu Dhabi,Urban,AUH-2,18.01,Moderate,Clear,Car,Standard,Grocery,0.55,Small,Prepaid,4,13,106.0,33.9,Highway,Verified,Easy,82,59.6
+DLV0014152,2026-04-29,19,5,Dubai,Urban,DXB-2,10.67,Heavy,Clear,Motorcycle,Standard,Clothing,1.72,Medium,Prepaid,0,3,26.0,33.8,Local Roads,Verified,Easy,49,62.7
+DLV0139722,2025-01-23,11,7,Abu Dhabi,Urban,AUH-3,17.05,Light,Clear,Car,Express,Grocery,0.73,Small,Prepaid,2,13,5.0,36.7,Mixed,Verified,Moderate,55,45.1
+DLV0158093,2025-05-10,17,46,Dubai,Suburban,DXB-3,20.25,Heavy,Clear,Car,Standard,Food,,Medium,Prepaid,0,2,104.0,40.2,Local Roads,Verified,Moderate,57,64.4
+DLV0139470,2026-03-11,8,20,Sharjah,Rural,SHJ-1,27.09,Light,,Car,Same Day,Household,7.45,Large,Prepaid,6,5,122.0,39.1,Highway,Verified,Easy,111,207.5
+DLV0033644,2025-11-08,19,21,Abu Dhabi,Urban,AUH-1,3.57,Heavy,Clear,Motorcycle,Standard,Clothing,1.36,Small,Cash on Delivery,5,14,5.0,32.5,Mixed,Verified,Easy,61,56.7
+DLV0146061,2024-10-03,8,5,Dubai,Urban,DXB-1,13.69,Moderate,Hot,Motorcycle,Same Day,Food,4.2,Medium,Prepaid,1,5,98.0,40.5,Highway,Verified,Moderate,65,51.3
+DLV0108222,2026-08-09,12,58,Abu Dhabi,Suburban,AUH-1,27.46,Moderate,Clear,Car,Standard,Clothing,0.99,Small,Card on Delivery,4,17,103.0,41.7,Local Roads,Partial,Easy,95,109.5
+DLV0009490,2026-02-09,11,37,Ras Al Khaimah,Suburban,RAK-1,42.98,Moderate,Clear,Van,Same Day,Clothing,6.09,Large,Card on Delivery,0,6,33.0,34.3,Mixed,Verified,Moderate,122,133.0
+DLV0049462,2025-06-09,19,16,Abu Dhabi,Suburban,AUH-2,8.92,Heavy,Dust,Car,Standard,Clothing,0.89,Small,Cash on Delivery,7,3,34.0,36.5,Highway,Verified,Easy,103,73.0
+DLV0236327,2026-04-17,14,9,Sharjah,Urban,SHJ-1,19.46,Moderate,Hot,Car,Standard,Household,14.93,Large,Prepaid,5,14,100.0,24.0,Mixed,Verified,Easy,86,81.3
+DLV0213500,2024-11-06,14,36,Abu Dhabi,Urban,AUH-3,12.26,Light,Clear,Motorcycle,Standard,Clothing,1.51,Medium,Prepaid,7,14,59.0,38.7,Highway,Verified,Easy,85,54.0
+DLV0093934,2026-05-19,18,53,Dubai,Suburban,DXB-1,16.14,Heavy,Hot,Motorcycle,Standard,Documents,0.14,Small,Prepaid,1,2,97.0,40.2,Local Roads,Verified,Moderate,84,87.3
+DLV0243271,2024-02-25,18,0,Dubai,Urban,DXB-3,19.54,Heavy,Hot,Motorcycle,Same Day,Clothing,1.51,Medium,Prepaid,4,14,-12.0,40.8,Highway,Verified,Easy,95,84.7
+DLV0142041,2024-10-07,12,26,Dubai,Urban,DXB-1,6.7,Moderate,Clear,Van,Standard,Grocery,0.96,Small,Card on Delivery,5,11,27.0,40.6,Highway,Verified,Easy,68,51.9
+DLV0127081,2026-02-11,19,0,Abu Dhabi,Urban,AUH-3,21.94,Heavy,Rain,Motorcycle,Standard,Grocery,1.73,Medium,Prepaid,7,3,19.0,48.9,Local Roads,Verified,Easy,103,166.5
+DLV0063009,2026-02-03,7,20,Sharjah,Suburban,SHJ-1,19.28,Light,Clear,Van,Standard,Food,5.56,Medium,Prepaid,4,3,40.0,28.8,Mixed,Verified,Easy,95,43.8
+DLV0098106,2025-04-12,11,17,Fujairah,Urban,FUJ-1,11.31,Light,Hot,Electric Van,Standard,Clothing,0.79,Small,Prepaid,3,15,73.0,49.8,Mixed,Verified,Easy,74,56.3
+DLV0208048,2025-07-08,22,6,Sharjah,Urban,SHJ-2,11.24,Light,Hot,Car,Standard,Grocery,2.87,Medium,Cash on Delivery,6,11,123.0,26.8,Mixed,Verified,Moderate,101,68.4
+DLV0008422,2025-06-13,8,50,Ajman,Rural,AJM-3,19.73,Moderate,Clear,Van,Same Day,Electronics,0.52,Small,Prepaid,0,16,8.0,31.3,Mixed,Verified,Difficult,67,73.1
+DLV0152115,2025-10-25,16,21,Dubai,Urban,DXB-2,10.46,Moderate,Clear,Car,Standard,Clothing,1.5,Small,Prepaid,4,10,7.0,51.3,Highway,Partial,Difficult,71,68.2
+DLV0080414,2024-08-22,17,13,Dubai,Suburban,DXB-3,18.24,Moderate,Clear,Motorcycle,Standard,Grocery,0.98,Small,Prepaid,0,5,52.0,35.1,Mixed,Partial,Moderate,76,58.1
+DLV0022067,2025-07-11,21,29,Ras Al Khaimah,Rural,RAK-1,23.69,Light,Clear,Van,Express,Food,1.12,Small,Prepaid,1,12,22.0,29.8,Local Roads,,Moderate,67,76.1
+DLV0018420,2025-12-27,10,46,Abu Dhabi,Urban,AUH-1,23.71,Heavy,Dust,Car,Express,Clothing,0.52,Small,Prepaid,0,2,42.0,39.9,Mixed,Verified,Easy,62,81.2
+DLV0133289,2024-05-27,11,14,Abu Dhabi,Suburban,AUH-2,7.53,Heavy,Clear,Car,Same Day,Food,2.8,Medium,Prepaid,3,14,95.0,21.4,Local Roads,Verified,Easy,70,69.6
+DLV0074353,2026-03-01,15,2,Abu Dhabi,Urban,AUH-2,6.27,Light,Hot,Van,Express,Clothing,1.46,Small,Prepaid,2,3,85.0,19.2,Local Roads,Verified,Easy,34,13.0
+DLV0029775,2024-04-23,18,47,Abu Dhabi,Suburban,AUH-3,17.49,Moderate,Hot,Car,Same Day,Food,2.05,Medium,Prepaid,1,8,122.0,24.2,Mixed,Verified,Moderate,80,89.2
+DLV0130107,2025-08-12,11,36,Sharjah,Urban,SHJ-2,4.58,Moderate,Clear,Van,Standard,Household,5.13,Medium,Cash on Delivery,1,11,10.0,50.5,Local Roads,Verified,Easy,55,31.6
+DLV0174307,2026-04-12,15,7,Sharjah,Rural,SHJ-2,26.66,Moderate,Clear,Car,Same Day,Household,30.0,Large,Prepaid,2,12,32.0,33.0,Mixed,Verified,Easy,96,103.1
+DLV0181960,2024-12-02,10,33,Fujairah,Urban,FUJ-1,4.96,Light,Hot,Motorcycle,Standard,Documents,0.62,Small,Prepaid,0,13,42.0,46.4,Local Roads,Verified,Easy,56,42.7
+DLV0008840,2026-03-03,20,56,Sharjah,Suburban,SHJ-3,14.64,Moderate,Clear,Car,Standard,Household,9.9,Large,Prepaid,5,4,131.0,39.6,Local Roads,Verified,Easy,92,71.3
+DLV0188197,2025-05-24,10,12,Sharjah,Urban,SHJ-3,27.2,Heavy,Hot,Motorcycle,Express,Household,4.9,Medium,Prepaid,0,15,53.0,28.3,Mixed,Verified,Moderate,61,77.4
+DLV0179897,2025-04-02,12,53,Abu Dhabi,Urban,AUH-1,11.57,Moderate,Clear,Electric Van,Express,Food,0.8,Small,Prepaid,0,5,18.0,33.3,Local Roads,Verified,Difficult,34,61.0
+DLV0216902,2026-07-30,17,45,Sharjah,Urban,SHJ-1,9.25,HEAVY ,Clear,Electric Van,Standard,Clothing,0.76,Small,Prepaid,2,2,55.0,36.0,Local Roads,Verified,Easy,45,32.0
+DLV0170436,2024-11-24,21,59,Dubai,Suburban,DXB-1,27.15,Light,Clear,Car,Standard,Clothing,2.08,Medium,Prepaid,6,17,56.0,34.0,Mixed,Verified,Easy,112,93.7
+DLV0131447,2026-04-19,10,45,Abu Dhabi,Urban,AUH-2,3.83,Light,Clear,Motorcycle,Express,Household,7.79,Large,Prepaid,0,3,89.0,33.0,Highway,Verified,Easy,24,12.6
+DLV0109456,2026-06-23,17,30,Sharjah,Suburban,SHJ-2,27.07,Heavy,Clear,Van,Standard,Household,12.19,Large,Prepaid,6,2,47.0,30.6,Mixed,Verified,Moderate,108,158.8
+DLV0221715,2026-04-01,21,3,Ras Al Khaimah,Urban,RAK-2,7.51,Heavy,Hot,Car,Standard,Electronics,1.08,Small,Cash on Delivery,7,6,19.0,27.8,Local Roads,Verified,Easy,79,87.2
+DLV0031890,2025-08-21,22,53,Ras Al Khaimah,Urban,RAK-3,4.28,Light,Clear,Electric Van,Standard,Food,2.27,Medium,Prepaid,3,15,86.0,42.9,Highway,Partial,Moderate,52,47.6
+DLV0239718,2025-08-10,9,45,Dubai,Suburban,DXB-1,23.55,Heavy,Hot,Van,Standard,Food,2.3,Medium,Prepaid,4,14,132.0,32.0,Local Roads,Verified,Easy,95,144.8
+DLV0216883,2026-05-16,11,36,Sharjah,Rural,SHJ-1,18.34,Light,Clear,Van,Standard,Documents,0.55,Small,Cash on Delivery,4,2,22.0,37.0,Local Roads,Verified,Easy,80,69.2
+DLV0022101,2025-09-06,16,45,Ajman,Suburban,AJM-2,19.58,Heavy,Hot,Electric Van,Standard,Clothing,1.34,Small,Prepaid,0,14,54.0,41.3,Highway,Verified,Easy,62,68.7
+DLV0117925,2024-07-20,10,27,Abu Dhabi,Urban,AUH-3,9.88,Light,Clear,Motorcycle,Standard,Electronics,1.98,Medium,Prepaid,6,14,23.0,43.5,Mixed,Verified,Moderate,80,73.8
+DLV0090938,2026-02-12,14,59,Abu Dhabi,Urban,AUH-1,9.5,Light,Clear,Motorcycle,Standard,Food,0.96,Small,Prepaid,2,3,99.0,34.9,Mixed,Verified,Easy,58,30.0
+DLV0198484,2025-01-14,16,32,Sharjah,Urban,SHJ-1,18.69,Heavy,Hot,Motorcycle,Express,Household,14.87,Large,Prepaid,1,2,117.0,31.0,Highway,Verified,Easy,40,77.3
+DLV0044428,2026-08-30,13,54,abu dhabi ,Suburban,AUH-1,35.21,Moderate,Hot,Van,Express,Household,10.77,Large,Prepaid,1,14,97.0,28.8,Local Roads,Verified,Easy,82,94.2
+DLV0013956,2026-05-07,18,22,Sharjah,Urban,SHJ-2,17.0,Moderate,Clear,Motorcycle,Standard,Documents,0.46,Small,Prepaid,5,3,3.0,48.6,Mixed,Verified,Difficult,83,93.0
+DLV0048473,2026-04-04,17,52,Sharjah,Urban,SHJ-2,8.96,Heavy,Clear,Car,Standard,Food,0.74,Small,Prepaid,7,3,117.0,35.7,Highway,Verified,Moderate,90,78.4
+DLV0016007,2025-06-26,17,13,Ajman,Rural,AJM-2,28.35,Moderate,Clear,Motorcycle,Express,Grocery,1.09,Small,Prepaid,0,15,144.0,20.2,Highway,Verified,Easy,78,49.6
+DLV0167603,2026-03-08,10,31,Dubai,Urban,DXB-3,16.64,Heavy,Hot,motor cycle,Standard,Food,1.0,Small,Prepaid,7,10,38.0,43.3,Mixed,Verified,Easy,103,96.3
+DLV0104854,2025-08-22,14,11,Abu Dhabi,Urban,AUH-3,5.47,Moderate,Dust,Van,Standard,Household,8.22,Large,Prepaid,6,4,81.0,43.6,Mixed,Verified,Easy,74,62.3
+DLV0068610,2024-08-10,18,16,Abu Dhabi,Urban,AUH-2,7.35,Light,Clear,Van,Standard,Grocery,1.49,Small,Card on Delivery,0,6,64.0,39.9,Mixed,Verified,Easy,52,23.7
+DLV0008053,2024-12-26,17,25,Ras Al Khaimah,Urban,RAK-3,11.03,Moderate,Hot,Van,Standard,Documents,0.3,Small,Cash on Delivery,2,5,45.0,36.2,Mixed,Verified,Easy,55,49.5
+DLV0071850,2024-02-03,19,21,Abu Dhabi,Suburban,AUH-2,26.24,Moderate,Hot,Car,Standard,Household,1.92,Medium,Prepaid,6,17,44.0,25.7,Local Roads,Verified,Difficult,105,113.1
+DLV0053651,2024-05-10,22,34,Abu Dhabi,Rural,AUH-1,19.94,Light,Hot,Motorcycle,Standard,Electronics,2.27,Medium,Prepaid,1,5,18.0,40.5,Mixed,Verified,Moderate,84,54.1
+DLV0242113,2025-10-21,17,36,Abu Dhabi,Urban,AUH-2,1.75,Heavy,Clear,Car,Standard,Clothing,1.44,Small,Cash on Delivery,3,6,97.0,16.5,Local Roads,Verified,Easy,46,19.2
+DLV0150468,2026-06-03,14,25,Fujairah,Rural,FUJ-3,18.63,Moderate,Hot,Car,Standard,Electronics,2.01,Medium,Prepaid,0,9,53.0,38.6,Mixed,Verified,Moderate,63,77.9
+DLV0010461,2024-05-29,19,40,Umm Al Quwain,Urban,UAQ-3,12.33,Heavy,Clear,Electric Van,Standard,Food,2.48,Medium,Cash on Delivery,1,12,74.0,32.9,Highway,Verified,Moderate,66,81.9
+DLV0149974,2025-09-14,8,0,Ras Al Khaimah,Suburban,RAK-1,10.97,Moderate,Clear,Car,Standard,Household,5.28,Medium,Cash on Delivery,0,16,110.0,23.5,Highway,Verified,Moderate,42,28.5
+DLV0192418,2025-11-06,20,38,Dubai,Urban,DXB-3,6.1,Moderate,Clear,Motorcycle,Standard,Food,0.94,Small,Card on Delivery,1,15,126.0,22.3,Mixed,Partial,Easy,39,52.2
+DLV0176914,2026-05-25,22,23,Dubai,Suburban,DXB-2,13.85,Light,Hot,Car,Express,Clothing,1.87,Medium,Prepaid,1,11,110.0,35.6,Mixed,Partial,Moderate,35,44.1
+DLV0165322,2026-02-24,19,21,Sharjah,Suburban,SHJ-2,8.66,Moderate,Clear,Car,Express,Documents,0.56,Small,Prepaid,2,3,107.0,29.4,Mixed,Verified,Moderate,27,21.0
+DLV0006275,2025-08-09,13,3,Abu Dhabi,Urban,AUH-2,8.12,Moderate,Clear,Motorcycle,Standard,Food,0.75,Small,Prepaid,7,16,17.0,26.4,Mixed,Verified,Moderate,94,58.2
+DLV0005318,2025-10-28,22,15,Ras Al Khaimah,Urban,RAK-2,13.97,Light,Hot,Van,Same Day,Clothing,1.87,Medium,Cash on Delivery,2,8,92.0,25.1,Local Roads,Unverified,Easy,79,73.5
+DLV0059574,2024-12-31,19,50,Abu Dhabi,Suburban,AUH-1,9.66,Heavy,Hot,Car,Same Day,Documents,0.33,Small,Prepaid,4,15,50.0,39.1,Highway,Verified,Moderate,84,76.7
+DLV0083595,2025-12-20,13,54,Abu Dhabi,Urban,AUH-2,3.96,Light,Clear,Car,Standard,Grocery,1.64,Medium,Prepaid,3,2,135.0,34.1,Mixed,Verified,Moderate,77,41.1
+DLV0014534,2024-06-11,19,36,Abu Dhabi,Suburban,AUH-2,16.81,Heavy,Hot,Motorcycle,Standard,Food,1.31,Small,Cash on Delivery,4,7,132.0,32.7,Local Roads,Partial,Easy,84,119.0
+DLV0114982,2024-10-09,9,55,Sharjah,Suburban,SHJ-2,19.89,Heavy,Hot,Motorcycle,Express,Documents,0.27,Small,Cash on Delivery,1,13,118.0,36.7,Local Roads,Verified,Easy,58,100.6
+DLV0236307,2024-09-08,17,45,abu dhabi ,Urban,AUH-2,12.64,Light,Clear,Car,Standard,Documents,1.1,Small,Prepaid,0,15,89.0,37.3,Highway,Verified,Easy,67,30.2
+DLV0017337,2026-06-04,7,54,Fujairah,Urban,FUJ-2,16.64,Heavy,Hot,Car,Express,Food,1.33,Small,Cash on Delivery,1,13,35.0,22.3,Highway,Verified,Easy,49,69.1
+DLV0157803,2025-10-31,14,5,Sharjah,Urban,SHJ-1,28.89,Moderate,Hot,Car,Standard,Food,,Medium,Cash on Delivery,1,12,113.0,23.7,Mixed,Verified,Difficult,108,90.4
+DLV0180502,2024-11-28,15,5,Dubai,Suburban,DXB-2,16.02,Moderate,Clear,Van,Standard,Electronics,1.66,Medium,Prepaid,6,16,95.0,38.9,Highway,Verified,Easy,94,85.4
+DLV0014520,2025-02-06,18,50,Sharjah,Urban,SHJ-2,21.87,Heavy,Clear,Van,Standard,Food,4.71,Medium,Prepaid,0,14,80.0,36.3,Local Roads,Verified,Easy,81,110.4
+DLV0061508,2024-10-18,19,54,Sharjah,Suburban,SHJ-1,10.85,Light,Clear,Van,Standard,Food,3.03,Medium,Prepaid,4,16,,33.0,Mixed,Verified,Difficult,67,66.0
+DLV0057237,2026-06-25,10,57,Abu Dhabi,Urban,AUH-3,1.65,Moderate,Clear,Motorcycle,Standard,Household,10.72,Large,Prepaid,3,18,128.0,41.6,Mixed,Verified,Easy,52,35.1
+DLV0215735,2025-07-04,20,3,Abu Dhabi,Suburban,AUH-1,,Light,Clear,Motorcycle,Standard,Grocery,1.83,Medium,Prepaid,2,6,63.0,37.2,Highway,Partial,Moderate,66,31.6
+DLV0140575,2025-03-16,9,5,Sharjah,Urban,SHJ-2,11.5,Heavy,Clear,Van,Same Day,Clothing,1.44,Small,Prepaid,1,2,143.0,32.2,Local Roads,Verified,Difficult,51,87.2
+DLV0121642,2024-01-14,17,30,Abu Dhabi,Urban,AUH-2,3.75,Heavy,Clear,Car,Standard,Documents,0.17,Small,Prepaid,4,17,123.0,40.3,Local Roads,Verified,Moderate,69,47.7
+DLV0104741,2026-03-30,14,20,Dubai,Urban,DXB-3,1.25,Heavy,Clear,Van,Standard,Documents,0.26,Small,Prepaid,5,15,82.0,39.0,Local Roads,Verified,Easy,56,64.0
+DLV0042459,2024-12-20,21,8,Dubai,Urban,DXB-2,9.36,Light,Hot,Motorcycle,Standard,Household,7.36,Large,Prepaid,0,3,12.0,35.2,Mixed,Verified,Easy,56,28.3
+DLV0028574,2025-02-03,17,33,Ras Al Khaimah,Rural,RAK-1,30.66,Light,Fog,Car,Express,Grocery,1.15,Small,Cash on Delivery,0,6,,26.8,Mixed,Verified,Difficult,73,70.1
+DLV0132639,2026-08-09,22,59,Abu Dhabi,Urban,AUH-3,14.63,Light,Hot,Van,Standard,Clothing,1.21,Small,Cash on Delivery,2,7,67.0,30.5,Local Roads,Verified,Easy,71,41.2
+DLV0141516,2025-06-17,13,46,Ras Al Khaimah,Urban,RAK-3,3.74,Moderate,Clear,Car,Express,Documents,0.58,Small,Prepaid,2,2,144.0,33.6,Local Roads,Verified,Easy,23,32.7
+DLV0080030,2025-05-28,20,6,Umm Al Quwain,Suburban,UAQ-2,10.56,Moderate,Clear,Van,Standard,Electronics,1.36,Small,Prepaid,6,15,38.0,43.3,Mixed,Unverified,Moderate,95,102.5
+DLV0219252,2025-08-16,22,42,Fujairah,Suburban,FUJ-1,39.76,Moderate,Hot,Motorcycle,Standard,Food,2.16,Medium,Prepaid,1,18,119.0,25.8,Mixed,Partial,Difficult,104,116.9
+DLV0113900,2024-10-15,22,48,Ras Al Khaimah,Urban,RAK-2,6.83,Light,Hot,Motorcycle,Standard,Clothing,0.58,Small,Prepaid,7,17,43.0,37.8,Mixed,Verified,Moderate,78,75.6
+DLV0205368,2024-07-21,17,42,Dubai,Urban,DXB-1,10.35,Moderate,Dust,Van,Same Day,Food,5.79,Medium,Prepaid,4,10,36.0,39.3,Local Roads,Verified,Difficult,88,93.6
+DLV0230345,2026-09-23,12,43,Dubai,Urban,DXB-3,,Moderate,Hot,Electric Van,Standard,Household,3.89,Medium,Prepaid,5,7,18.0,41.2,Local Roads,Verified,Easy,86,77.5
+DLV0240150,2025-04-02,19,58,Abu Dhabi,Urban,AUH-1,18.25,Heavy,Hot,Van,Standard,Clothing,4.68,Medium,Prepaid,2,6,42.0,27.8,Mixed,Partial,Easy,79,92.7
+DLV0063223,2024-12-28,17,14,Abu Dhabi,Urban,AUH-3,5.53,Moderate,Clear,Car,Standard,Clothing,0.9,Small,Prepaid,1,7,53.0,45.4,Mixed,Verified,Easy,56,44.9
+DLV0137186,2024-01-09,19,35,Sharjah,Suburban,SHJ-2,14.74,Heavy,Hot,Van,Standard,Clothing,3.37,Medium,Prepaid,6,2,38.0,40.6,Local Roads,Partial,Moderate,108,118.8
+DLV0221964,2025-06-19,9,40,Ras Al Khaimah,Urban,RAK-1,9.0,Light,Hot,Motorcycle,Standard,Documents,0.37,Small,Cash on Delivery,6,14,102.0,36.6,Mixed,Verified,Easy,80,76.2
+DLV0126651,2026-07-07,9,41,Abu Dhabi,Suburban,AUH-1,14.54,Heavy,Rain,Car,Standard,Electronics,0.96,Small,Prepaid,5,11,64.0,33.4,Mixed,Partial,Difficult,92,101.7
+DLV0132103,2026-06-21,13,42,Dubai,Urban,DXB-1,26.56,Heavy,Clear,Car,Standard,Clothing,0.89,Small,Cash on Delivery,6,11,111.0,28.9,Mixed,Verified,Easy,124,123.5
+DLV0150983,2025-03-19,10,20,Abu Dhabi,Urban,AUH-3,6.3,Moderate,Hot,Motorcycle,Standard,Documents,0.24,Small,Cash on Delivery,4,16,12.0,35.1,Mixed,Verified,Easy,60,59.0
+DLV0129225,2024-02-09,18,29,Sharjah,Urban,SHJ-3,18.99,Heavy,Clear,Van,Same Day,Documents,0.12,Small,Prepaid,0,7,87.0,23.6,Local Roads,Verified,Moderate,73,79.6
+DLV0155231,2026-08-07,12,35,Abu Dhabi,Urban,AUH-1,8.13,Moderate,Hot,Van,Standard,Documents,0.47,Small,Prepaid,0,9,143.0,44.5,Mixed,Partial,Easy,52,38.9
+DLV0045451,2025-09-08,16,11,Abu Dhabi,Urban,AUH-3,11.65,Moderate,Hot,Van,Standard,Clothing,1.66,Medium,Prepaid,3,15,77.0,32.5,Mixed,Verified,Moderate,73,61.2
+DLV0156705,2026-04-22,22,4,Fujairah,Suburban,FUJ-3,12.76,Moderate,Clear,Car,Standard,Clothing,0.6,Small,Card on Delivery,4,1,4.0,45.7,Mixed,Verified,Difficult,87,63.0
+DLV0205778,2025-11-18,17,55,Sharjah,Urban,SHJ-2,24.85,Heavy,Clear,Electric Van,Standard,Documents,0.47,Small,Prepaid,6,5,93.0,39.8,Mixed,Verified,Moderate,114,134.0
+DLV0216062,2024-11-18,20,31,Ajman,Urban,AJM-2,20.3,Moderate,Clear,Van,Standard,Electronics,0.34,Small,Prepaid,3,10,40.0,37.5,Local Roads,Unverified,Difficult,90,122.1
+DLV0028698,2026-01-20,13,5,Ajman,Urban,AJM-1,5.51,Moderate,Clear,Car,Standard,Grocery,0.98,Small,Prepaid,7,4,112.0,38.9,Highway,Verified,Easy,91,52.7
+DLV0112296,2024-07-10,16,31,Abu Dhabi,Urban,AUH-2,27.86,Heavy,Clear,Car,Standard,Food,0.83,Small,Cash on Delivery,6,1,25.0,41.9,Mixed,Verified,Easy,113,122.7
+DLV0132195,2024-02-25,17,21,Dubai,Suburban,DXB-3,8.79,Light,Clear,Van,Standard,Grocery,1.0,Small,Prepaid,4,6,111.0,32.2,Local Roads,Verified,Moderate,63,52.1
+DLV0175690,2025-03-14,16,50,Dubai,Urban,DXB-3,14.17,Heavy,Hot,Motorcycle,Standard,Food,0.77,Small,Card on Delivery,0,16,28.0,28.7,Mixed,Verified,Easy,60,60.0
+DLV0148890,2024-03-12,21,20,Dubai,Urban,DXB-2,4.48,Moderate,Hot,Car,Standard,Documents,0.12,Small,Prepaid,1,13,102.0,29.0,Local Roads,Verified,Moderate,56,54.2
+DLV0075474,2025-06-06,11,38,Ajman,Suburban,AJM-3,11.59,Moderate,Hot,Car,Standard,Documents,0.23,Small,Cash on Delivery,6,17,49.0,36.2,Mixed,Unverified,Moderate,84,92.5
+DLV0177341,2026-05-20,10,52,Dubai,Suburban,DXB-1,13.4,Light,Clear,Motorcycle,Express,Clothing,1.59,Medium,Prepaid,1,5,106.0,36.0,Local Roads,Partial,Easy,44,49.1
+DLV0223134,2024-01-10,10,9,Sharjah,Urban,SHJ-1,7.7,Light,Clear,Van,Standard,Household,5.84,Medium,Cash on Delivery,6,7,14.0,30.1,Local Roads,Verified,Easy,83,58.7
+DLV0102470,2026-05-13,10,1,Fujairah,Urban,FUJ-2,12.0,Light,Hot,Car,Standard,Documents,0.26,Small,Cash on Delivery,0,1,49.0,33.4,Mixed,Verified,Easy,63,38.4
+DLV0013650,2025-01-19,9,5,Dubai,Rural,DXB-2,36.83,Heavy,Clear,Electric Van,Standard,Clothing,0.67,Small,Prepaid,5,17,22.0,29.3,Local Roads,Verified,Moderate,115,197.4
+DLV0237611,2024-08-17,11,15,Dubai,Suburban,DXB-2,10.86,Moderate,Clear,Motorcycle,Standard,Documents,0.12,Small,Cash on Delivery,2,6,101.0,37.4,Local Roads,Unverified,Moderate,71,73.3
+DLV0068105,2026-04-10,18,49,Dubai,Urban,DXB-3,9.43,Light,Hot,Van,Standard,Household,2.82,Medium,Card on Delivery,3,8,69.0,30.2,Local Roads,Verified,Moderate,64,66.4
+DLV0234949,2026-03-09,17,16,Dubai,Urban,DXB-2,13.21,Heavy,Hot,Car,Standard,Household,2.35,Medium,Prepaid,5,5,26.0,48.4,Highway,Verified,Easy,104,67.0
+DLV0197705,2025-10-23,16,2,Abu Dhabi,Suburban,AUH-1,15.52,Heavy,Clear,Motorcycle,Standard,Grocery,0.6,Small,Prepaid,2,8,2.0,42.3,Mixed,Verified,Moderate,53,59.4
+DLV0169480,2026-09-17,19,54,Dubai,Suburban,DXB-3,6.19,Light,Clear,Van,Same Day,Electronics,1.52,Medium,Cash on Delivery,6,13,117.0,37.6,Highway,Verified,Moderate,84,74.1
+DLV0006944,23/06/2026,9,53,Dubai,Urban,DXB-2,7.49,Heavy,Clear,Motorcycle,Standard,Food,2.07,Medium,Cash on Delivery,5,11,32.0,49.6,Local Roads,Partial,Easy,82,65.6
+DLV0149472,2025-08-04,21,30,Dubai,Urban,DXB-2,20.34,Moderate,Clear,Motorcycle,Standard,Household,4.37,Medium,Prepaid,5,13,95.0,34.5,Highway,Partial,Difficult,83,112.0
+DLV0159604,2024-08-31,13,4,Abu Dhabi,Urban,AUH-3,10.67,Moderate,Clear,Motorcycle,Standard,Documents,0.6,Small,Prepaid,0,14,123.0,20.5,Local Roads,Verified,Easy,60,43.0
+DLV0030625,2025-07-27,19,31,Ras Al Khaimah,Urban,RAK-3,450.0,Light,Clear,Car,Standard,Electronics,1.26,Small,Prepaid,7,10,138.0,35.2,Local Roads,Verified,Easy,68,45.9
+DLV0084418,2024-10-27,12,57,Ajman,Urban,AJM-1,16.56,Moderate,Rain,Van,Standard,Clothing,1.28,Small,Prepaid,7,18,42.0,32.9,Mixed,Verified,Easy,100,203.4
+DLV0234371,2024-08-04,20,18,Sharjah,Suburban,SHJ-2,32.06,Light,Clear,Motorcycle,Same Day,Documents,0.27,Small,Prepaid,2,13,100.0,39.0,Local Roads,Verified,Moderate,114,63.7
+DLV0143051,2024-10-09,19,16,Dubai,Suburban,DXB-2,11.77,Moderate,Hot,Van,Standard,Grocery,3.15,Medium,Prepaid,3,15,98.0,26.1,Highway,Verified,Moderate,62,49.2
+DLV0085485,2026-05-19,17,29,Abu Dhabi,Suburban,AUH-1,17.12,Heavy,Clear,Motorcycle,Standard,Documents,0.2,Small,Prepaid,4,3,20.0,40.3,Local Roads,Verified,Moderate,94,123.1
+DLV0074622,2025-12-08,19,42,Ras Al Khaimah,Urban,RAK-2,10.55,Heavy,Clear,Motorcycle,Standard,Household,13.0,Large,Prepaid,0,14,16.0,30.4,Highway,Verified,Difficult,40,58.0
+DLV0079615,2025-06-15,18,49,Sharjah,Urban,SHJ-1,20.56,Heavy,Hot,Van,Standard,Food,1.02,Small,Prepaid,4,12,57.0,40.0,Local Roads,Partial,Easy,82,115.7
+DLV0146519,2025-09-18,8,16,Dubai,Urban,DXB-3,13.23,Heavy,Hot,Motorcycle,Express,Clothing,1.67,Medium,Prepaid,2,17,16.0,38.0,Local Roads,Partial,Moderate,52,64.5
+DLV0128065,2025-05-08,11,13,Ajman,Urban,AJM-1,2.64,Moderate,Clear,Motorcycle,Same Day,Household,4.88,Medium,Prepaid,2,7,68.0,36.0,Local Roads,Verified,Easy,46,33.7
+DLV0195041,2025-01-30,18,29,Abu Dhabi,Urban,AUH-1,5.91,Moderate,Dust,Motorcycle,Standard,Household,2.43,Medium,Cash on Delivery,5,8,112.0,31.9,Local Roads,Verified,Moderate,83,50.8
+DLV0111254,2025-08-22,29,10,Abu Dhabi,Suburban,AUH-2,13.89,Moderate,Clear,Motorcycle,Standard,Food,2.98,Medium,Prepaid,5,7,21.0,36.9,Local Roads,Verified,Difficult,86,86.5
+DLV0134511,2024-10-27,17,47,Sharjah,Urban,SHJ-1,17.65,Moderate,Clear,Motorcycle,Standard,Electronics,0.76,Small,Prepaid,4,9,113.0,31.7,Mixed,Verified,Moderate,107,81.8
+DLV0206690,2025-12-20,13,28,Sharjah,Urban,SHJ-3,12.78,Moderate,Clear,Electric Van,Standard,Household,15.81,Large,Prepaid,0,12,130.0,42.2,Mixed,Verified,Easy,58,65.4
+DLV0168699,2026-03-23,8,56,Dubai,Suburban,DXB-3,29.47,Light,Hot,Motorcycle,Standard,Food,0.82,Small,Cash on Delivery,1,12,94.0,28.4,Local Roads,Verified,Moderate,76,80.1
+DLV0045295,2025-06-02,16,14,Dubai,Urban,DXB-1,9.94,Heavy,Clear,Van,Standard,Grocery,1.87,Medium,Cash on Delivery,5,15,36.0,30.3,Highway,Verified,Moderate,92,55.3
+DLV0060673,2025-06-23,12,53,Dubai,Urban,DXB-3,14.69,Light,Hot,Van,Standard,Food,1.94,Medium,Card on Delivery,5,6,3.0,41.8,Mixed,Verified,Difficult,90,99.6
+DLV0113706,2025-06-27,9,30,Dubai,Rural,DXB-1,18.12,Heavy,Clear,Motorcycle,Express,Documents,0.13,Small,Prepaid,2,10,32.0,26.9,Local Roads,Verified,Moderate,61,93.8
+DLV0204763,2024-10-20,17,41,Ras Al Khaimah,Urban,RAK-2,16.68,Heavy,Clear,Motorcycle,Standard,Documents,0.2,Small,Cash on Delivery,6,3,53.0,39.8,Mixed,Verified,Easy,109,118.0
+DLV0085711,2024-02-19,9,44,Dubai,Urban,DXB-3,17.42,Light,Hot,Van,Standard,Documents,0.48,Small,Prepaid,6,10,81.0,26.8,Mixed,Partial,Easy,97,69.4
+DLV0031753,2024-06-11,21,45,Abu Dhabi,Suburban,AUH-3,18.27,Moderate,Fog,Car,Standard,Electronics,1.55,Medium,Cash on Delivery,0,6,6.0,43.1,Mixed,Verified,Difficult,75,112.2
+DLV0219278,2025-01-30,19,59,Abu Dhabi,Suburban,AUH-1,13.33,Light,Hot,Car,Same Day,Household,6.18,Large,Card on Delivery,3,3,76.0,34.9,Highway,Verified,Easy,68,40.8
+DLV0189702,2024-03-27,18,47,Abu Dhabi,Urban,AUH-3,4.54,Heavy,Clear,Car,Standard,Food,5.35,Medium,Prepaid,2,18,100.0,31.3,Highway,Verified,Easy,51,39.6
+DLV0187778,2024-10-23,21,6,Ajman,Suburban,AJM-1,13.95,Moderate,Clear,Motorcycle,Express,Clothing,1.09,Small,Prepaid,0,16,104.0,33.5,Mixed,Verified,Moderate,29,40.8
+DLV0179571,2025-06-23,17,5,Abu Dhabi,Suburban,AUH-2,9.98,Heavy,Clear,Van,Standard,Electronics,1.03,Small,Prepaid,4,16,88.0,36.7,Highway,Verified,Easy,69,77.2
+DLV0159203,2026-04-18,7,41,Abu Dhabi,Suburban,AUH-3,17.28,Light,Hot,Van,Same Day,Household,5.33,Medium,Prepaid,0,18,30.0,35.2,Local Roads,Verified,Moderate,70,46.8
+DLV0187528,2025-10-26,13,54,Dubai,Suburban,DXB-1,18.37,Moderate,Clear,Car,Standard,Clothing,0.43,Small,Cash on Delivery,3,4,121.0,18.3,Mixed,Verified,Moderate,90,62.2
+DLV0037768,2025-04-03,22,48,Sharjah,Urban,SHJ-3,36.27,Moderate,Hot,Van,Standard,Documents,0.17,Small,Prepaid,1,15,32.0,33.4,Highway,Verified,Easy,115,77.8
+DLV0230731,2025-07-09,14,5,Dubai,Suburban,DXB-2,26.87,Light,Hot,Van,Same Day,Grocery,1.48,Small,Prepaid,0,16,47.0,41.0,Highway,Verified,Easy,70,-30.0
+DLV0058338,2025-02-21,9,7,Dubai,Urban,DXB-3,17.7,Moderate,Clear,Electric Van,Express,Household,7.45,Large,Card on Delivery,2,5,109.0,49.2,Mixed,Partial,Easy,55,80.8
+DLV0145204,2025-05-01,10,39,Dubai,Urban,DXB-3,17.65,Moderate,Clear,Car,Same Day,Household,10.17,Large,Prepaid,5,2,58.0,30.0,Mixed,Verified,Moderate,74,68.8
+DLV0040533,2024-04-10,18,1,Ras Al Khaimah,Urban,RAK-3,4.08,Heavy,Hot,Van,Standard,Clothing,0.94,Small,Prepaid,5,18,25.0,19.4,Local Roads,Verified,Moderate,66,54.4
+DLV0106093,2026-04-14,22,45,Sharjah,Rural,SHJ-3,20.3,Light,Clear,Van,Standard,Documents,0.3,Small,Prepaid,6,18,139.0,30.2,Highway,,Easy,98,81.3
+DLV0187187,2024-01-17,21,55,Abu Dhabi,Urban,AUH-1,15.67,Light,Clear,Car,Standard,Household,3.52,Medium,Prepaid,2,12,71.0,29.6,Local Roads,Verified,Easy,68,38.8
+DLV0042889,2026-09-16,16,1,Fujairah,Suburban,FUJ-2,20.97,Heavy,Hot,Van,Same Day,Electronics,1.89,Medium,Prepaid,3,7,76.0,29.7,Local Roads,Partial,Easy,80,79.6
+DLV0080915,2026-04-13,20,32,Abu Dhabi,Suburban,AUH-3,12.22,Moderate,Clear,Van,Standard,Clothing,2.13,Medium,Cash on Delivery,7,13,2.0,35.4,Mixed,Verified,Easy,88,83.6
+DLV0015396,2026-06-20,19,49,Fujairah,Suburban,FUJ-2,36.97,Heavy,Hot,Van,Standard,Clothing,1.56,Medium,Prepaid,0,2,64.0,38.9,Mixed,Verified,Moderate,107,137.2
+DLV0166481,2024-03-25,14,26,Ras Al Khaimah,Urban,RAK-1,0.8,Light,Hot,Motorcycle,Express,Grocery,4.66,Medium,Prepaid,2,9,68.0,26.2,Highway,Verified,Easy,20,33.0
+DLV0048349,2026-03-08,17,30,Sharjah,Urban,SHJ-3,16.54,Moderate,Hot,Van,Standard,Documents,0.25,Small,Prepaid,7,4,127.0,35.4,Local Roads,Verified,Easy,106,80.7
+DLV0004511,2024-02-10,17,19,Dubai,Urban,DXB-3,17.37,Light,Clear,Motorcycle,Standard,Household,13.18,Large,Prepaid,7,4,113.0,36.8,Mixed,Verified,Easy,99,63.0
+DLV0153052,2024-05-16,12,59,Fujairah,Suburban,FUJ-1,28.26,Light,Clear,Van,Express,Electronics,0.68,Small,Prepaid,2,4,92.0,29.9,Highway,Verified,Moderate,76,48.4
+DLV0186121,2025-09-05,8,3,Dubai,Urban,DXB-2,3.99,Heavy,Clear,Van,Express,Electronics,1.05,Small,Prepaid,0,13,136.0,17.5,Mixed,Verified,Easy,18,29.4
+DLV0103774,2026-02-16,10,17,Ras Al Khaimah,Urban,RAK-2,5.79,Moderate,Dust,Car,Same Day,Grocery,2.76,Medium,Cash on Delivery,2,4,43.0,43.3,Local Roads,Verified,Easy,63,45.6
+DLV0160872,2026-03-05,18,47,Ajman,Urban,AJM-2,9.95,Heavy,Clear,Motorcycle,Standard,Household,5.51,Medium,Prepaid,6,9,127.0,33.8,Highway,Verified,Easy,84,79.4
+DLV0168765,2025-02-19,17,52,Dubai,Suburban,DXB-3,23.63,Heavy,Clear,Van,Standard,Clothing,2.89,Medium,Cash on Delivery,6,5,124.0,23.1,Local Roads,Verified,Moderate,112,139.0
+DLV0222730,2024-04-19,13,57,Ras Al Khaimah,Urban,RAK-2,18.9,Moderate,Hot,Motorcycle,Same Day,Clothing,1.13,Small,Prepaid,0,4,138.0,42.1,Mixed,Verified,Easy,93,31.2
+DLV0163114,2026-02-04,18,10,Umm Al Quwain,Rural,UAQ-3,17.78,Heavy,Clear,Van,Standard,Electronics,1.49,Small,Cash on Delivery,6,10,86.0,23.8,Local Roads,Verified,Easy,102,104.5
+DLV0184147,2024-02-23,15,9,Abu Dhabi,Urban,AUH-3,8.75,Heavy,Clear,Car,Express,Clothing,2.36,Medium,Cash on Delivery,2,17,29.0,38.2,Highway,Verified,Easy,44,55.2
+DLV0229286,2024-07-11,19,17,Dubai,Urban,DXB-1,4.42,Heavy,Clear,Van,Standard,Clothing,1.32,Small,Prepaid,7,13,49.0,40.2,Highway,Verified,Easy,98,56.1
+DLV0090532,2025-10-04,20,51,Dubai,Urban,DXB-1,47.63,Moderate,Clear,Car,Standard,Food,2.12,Medium,Prepaid,7,1,71.0,30.6,Highway,Verified,Easy,165,137.4
+DLV0134076,2025-07-03,18,45,Sharjah,Suburban,SHJ-3,29.6,HEAVY ,Rain,Motorcycle,Standard,Grocery,1.37,Small,Prepaid,7,15,15.0,37.0,Mixed,Verified,Easy,127,292.2
+DLV0049715,2026-08-02,16,5,Ajman,Urban,AJM-1,11.69,Moderate,Clear,Van,Standard,Food,4.11,Medium,Prepaid,4,9,89.0,29.4,Mixed,Partial,Easy,74,76.2
+DLV0228360,2025-12-26,10,34,Abu Dhabi,Urban,AUH-1,10.83,Heavy,Clear,Electric Van,Standard,Grocery,0.44,Small,Prepaid,0,3,9.0,37.9,Highway,Partial,Easy,60,38.0
+DLV0167325,2024-12-06,19,16,Dubai,Urban,DXB-2,23.1,Heavy,Clear,Motorcycle,Express,Electronics,2.27,Medium,Card on Delivery,0,3,86.0,28.1,Local Roads,Verified,Moderate,60,91.6
+DLV0049312,2024-04-21,14,1,Sharjah,Urban,SHJ-1,10.71,Moderate,Hot,Motorcycle,Express,Clothing,1.78,Medium,Prepaid,2,8,89.0,34.6,Local Roads,Verified,Easy,44,46.8
+DLV0039580,2026-02-17,22,47,Dubai,Suburban,DXB-2,18.49,Light,Clear,Motorcycle,Standard,Grocery,0.78,Small,Prepaid,1,12,83.0,27.2,Local Roads,Verified,Easy,70,1800.0
+DLV0030382,2024-10-24,9,33,Ras Al Khaimah,Urban,RAK-1,22.0,,Dust,Motorcycle,Standard,Household,4.95,Medium,Cash on Delivery,2,6,114.0,36.1,Mixed,Partial,Easy,81,89.1
+DLV0243873,2026-04-16,12,31,Dubai,Rural,DXB-3,22.95,Moderate,Dust,Van,Standard,Clothing,0.72,Small,Cash on Delivery,0,10,10.0,44.3,Local Roads,Verified,Easy,78,65.6
+DLV0036852,2026-04-05,15,37,Sharjah,Suburban,SHJ-3,19.11,Moderate,Hot,Van,Same Day,Electronics,2.24,Medium,Cash on Delivery,7,5,37.0,28.3,Mixed,Verified,Easy,121,64.5
+DLV0206897,2025-10-07,21,45,Abu Dhabi,Suburban,AUH-3,7.68,Moderate,Hot,Motorcycle,Standard,Food,9.34,Large,Card on Delivery,5,15,86.0,30.7,Local Roads,Verified,Easy,85,85.7
+DLV0062048,2024-05-04,20,57,Dubai,Urban,DXB-3,3.19,Light,Hot,Motorcycle,Same Day,Food,1.77,Medium,Cash on Delivery,2,11,5.0,45.3,Local Roads,Verified,Easy,43,32.5
+DLV0060746,2024-04-04,19,34,Sharjah,Urban,SHJ-1,28.94,Heavy,Clear,Van,Express,Clothing,2.54,Medium,Prepaid,0,11,109.0,36.3,Local Roads,Verified,Easy,63,142.3
+DLV0086585,2024-04-13,13,27,Abu Dhabi,Urban,AUH-2,25.22,Light,Clear,Van,Standard,Grocery,2.92,Medium,Prepaid,1,11,94.0,37.5,Highway,Verified,Easy,98,62.6
+DLV0216275,2025-01-16,22,17,Abu Dhabi,Urban,AUH-1,20.27,Light,Fog,Car,Express,Clothing,0.8,Small,Prepaid,2,18,115.0,34.7,Local Roads,Verified,Easy,64,80.3
+DLV0187861,2024-08-06,21,35,Abu Dhabi,Suburban,AUH-2,11.62,Light,Clear,Car,Standard,Electronics,1.32,Small,Prepaid,7,13,35.0,23.4,Local Roads,Verified,Easy,90,65.2
+DLV0124224,2026-01-11,22,20,Abu Dhabi,Urban,AUH-1,10.4,Light,Clear,Van,Standard,Documents,0.2,Small,Cash on Delivery,6,15,55.0,35.5,Mixed,Verified,Easy,86,66.0
+DLV0148176,2024-01-12,15,19,Ajman,Urban,AJM-2,4.46,Light,Clear,Car,Express,Grocery,0.39,Small,Cash on Delivery,2,14,143.0,28.9,Local Roads,Verified,Easy,35,27.3
+DLV0138997,2025-02-09,17,43,Ras Al Khaimah,Urban,RAK-2,16.42,Moderate,Hot,Motorcycle,Express,Grocery,1.08,Small,Prepaid,2,6,18.0,28.7,Highway,Verified,Moderate,51,19.0
+DLV0144805,2025-08-23,17,46,Ras Al Khaimah,Suburban,RAK-2,13.65,Heavy,Clear,Car,Same Day,Household,7.49,Large,Prepaid,7,1,117.0,27.2,Local Roads,Verified,Easy,89,119.4
+DLV0226857,2026-09-28,11,50,Dubai,Suburban,DXB-3,11.93,Light,Clear,Car,Standard,Food,0.78,Small,Prepaid,5,1,136.0,31.0,Local Roads,Verified,Easy,86,55.9
+DLV0039647,2025-08-06,14,4,Sharjah,Urban,SHJ-3,12.12,Light,Clear,Motorcycle,Express,Clothing,0.68,Small,Prepaid,1,14,111.0,40.4,Highway,Verified,Easy,44,
+DLV0011012,2025-02-08,19,21,Ras Al Khaimah,Rural,RAK-1,27.04,Moderate,Clear,Electric Van,Standard,Food,1.63,Medium,Cash on Delivery,5,12,7.0,40.4,Highway,Verified,Difficult,110,237.0
+DLV0183212,2025-03-14,11,16,Sharjah,Suburban,SHJ-2,11.56,Moderate,Rain,Electric Van,Standard,Electronics,0.98,Small,Prepaid,1,1,48.0,36.6,Highway,Partial,Moderate,48,54.3
+DLV0025555,2024-12-27,17,0,Dubai,Urban,DXB-2,19.18,Heavy,Clear,Car,Standard,electronicS,2.36,Medium,Prepaid,1,15,80.0,30.0,Highway,Partial,Moderate,60,87.2
+DLV0017979,2025-12-08,16,3,Ras Al Khaimah,Suburban,RAK-1,14.49,Moderate,Hot,Van,Standard,Household,9.46,Large,Prepaid,3,6,137.0,40.6,Mixed,Verified,Easy,81,76.2
+DLV0070356,2024-09-27,9,38,Abu Dhabi,Urban,AUH-3,1.83,Light,Hot,Van,Standard,Food,0.91,Small,Prepaid,3,12,7.0,45.3,Mixed,Verified,Easy,58,21.0
+DLV0030968,2024-11-06,13,48,Abu Dhabi,Rural,AUH-2,23.4,Heavy,Clear,Van,Express,Food,0.57,Small,Prepaid,1,12,108.0,31.9,Mixed,Verified,Moderate,59,79.2
+DLV0109547,2025-09-14,13,58,Umm Al Quwain,Urban,UAQ-3,6.16,Heavy,Hot,Car,Express,Grocery,1.07,Small,Prepaid,1,9,103.0,42.5,Highway,Verified,Easy,16,47.6
+DLV0100863,2025-03-13,10,17,Abu Dhabi,Suburban,AUH-2,10.6,Moderate,Clear,Car,Same Day,Documents,0.55,Small,Prepaid,3,14,12.0,25.4,Local Roads,Verified,Easy,78,56.4
+DLV0178375,2024-09-15,18,53,Dubai,Suburban,DXB-1,14.57,HEAVY ,Fog,Van,Express,Electronics,1.5,Small,Prepaid,0,11,19.0,36.7,Mixed,Partial,Easy,29,81.3
+DLV0040794,2025-06-03,16,43,Ras Al Khaimah,Urban,RAK-2,,Heavy,Clear,Electric Van,Standard,Electronics,1.21,Small,Prepaid,4,16,130.0,22.8,Local Roads,Verified,Easy,53,183.8
+DLV0127995,2025-05-13,17,5,Dubai,Urban,DXB-3,1.29,Moderate,Hot,Car,Standard,Food,1.77,Medium,Prepaid,0,15,94.0,27.9,Mixed,Partial,Difficult,40,40.6
+DLV0226514,2025-12-10,8,1,Sharjah,Urban,SHJ-1,14.32,Light,Clear,Van,Express,Food,0.72,Small,Prepaid,0,9,70.0,38.6,Highway,Verified,Easy,33,23.9
+DLV0052937,2026-03-03,11,17,Fujairah,Urban,FUJ-2,14.74,Moderate,Hot,Motorcycle,Standard,Grocery,1.2,Small,Prepaid,3,15,121.0,31.4,Mixed,Verified,Moderate,87,70.3
+DLV0185670,2026-04-22,19,5,Dubai,Urban,DXB-3,4.8,HEAVY ,Clear,Van,Express,Electronics,1.55,Medium,Prepaid,0,10,111.0,24.7,Mixed,Verified,Moderate,15,20.3
+DLV0016281,2025-02-18,9,34,Umm Al Quwain,Urban,UAQ-2,5.99,Heavy,Clear,motor cycle,Standard,Grocery,0.91,Small,Prepaid,0,4,141.0,31.9,Mixed,Verified,Easy,50,45.6
+DLV0071453,2024-04-15,8,45,Ajman,Urban,AJM-3,3.86,Moderate,Hot,Van,Standard,Documents,0.58,Small,Card on Delivery,3,12,64.0,48.1,Mixed,Verified,Easy,56,43.7
+DLV0227082,2024-07-13,8,27,Dubai,Urban,DXB-3,10.49,Light,Hot,Van,Standard,Documents,0.56,Small,Prepaid,2,13,134.0,21.2,Mixed,Verified,Moderate,68,42.4
+DLV0245062,2024-03-20,20,49,Sharjah,Suburban,SHJ-3,22.14 km,Moderate,Clear,Van,Standard,Household,4.79,Medium,Prepaid,7,18,110.0,32.8,Mixed,Verified,Easy,121,111.5
+DLV0039937,2026-01-05,16,42,Sharjah,Suburban,SHJ-2,24.59,Moderate,Rain,Van,Standard,Grocery,2.15,Medium,Cash on Delivery,2,4,20.0,48.0,Mixed,Verified,Easy,108,97.5
+DLV0081229,2026-07-17,10,34,Dubai,Urban,DXB-3,9.9,Moderate,Clear,Car,Express,Food,1.0 kg,Small,Prepaid,2,12,14.0,30.6,Local Roads,Verified,Difficult,46,36.6
+DLV0198702,2024-09-28,20,37,Abu Dhabi,Urban,AUH-3,2.35,Moderate,Hot,Van,Standard,Food,3.3,Medium,Prepaid,1,1,56.0,32.5,Highway,Verified,Moderate,30,29.5
+DLV0056256,2026-04-15,21,54,Abu Dhabi,Urban,AUH-1,25.16,Moderate,Hot,Van,Standard,Documents,0.1,Small,Prepaid,0,14,114.0,28.4,Mixed,Verified,Easy,71,65.6
+DLV0191123,2026-08-05,7,17,Abu Dhabi,Urban,AUH-1,18.08,Heavy,Clear,Car,Same Day,Household,6.52,Large,Card on Delivery,5,18,3.0,26.1,Mixed,Verified,Easy,98,99.5
+DLV0204709,2024-10-24,18,53,Sharjah,Suburban,SHJ-1,7.65,Heavy,Clear,Motorcycle,Standard,Electronics,4.18,Medium,Prepaid,4,14,72.0,26.9,Mixed,Verified,Easy,80,50.3
+DLV0140603,2025-10-31,19,59,Dubai,Urban,DXB-3,8.07,Heavy,Hot,Electric Van,Express,Household,6.25,Large,Card on Delivery,0,15,13.0,50.0,Mixed,Verified,Easy,28,23.1
+DLV0185330,2025-03-18,13,9,Sharjah,Rural,SHJ-2,19.7,Moderate,Hot,Motorcycle,Standard,Grocery,0.49,Small,Prepaid,3,8,39.0,52.6,Highway,Partial,Easy,90,74.2
+DLV0167540,2024-08-04,15,2,Sharjah,Urban,SHJ-3,1.5,Moderate,Clear,Van,Express,Documents,0.4,Small,Prepaid,1,13,116.0,29.8,Local Roads,Verified,Moderate,32,33.6
+DLV0103784,2025-09-05,16,33,Sharjah,Suburban,SHJ-2,13.88,Heavy,Hot,Motorcycle,Standard,Grocery,4.35,Medium,Prepaid,0,11,111.0,33.0,Local Roads,Verified,Easy,50,60.7
+DLV0087193,2025-08-21,20,6,Dubai,Urban,DXB-2,17.8,Light,Hot,Motorcycle,Same Day,Electronics,1.66,Medium,Prepaid,4,13,16.0,29.0,Highway,Verified,Easy,90,196.6
+DLV0118219,2024-04-11,12,9,Dubai,Urban,DXB-2,9.99,Moderate,Clear,Car,Same Day,Electronics,3.55,Medium,Prepaid,2,17,54.0,37.0,Mixed,Verified,Moderate,74,52.2
+DLV0085851,2024-09-20,16,27,Abu Dhabi,Urban,AUH-3,13.86,Heavy,Rain,Van,Express,Grocery,2.9,Medium,Cash on Delivery,0,17,73.0,32.3,Mixed,Verified,Easy,59,83.1
+DLV0208365,2024-03-24,15,57,Dubai,Suburban,DXB-1,8.5,Moderate,Clear,Motorcycle,Standard,Electronics,1.24,Small,Prepaid,6,7,80.0,31.7,Local Roads,Verified,Difficult,79,82.8
+DLV0107623,2025-11-05,11,42,Dubai,Suburban,DXB-1,21.18,Heavy,Rain,Electric Van,Standard,Grocery,0.37,Small,Prepaid,0,10,101.0,26.6,Mixed,Verified,Easy,82,86.3
+DLV0216294,2026-04-13,20,47,Ajman,Urban,AJM-3,4.97,Moderate,Clear,Van,Standard,Documents,0.25,Small,Prepaid,6,18,83.0,18.1,Mixed,Verified,Difficult,77,58.0
+DLV0006293,2024-04-06,16,40,Ras Al Khaimah,Urban,RAK-3,2.08,Heavy,Clear,Van,Express,Electronics,3.75,Medium,Prepaid,2,1,24.0,32.6,Highway,Verified,Easy,34,33.0
+DLV0121000,2024-06-08,9,19,Dubai,Urban,DXB-2,9.25,Heavy,Clear,Electric Van,Express,Food,1.96,Medium,Prepaid,0,13,113.0,22.9,Highway,Verified,Easy,26,30.7
+DLV0054835,2026-09-21,17,7,Sharjah,Rural,SHJ-3,24.63,,Clear,Electric Van,Same Day,Documents,0.32,Small,Prepaid,1,2,117.0,31.7,Local Roads,Verified,Easy,89,104.9
+DLV0098243,2026-09-21,9,45,Ajman,Suburban,AJM-1,35.76,Light,Clear,Car,Standard,Household,4.05,Medium,Card on Delivery,7,8,15.0,33.6,Highway,Verified,Easy,124,106.9
+DLV0070297,2025-06-10,17,36,Abu Dhabi,Suburban,AUH-2,8.77,Heavy,Fog,Motorcycle,Standard,Household,2.72,Medium,Card on Delivery,4,12,84.0,38.2,Highway,Verified,Moderate,82,84.2
+DLV0106242,2026-03-01,14,22,Ajman,Urban,AJM-3,5.66,Light,Clear,Van,Standard,Grocery,1.16,Small,Prepaid,2,3,61.0,34.3,Local Roads,Verified,Difficult,56,37.0
+DLV0204349,2024-08-22,16,16,Dubai,Suburban,DXB-2,27.58,Light,Hot,Car,Same Day,Clothing,1.11,Small,Prepaid,6,5,28.0,23.4,Local Roads,Partial,Difficult,120,83.4
+DLV0086283,2025-03-30,21,35,Dubai,Urban,DXB-3,8.84,Heavy,Hot,Motorcycle,Standard,Clothing,0.92,Small,Prepaid,1,12,42.0,49.1,Mixed,Verified,Easy,59,64.0
+DLV0224515,2025-04-07,22,59,Abu Dhabi,Urban,AUH-2,15.06,Moderate,Hot,Car,Express,Food,1.85,Medium,Prepaid,1,6,137.0,30.6,Mixed,Verified,Easy,50,34.7
+DLV0247287,2024-02-22,20,26,Dubai,Suburban,DXB-2,15.77,Moderate,Clear,Car,Same Day,Grocery,3.07,Medium,Prepaid,4,13,127.0,33.9,Local Roads,Verified,Difficult,89,109.9
+DLV0093971,2024-09-12,7,27,Dubai,Suburban,DXB-2,22.51,Heavy,Clear,Van,Standard,Electronics,0.66,Small,Card on Delivery,1,7,144.0,33.8,Mixed,Partial,Easy,83,121.6
+DLV0066401,2024-10-15,14,37,Umm Al Quwain,Suburban,UAQ-2,28.79,Light,Hot,Car,Standard,Food,1.49,Small,Prepaid,3,18,23.0,28.6,Local Roads,Verified,Easy,100,101.5
+DLV0174642,2025-10-08,18,58,Dubai,Suburban,DXB-1,16.1,Heavy,Hot,Van,Standard,Food,0.33,Small,Prepaid,6,11,74.0,34.9,Mixed,Partial,Easy,112,108.4
+DLV0083580,2025-09-19,22,37,Abu Dhabi,Suburban,AUH-2,27.76,Heavy,Hot,Car,Standard,Grocery,1.62,Medium,Prepaid,0,5,63.0,40.4,Mixed,Verified,Easy,71,121.4
+DLV0091189,2024-02-20,13,25,Dubai,Suburban,DXB-2,6.72,Heavy,Hot,Motorcycle,Standard,Documents,0.16,Small,Prepaid,6,11,94.0,29.9,Mixed,Verified,Easy,71,53.6
+DLV0033204,2026-06-26,7,20,Sharjah,Urban,SHJ-2,6.74,Light,Clear,Motorcycle,Standard,Clothing,0.87,Small,Prepaid,0,4,88.0,26.2,Highway,Partial,Easy,51,18.3
+DLV0192298,2025-04-30,9,56,Fujairah,Urban,FUJ-2,24.01,Heavy,Hot,Van,Express,Food,1.34,Small,Prepaid,2,8,112.0,41.4,Mixed,Verified,Easy,67,106.6
+DLV0084309,2024-11-24,13,34,Fujairah,Urban,FUJ-3,10.02,Heavy,Clear,Van,Same Day,Documents,0.27,Small,Cash on Delivery,7,7,98.0,22.5,Highway,Unverified,Easy,87,95.4
+DLV0023356,2026-06-09,10,9,Abu Dhabi,Suburban,AUH-3,9.54,Light,Hot,Van,Standard,Electronics,2.39,Medium,Prepaid,0,18,110.0,39.0,Local Roads,Verified,Easy,48,41.0
+DLV0060648,2024-04-08,9,6,Abu Dhabi,Urban,AUH-1,18.7,Moderate,Hot,Motorcycle,Same Day,Electronics,2.46,Medium,Prepaid,6,5,96.0,28.6,Local Roads,Verified,Easy,111,74.3
+DLV0164152,2024-01-28,17,13,Ras Al Khaimah,Rural,RAK-3,15.23,Moderate,Clear,Motorcycle,Standard,Electronics,1.1,Small,Cash on Delivery,0,1,12.0,37.7,Local Roads,Partial,Easy,75,51.9
+DLV0225970,2024-01-18,8,38,Dubai,Urban,DXB-3,4.0,Heavy,Clear,Van,Standard,Documents,0.15,Small,Prepaid,1,11,105.0,27.5,Mixed,Verified,Easy,39,40.1
+DLV0213159,2026-06-09,21,53,Ras Al Khaimah,Suburban,RAK-1,22.11,Moderate,Dust,Electric Van,Same Day,Electronics,1.68,Medium,Cash on Delivery,2,5,127.0,34.5,Local Roads,Partial,Easy,96,106.5
+DLV0170376,2026-02-13,17,47,Sharjah,Urban,SHJ-3,28.88,Moderate,Hot,Van,Express,Electronics,1.07,Small,Cash on Delivery,1,7,117.0,15.0,Mixed,Verified,Moderate,83,84.2
+DLV0077203,2025-03-08,19,55,Abu Dhabi,Urban,AUH-1,33.32,Light,Hot,Electric Van,Standard,Grocery,1.87,Medium,Prepaid,5,8,,33.3,Local Roads,Verified,Easy,119,93.4
+DLV0039260,2024-08-12,12,25,Fujairah,Urban,FUJ-2,18.27,Moderate,Clear,Motorcycle,Standard,Electronics,0.87,Small,Prepaid,0,8,77.0,44.4,Highway,Verified,Difficult,70,44.6
+DLV0225188,2025-02-03,20,11,Dubai,Urban,DXB-1,8.89,Light,Clear,Van,Same Day,Food,1.21,Small,Prepaid,5,6,94.0,25.7,Highway,Verified,Easy,77,58.1
+DLV0151502,2024-03-14,20,6,Sharjah,Urban,SHJ-3,1.56,Moderate,Hot,Van,Standard,Grocery,2.11,Medium,Cash on Delivery,4,14,58.0,24.9,Local Roads,Verified,Moderate,70,39.4
+DLV0073925,2024-06-14,17,0,Dubai,Urban,DXB-2,18.12,Light,Clear,Van,Standard,Household,2.06,Medium,Prepaid,4,11,54.0,36.8,Local Roads,Partial,Easy,94,72.7
+DLV0049121,2025-12-21,8,24,Ras Al Khaimah,Suburban,RAK-3,12.08,Heavy,Clear,Car,Standard,Household,8.26,Large,Card on Delivery,6,15,,23.7,Mixed,Verified,Easy,84,86.8
+DLV0182428,2024-12-04,10,37,Abu Dhabi,Urban,AUH-1,12.74,Heavy,Clear,Electric Van,Standard,Grocery,1.42,Small,Prepaid,0,12,24.0,43.5,Mixed,Verified,Easy,75,80.1
+DLV0139585,2025-12-22,9,39,Sharjah,Suburban,SHJ-2,23.88,Heavy,Clear,Van,Standard,Food,2.67,Medium,Prepaid,2,13,127.0,29.7,Mixed,Verified,Difficult,87,102.8
+DLV0106476,2024-09-09,8,18,Ras Al Khaimah,Urban,RAK-3,12.77,Light,Hot,Motorcycle,Standard,Documents,0.22,Small,Prepaid,7,1,67.0,31.9,Mixed,Verified,Easy,96,70.0
+DLV0029414,2024-02-08,9,54,Abu Dhabi,Rural,AUH-3,29.54,Light,Hot,Van,Standard,Clothing,2.0,Medium,Prepaid,3,15,75.0,22.3,Highway,Verified,Difficult,103,90.9
+DLV0137195,2024-07-10,22,3,Abu Dhabi,Urban,AUH-1,6.41,Moderate,Clear,Electric Van,Standard,Electronics,0.98,Small,Cash on Delivery,6,6,11.0,40.1,Mixed,Verified,Easy,82,51.4
+DLV0017707,2024-03-06,20,42,Dubai,Suburban,DXB-1,20.41,Moderate,Clear,Motorcycle,Same Day,Grocery,0.81,Small,Prepaid,5,5,30.0,46.1,Highway,Partial,Easy,98,93.0
+DLV0010764,2024-08-02,12,19,Ajman,Rural,AJM-2,22.96,Moderate,Hot,Motorcycle,Same Day,Documents,0.21,Small,Prepaid,3,9,13.0,43.9,Mixed,Verified,Moderate,93,67.5
+DLV0183323,2026-03-17,22,26,Umm Al Quwain,Urban,UAQ-1,10.04,Moderate,Clear,Motorcycle,Standard,Electronics,0.79,Small,Prepaid,5,9,21.0,39.0,Mixed,Verified,Moderate,77,50.0
+DLV0015068,2026-03-09,10,45,Ajman,Urban,AJM-2,3.57,Moderate,Hot,Van,Standard,Documents,0.35 kg,Small,Cash on Delivery,7,9,44.0,28.9,Local Roads,Verified,Moderate,73,54.3
+DLV0212268,2026-08-05,15,26,Abu Dhabi,Urban,AUH-3,-7.5,Moderate,Clear,Car,Express,Household,15.02,Large,Prepaid,0,8,133.0,36.6,Mixed,Verified,Easy,22,52.8
+DLV0132695,2026-01-06,12,26,Abu Dhabi,Urban,AUH-3,22.2,Moderate,Hot,Van,Express,Food,1.66,Medium,Prepaid,2,2,99.0,32.5,Mixed,Partial,Moderate,77,64.6
+DLV0171083,2025-09-09,20,28,Sharjah,Urban,SHJ-1,19.16,Heavy,Clear,Van,Standard,Grocery,3.75,Medium,Prepaid,6,1,70.0,30.9,Highway,Partial,Easy,95,95.9
+DLV0241997,2026-05-24,20,14,Abu Dhabi,Suburban,AUH-3,21.6,Moderate,Fog,Motorcycle,Express,Household,7.01,Large,Cash on Delivery,1,1,49.0,29.9,Local Roads,Verified,Moderate,65,121.9
+DLV0048655,2025-04-10,9,28,Ajman,Urban,AJM-2,10.47,Heavy,Clear,Van,Standard,Food,,Medium,Prepaid,4,8,100.0,32.1,Local Roads,Verified,Easy,76,70.1
+DLV0014623,2025-04-25,20,6,Umm Al Quwain,Urban,UAQ-3,51.0,Light,Hot,Car,Standard,Clothing,1.58,Medium,Cash on Delivery,0,2,46.0,42.2,Mixed,Verified,Easy,134,74.4
+DLV0235701,2026-06-21,17,3,Ajman,Urban,AJM-3,3.57,Heavy,Hot,Electric Van,Standard,Food,0.36,Small,Card on Delivery,6,18,92.0,32.5,Local Roads,Verified,Easy,69,66.9
+DLV0233852,2024-07-27,29,56,Dubai,Suburban,DXB-2,14.08,Heavy,Clear,Car,Standard,Electronics,2.74,Medium,Prepaid,3,8,102.0,29.0,Local Roads,Verified,Difficult,73,87.9
+DLV0168128,2025-01-10,9,44,Fujairah,Urban,FUJ-3,2.71,Heavy,Clear,Van,Standard,Food,0.82,Small,Prepaid,7,4,45.0,37.3,Mixed,Verified,Difficult,83,66.9
+DLV0234723,2025-12-24,21,22,Sharjah,Urban,SHJ-3,4.99,Light,Clear,Car,Express,Food,3.1,Medium,Prepaid,0,2,111.0,29.3,Local Roads,Verified,Easy,25,11.3
+DLV0080327,2025-08-11,15,9,Ajman,Urban,AJM-1,11.34,Light,Clear,Van,Standard,Household,7.99,Large,Prepaid,6,15,37.0,40.2,Highway,Partial,Difficult,88,86.1
+DLV0020578,2026-04-01,22,36,Sharjah,Urban,SHJ-1,5.84,Light,Hot,Van,Standard,Grocery,1.82,Medium,Prepaid,1,12,5.0,,Mixed,Partial,Moderate,67,52.3
+DLV0098856,2024-03-13,21,33,Dubai,Suburban,DXB-2,12.6,Moderate,Hot,Electric Van,Express,Household,17.21,Large,Prepaid,2,3,39.0,42.5,Highway,Verified,Easy,45,48.2
+DLV0145031,2024-07-04,10,23,Dubai,Urban,DXB-2,5.61,Heavy,Hot,Van,Express,Grocery,5.03,Medium,Prepaid,0,2,62.0,34.3,Local Roads,Verified,Moderate,24,52.8
+DLV0155282,2024-10-29,7,44,Sharjah,Urban,SHJ-1,13.67,Heavy,Clear,Motorcycle,Express,Documents,0.76,Small,Prepaid,1,9,118.0,39.0,Mixed,Verified,Easy,39,75.4
+DLV0139763,2026-02-06,11,43,Abu Dhabi,Urban,AUH-2,22.94,Moderate,Rain,Motorcycle,Same Day,Documents,0.26,Small,Cash on Delivery,7,9,58.0,38.7,Mixed,Verified,Easy,108,84.5
+DLV0170245,2024-04-14,8,50,Abu Dhabi,Suburban,AUH-2,11.51,Heavy,,Motorcycle,Same Day,Grocery,4.51,Medium,Card on Delivery,2,17,95.0,46.3,Local Roads,Verified,Difficult,73,97.7
+DLV0153320,2025-04-19,21,7,Abu Dhabi,Urban,AUH-3,10.39,Heavy,Clear,Van,Standard,Food,0.83,Small,Prepaid,6,18,141.0,31.1,Mixed,Verified,Easy,67,96.7
+DLV0110412,2026-02-30,20,25,Sharjah,Urban,SHJ-1,2.52,Heavy,Hot,Van,Standard,Household,2.53,Medium,Prepaid,4,17,117.0,44.8,Local Roads,Verified,Easy,51,62.4
+DLV0155132,2025-08-13,21,44,Fujairah,Urban,FUJ-3,40.18,Heavy,Clear,Motorcycle,Express,Clothing,2.1,Medium,Prepaid,2,14,15.0,30.8,Mixed,Partial,Moderate,96,121.3
+DLV0053330,2025-04-07,22,33,Ajman,Suburban,AJM-2,33.24,Light,Rain,Motorcycle,Standard,Household,4.9,Medium,Prepaid,0,16,27.0,33.6,Mixed,Verified,Moderate,81,85.7
+DLV0209736,2026-09-02,19,37,Abu Dhabi,Rural,AUH-2,29.07,Heavy,Clear,Motorcycle,Standard,Clothing,0.97,Small,Cash on Delivery,7,6,136.0,31.3,Mixed,Verified,Moderate,132,143.2
+DLV0001198,2026-06-22,15,39,Sharjah,Urban,SHJ-2,28.64,Moderate,Hot,Electric Van,Standard,Food,0.76,Small,Prepaid,6,8,44.0,37.1,Mixed,Verified,Easy,100,106.7
+DLV0223994,2025-06-28,21,8,Sharjah,Urban,SHJ-2,24.07,Light,Rain,Van,standard ,Household,8.81,Large,Prepaid,0,10,104.0,26.6,Local Roads,Verified,Moderate,78,70.2
+DLV0119670,2025-10-14,11,13,Abu Dhabi,Urban,AUH-3,11.8,Heavy,Clear,Van,Standard,Electronics,1.52,Medium,Prepaid,3,8,103.0,29.3,Local Roads,Verified,Easy,55,68.2
+DLV0043274,2024-09-22,19,23,Ras Al Khaimah,Urban,RAK-1,12.59,Light,Clear,Van,Standard,Household,5.19,Medium,Card on Delivery,0,4,133.0,31.1,Local Roads,Verified,Moderate,53,39.4
+DLV0079641,2024-02-14,8,30,Sharjah,Suburban,SHJ-3,23.42,Heavy,Hot,Motorcycle,Standard,Grocery,0.54,Small,Prepaid,2,9,2.0,33.7,Local Roads,Verified,Easy,84,114.6
+DLV0055025,2024-03-19,10,1,Sharjah,Urban,SHJ-2,24.99,Light,Clear,Car,Standard,Clothing,1.01,Small,Card on Delivery,5,1,73.0,35.0,Mixed,Partial,Difficult,106,69.2
+DLV0077298,2025-03-20,19,45,Sharjah,Urban,SHJ-3,14.39,Heavy,Clear,Van,Standard,Electronics,0.98,Small,Cash on Delivery,3,14,47.0,39.5,Local Roads,Verified,Moderate,81,109.3
+DLV0127553,2025-11-07,15,30,Ras Al Khaimah,Suburban,RAK-1,22.09,Light,Rain,Motorcycle,Standard,Documents,0.23,Small,Cash on Delivery,0,12,79.0,35.8,Local Roads,Verified,Moderate,70,71.4
+DLV0094389,2025-03-26,21,59,Sharjah,Urban,SHJ-2,20.7,Heavy,Clear,Car,Standard,Household,3.19,Medium,Prepaid,0,18,100.0,27.6,Mixed,Verified,Easy,69,96.4
+DLV0090522,2025-11-03,18,2,Sharjah,Urban,SHJ-2,16.4,Light,Hot,Van,Same Day,Clothing,3.5,Medium,Card on Delivery,6,3,82.0,34.6,Mixed,Verified,Moderate,91,50.9
+DLV0053618,2025-07-30,19,36,Sharjah,Urban,SHJ-2,12.9,Light,Rain,Motorcycle,Express,Clothing,2.77,Medium,Cash on Delivery,1,18,97.0,35.2,Mixed,Verified,Easy,53,
+DLV0179533,2024-03-27,14,0,Sharjah,Suburban,SHJ-2,15.5,Heavy,Clear,Motorcycle,Standard,Clothing,1.55,Medium,Prepaid,6,11,,33.6,Mixed,Verified,Easy,96,85.0
+DLV0224638,2026-05-23,12,36,Ajman,Urban,AJM-1,5.27,Moderate,Hot,Van,Express,Clothing,0.99,Small,Cash on Delivery,2,15,41.0,40.7,Local Roads,Verified,Difficult,41,63.7
+DLV0217057,2024-09-18,8,44,Ajman,Urban,AJM-3,9.33,Heavy,Clear,Motorcycle,Same Day,Grocery,0.59,Small,Prepaid,6,5,141.0,37.1,Mixed,Verified,Difficult,79,94.8
+DLV0246426,2024-04-07,17,48,Fujairah,Urban,FUJ-1,4.46,Moderate,Clear,Van,Same Day,Clothing,3.16,Medium,Cash on Delivery,3,6,76.0,43.2,Highway,Verified,Difficult,44,56.6
+DLV0113637,2026-08-08,20,54,Ajman,Suburban,AJM-3,26.51,Light,Fog,Van,Express,Clothing,1.92,Medium,Cash on Delivery,2,11,87.0,45.9,Mixed,Verified,Easy,59,70.3
+DLV0104368,2026-08-02,22,51,Dubai,Urban,DXB-2,14.01,Moderate,Clear,Motorcycle,Standard,Grocery,1.1,Small,Card on Delivery,2,12,9.0,36.8,Mixed,Verified,Easy,67,51.3
+DLV0241812,2024-05-29,15,23,Sharjah,Suburban,SHJ-3,13.73,Light,Fog,Van,Standard,Grocery,1.06,Small,Prepaid,0,11,30.0,36.2,Highway,Verified,Moderate,68,47.9
+DLV0001500,2025-11-30,22,27,Sharjah,Suburban,SHJ-1,18.58,Moderate,Clear,Motorcycle,Standard,Food,0.98,Small,Card on Delivery,6,5,111.0,34.6,Local Roads,Verified,Easy,96,115.2
+DLV0240521,2024-12-03,7,32,Abu Dhabi,Urban,AUH-3,8.59,Heavy,Hot,Car,Standard,Grocery,1.63,Medium,Prepaid,1,9,49.0,41.4,Local Roads,Verified,Easy,51,71.5
+DLV0176250,2025-02-19,8,38,Ras Al Khaimah,Urban,RAK-1,43.9,Light,Clear,Motorcycle,Standard,Clothing,5.51,Medium,Prepaid,6,4,27.0,40.3,Local Roads,Verified,Moderate,154,90.9
+DLV0112358,2025-05-06,15,0,Abu Dhabi,Urban,AUH-2,24.74,Light,Hot,Motorcycle,Same Day,Grocery,3.15,Medium,Prepaid,1,11,67.0,32.1,Local Roads,Verified,Easy,78,38.6
+DLV0101012,2026-09-02,20,33,Sharjah,Urban,SHJ-3,4.31,Heavy,Clear,Van,Standard,Household,5.22,Medium,Card on Delivery,3,7,113.0,34.4,Mixed,Verified,Difficult,46,68.4
+DLV0144636,2025-08-12,22,4,Sharjah,Urban,SHJ-2,5.9,Moderate,Clear,Electric Van,Standard,Household,3.99,Medium,Prepaid,5,8,119.0,24.5,Local Roads,Verified,Easy,80,58.4
+DLV0083466,2024-09-29,15,53,Dubai,Urban,DXB-2,8.63,Moderate,Clear,Motorcycle,Standard,Food,1.72,Medium,Prepaid,7,5,96.0,32.6,Local Roads,Verified,Easy,86,77.9
+DLV0146136,2024-04-10,9,20,Sharjah,Urban,SHJ-2,15.06,Heavy,Hot,Motorcycle,Standard,Household,1.99,Medium,Prepaid,6,11,12.0,38.1,Mixed,Verified,Easy,91,78.0
+DLV0043531,2025-08-07,18,22,Dubai,Urban,DXB-2,9.71,Light,Clear,Car,Express,Grocery,0.53,Small,Prepaid,1,1,50.0,41.4,Highway,Verified,Difficult,28,35.7
+DLV0201505,2025-02-19,12,2,Sharjah,Urban,SHJ-2,6.45,Moderate,Hot,Motorcycle,Standard,Food,1.76,Medium,Prepaid,1,13,117.0,33.9,Highway,Partial,Easy,45,42.7
+DLV0155773,2026-04-27,8,29,Dubai,Rural,DXB-1,22.37,Heavy,Hot,Van,Standard,Clothing,1.18,Small,Prepaid,7,12,101.0,31.4,Local Roads,Verified,Easy,114,130.1
+DLV0053105,2026-05-31,8,8,Fujairah,Urban,FUJ-1,6.54,Moderate,Rain,Car,Same Day,Food,0.91,Small,Card on Delivery,3,18,20.0,38.9,Local Roads,Verified,Difficult,53,77.2
+DLV0055625,2024-10-20,19,21,Dubai,Urban,DXB-3,1.21,Moderate,Hot,Electric Van,Same Day,Grocery,2.19,Medium,Prepaid,3,15,6.0,37.8,Local Roads,Verified,Easy,59,34.8
+DLV0223686,2025-12-16,11,49,Sharjah,Urban,SHJ-2,5.67,Heavy,Clear,Electric Van,Standard,Food,0.68,Small,Cash on Delivery,6,11,87.0,32.1,Mixed,Verified,Easy,91,69.9
+DLV0070268,2026-06-09,7,4,Sharjah,Urban,SHJ-1,5.6,Heavy,Hot,Motorcycle,Standard,Food,2.63,Medium,Prepaid,3,1,127.0,24.9,Mixed,Verified,Easy,60,31.4
+DLV0050208,2025-04-17,7,53,Sharjah,Suburban,SHJ-1,13.1,Moderate,Clear,Motorcycle,Standard,Clothing,1.75,Medium,Prepaid,3,7,57.0,28.2,Mixed,Verified,Moderate,67,
+DLV0034482,2024-05-08,22,39,Sharjah,Urban,SHJ-3,11.83,Moderate,Clear,Electric Van,Standard,Household,,Medium,Prepaid,1,4,35.0,28.3,Highway,Verified,Difficult,60,21.6
+DLV0236321,2026-09-02,7,26,Abu Dhabi,Urban,AUH-2,6.33,Heavy,Hot,Electric Van,Standard,Electronics,1.02,Small,Prepaid,7,11,121.0,15.0,Mixed,Verified,Moderate,82,73.7
+DLV0087998,2025-09-09,12,51,Abu Dhabi,Urban,AUH-1,22.25,Light,Rain,Car,Standard,Grocery,0.24,Small,Prepaid,6,18,64.0,20.0,Local Roads,Verified,Easy,98,80.4
+DLV0205302,2024-09-17,7,38,Dubai,Suburban,DXB-3,22.69,Light,Clear,Car,Standard,Documents,0.2,Small,Prepaid,7,11,123.0,36.9,Mixed,Verified,Easy,111,86.5
+DLV0190801,2026-04-11,22,40,Dubai,Urban,DXB-2,26.61,Light,Hot,Motorcycle,Standard,Clothing,0.85,Small,Prepaid,3,3,34.0,49.2,Mixed,Partial,Easy,97,58.8
+DLV0194950,2025-05-04,12,47,Sharjah,Suburban,SHJ-2,23.85,Moderate,Clear,Motorcycle,Standard,Documents,0.23,Small,Prepaid,3,4,29.0,45.1,Mixed,Verified,Easy,104,87.3
+DLV0115340,2025-05-24,11,34,Abu Dhabi,Urban,AUH-2,8.38,Light,Hot,Car,Same Day,Clothing,-2.0,Small,Prepaid,7,8,118.0,21.1,Mixed,Verified,Difficult,94,60.9
+DLV0166211,2024-12-16,7,23,Ras Al Khaimah,Rural,RAK-3,22.64,Light,Dust,Motorcycle,Standard,Clothing,0.73,Small,Prepaid,0,4,115.0,40.4,Highway,Verified,Easy,60,26.7
+DLV0216331,2025-11-03,15,31,Ajman,Suburban,AJM-2,26.49,Moderate,Hot,Electric Van,Same Day,Household,1.07,Small,Card on Delivery,1,7,,21.4,Highway,Partial,Difficult,107,64.2
+DLV0173091,2024-03-25,22,16,Dubai,Urban,DXB-3,3.53,Moderate,Clear,Motorcycle,Standard,Household,5.45,Medium,Prepaid,2,7,31.0,40.9,Local Roads,Verified,Easy,65,41.2
+DLV0224285,2024-12-22,16,49,Ras Al Khaimah,Urban,RAK-2,9.66,Heavy,Fog,Motorcycle,Standard,Clothing,0.84,Small,Prepaid,4,4,142.0,33.7,Local Roads,Verified,Moderate,60,80.7
+DLV0196521,2024-06-27,21,42,Dubai,Rural,DXB-2,77.55,Moderate,Clear,Van,Standard,Grocery,1.4,Small,Prepaid,7,12,7.0,45.7,Highway,Verified,Easy,211,182.7
+DLV0046348,2024-05-03,15,21,Dubai,Urban,DXB-3,9.79,Moderate,Clear,Motorcycle,Standard,Clothing,0.86,Small,Prepaid,5,6,55.0,33.1,Mixed,Partial,Easy,67,53.9
+DLV0177752,2026-06-12,20,58,Abu Dhabi,Urban,AUH-2,11.07,Heavy,Rain,Car,Standard,Household,3.21,Medium,Cash on Delivery,5,5,114.0,36.3,Mixed,Verified,Moderate,83,100.5
+DLV0157745,2025-05-25,15,53,Sharjah,Urban,SHJ-1,10.7,Moderate,Hot,Van,Same Day,Household,3.61,Medium,Cash on Delivery,1,16,131.0,22.8,Mixed,Verified,Easy,57,52.3
+DLV0073246,2025-07-25,22,48,Sharjah,Urban,SHJ-1,13.85,Moderate,Clear,Car,Express,Food,2.5,Medium,Prepaid,0,2,23.0,39.2,Highway,Verified,Easy,44,32.0
+DLV0152676,2025-05-04,17,39,Abu Dhabi,Urban,AUH-1,18.44,Heavy,Hot,Motorcycle,Standard,Grocery,0.9,Small,Prepaid,1,10,118.0,37.5,Mixed,Verified,Easy,87,73.5
+DLV0144751,2024-05-17,8,59,Abu Dhabi,Urban,AUH-3,12.86,Light,Hot,Car,Standard,Documents,0.14,Small,Prepaid,1,5,75.0,38.6,Highway,Verified,Moderate,58,62.3
+DLV0104099,2024-12-18,19,3,Abu Dhabi,Urban,AUH-2,5.9,Moderate,Clear,Motorcycle,Same Day,Clothing,1.67,Medium,Prepaid,2,6,106.0,25.5,Local Roads,Verified,Easy,66,51.3
+DLV0027955,2031-01-01,19,43,Abu Dhabi,Urban,AUH-2,7.59,Heavy,Clear,Electric Van,Standard,Household,6.04,Large,Card on Delivery,7,8,61.0,35.7,Mixed,Unverified,Easy,83,102.1
+DLV0055971,2024-09-17,13,41,Ras Al Khaimah,Suburban,RAK-3,39.7,Light,Clear,Van,Standard,Documents,0.19,Small,Card on Delivery,5,2,113.0,40.6,Local Roads,Partial,Easy,143,130.1
+DLV0027460,2026-09-09,16,56,Dubai,Suburban,DXB-3,9.95,Heavy,Hot,Motorcycle,Express,Clothing,1.14,Small,Prepaid,0,18,124.0,30.2,Mixed,Verified,Moderate,28,60.4
+DLV0162562,2024-12-11,14,42,Dubai,Urban,DXB-2,34.93,Moderate,Clear,Van,Standard,Grocery,4.4,Medium,Card on Delivery,6,1,32.0,32.6,Highway,Verified,Moderate,126,128.6
+DLV0179916,2026-07-25,12,40,Abu Dhabi,Suburban,AUH-1,18.07,Light,Clear,Car,Standard,Grocery,1.16,Small,Prepaid,6,5,141.0,32.3,Highway,Verified,Difficult,100,71.3
+DLV0171608,2026-09-08,9,0,Ras Al Khaimah,Suburban,RAK-3,11.78,Light,Hot,Motorcycle,Express,Electronics,1.32,Small,Prepaid,2,16,139.0,20.4,Local Roads,Verified,Easy,61,30.8
+DLV0079075,2025-01-21,9,53,Ajman,Suburban,AJM-1,6.48,Light,Hot,Van,Same Day,Clothing,0.54,Small,Prepaid,4,10,70.0,44.9,Highway,Verified,Difficult,73,67.7
+DLV0136317,2024-12-14,15,1,Ajman,Rural,AJM-1,49.45,Moderate,Hot,Motorcycle,Same Day,Documents,0.73,Small,Prepaid,7,8,120.0,32.3,Highway,Verified,Moderate,159,110.0
+DLV0016603,2025-11-03,11,51,Abu Dhabi,Suburban,AUH-2,18.88,,Clear,Van,Express,Household,4.92,Medium,Card on Delivery,0,6,134.0,36.1,Local Roads,Verified,Moderate,52,41.9
+DLV0144695,2025-06-16,20,56,Ajman,Suburban,AJM-2,16.52,Heavy,Clear,Van,Standard,Grocery,4.84,Medium,Prepaid,7,2,85.0,28.1,Local Roads,Verified,Easy,105,100.3
+DLV0099905,2026-09-25,16,28,Fujairah,Urban,FUJ-1,13.71,Heavy,Clear,Van,Standard,Food,1.46,Small,Card on Delivery,4,17,45.0,28.1,Mixed,Verified,Moderate,63,109.8
+DLV0098450,2024-05-22,17,9,Sharjah,Suburban,SHJ-3,15.89,Heavy,Clear,Car,Standard,Grocery,1.65,Medium,Card on Delivery,6,7,31.0,43.4,Local Roads,Verified,Easy,98,93.4
+DLV0206736,2025-10-11,18,37,Dubai,Urban,DXB-2,6.3,Heavy,Hot,Motorcycle,Standard,Food,0.55,Small,Prepaid,7,13,15.0,44.2,Mixed,Verified,Moderate,72,67.5
+DLV0135153,2026-01-21,14,27,Abu Dhabi,Suburban,AUH-1,14.08,Light,Clear,Motorcycle,Standard,Electronics,3.64,Medium,Prepaid,6,2,62.0,25.0,Mixed,Verified,Easy,90,70.0
+DLV0216478,2024-08-25,9,31,Sharjah,Urban,SHJ-3,28.55,Heavy,Hot,Van,Express,Food,1.53,Medium,Prepaid,0,9,119.0,40.1,Local Roads,Verified,Moderate,62,126.3
+DLV0158799,2025-09-06,18,51,Ajman,Urban,AJM-3,14.28,Heavy,Hot,Van,Standard,Electronics,1.13,Small,Prepaid,7,6,21.0,24.8,Local Roads,Partial,Difficult,98,113.3
+DLV0174776,2025-09-10,8,10,Abu Dhabi,Urban,AUH-3,13.75,,Clear,Van,Express,Grocery,1.1,Small,Prepaid,2,8,134.0,26.2,Highway,Verified,Easy,49,53.3
+DLV0131771,2025-11-03,20,15,Ajman,Suburban,AJM-2,12.67,Light,Clear,Van,Standard,Electronics,0.55,Small,Prepaid,3,2,37.0,37.5,Mixed,Verified,Easy,74,52.9
+DLV0058299,2025-02-21,18,47,Abu Dhabi,Urban,AUH-1,14.68,Heavy,Clear,Van,Standard,Electronics,1.31,Small,Prepaid,2,3,96.0,29.9,Highway,Verified,Difficult,66,71.7
+DLV0156653,2024-11-25,15,18,Fujairah,Suburban,FUJ-2,11.69,Light,Clear,Motorcycle,Express,Clothing,1.08,Small,Prepaid,0,9,99.0,37.4,Local Roads,Partial,Easy,39,29.5
+DLV0025216,2025-08-26,22,35,Abu Dhabi,Urban,AUH-3,16.21,Moderate,Hot,Car,Standard,Food,4.59,Medium,Prepaid,7,12,30.0,44.7,Mixed,Verified,Easy,100,89.4
+DLV0157899,2025-09-21,19,44,Dubai,Urban,DXB-2,14.12,Light,Clear,Motorcycle,Standard,Household,2.26,Medium,Prepaid,7,14,57.0,33.7,Mixed,Verified,Easy,103,81.6
+DLV0120177,2026-01-14,21,6,Abu Dhabi,Urban,AUH-3,5.58,Moderate,Clear,Car,Express,Grocery,2.54,Medium,Cash on Delivery,2,4,99.0,34.2,Highway,Verified,Easy,33,14.7
+DLV0131959,2026-09-01,18,30,Abu Dhabi,Urban,AUH-1,39.79,Heavy,Hot,Car,Express,Documents,0.36,Small,Card on Delivery,1,11,109.0,17.5,Mixed,Verified,Moderate,108,123.7
+DLV0130361,2024-03-02,10,32,Umm Al Quwain,Urban,UAQ-1,1.69,Light,Clear,Car,Standard,Grocery,0.52,Small,Card on Delivery,4,2,94.0,32.4,Mixed,Verified,Moderate,55,45.8
+DLV0191731,2025-07-09,17,41,Abu Dhabi,Rural,AUH-1,15.5,Moderate,Hot,Van,Standard,Household,2.77,Medium,Prepaid,6,12,28.0,35.1,Mixed,Partial,Easy,82,67.0
+DLV0040420,2024-07-23,20,58,Abu Dhabi,Urban,AUH-3,22.78,Heavy,Clear,Van,Express,Clothing,1.13,Small,Prepaid,1,8,29.0,35.1,Local Roads,Verified,Difficult,59,106.9
+DLV0068061,2025-11-20,17,49,Ajman,Urban,AJM-3,6.19,Light,Clear,Electric Van,Express,Documents,0.44,Small,Prepaid,0,8,48.0,24.6,Local Roads,Partial,Easy,23,26.0
+DLV0230516,2024-07-22,9,42,Ajman,Suburban,AJM-2,26.6,Heavy,Clear,Motorcycle,Standard,Household,6.39,Large,Prepaid,5,8,143.0,40.1,Mixed,Verified,Easy,109,143.2
+DLV0010439,2026-06-06,19,24,Ras Al Khaimah,Urban,RAK-2,22.43,Heavy,Clear,Van,Express,Food,6.65,Large,Cash on Delivery,0,10,87.0,31.6,Local Roads,Verified,Difficult,60,98.7
+DLV0074318,2025-03-11,14,59,Ajman,Urban,AJM-3,12.95,Heavy,Clear,Car,Standard,Household,3.09,Medium,Prepaid,2,13,95.0,28.2,Local Roads,Verified,Easy,70,
+DLV0122725,2024-05-01,18,38,Sharjah,Suburban,SHJ-1,25.37,Moderate,Clear,Motorcycle,Express,Food,1.48,Small,Prepaid,1,11,98.0,29.7,Mixed,Verified,Easy,78,69.7
+DLV0055975,2026-03-29,21,27,Abu Dhabi,Urban,AUH-1,11.26,Light,Hot,Van,Express,Food,0.27,Small,Prepaid,2,3,121.0,29.2,Mixed,Partial,Easy,50,31.9
+DLV0216675,2025-12-20,10,18,Sharjah,Urban,SHJ-3,18.46,Light,Clear,Motorcycle,Standard,Electronics,1.86,Medium,Prepaid,4,15,88.0,31.8,Mixed,Verified,Difficult,78,81.0
+DLV0091342,2026-09-21,22,34,Sharjah,Suburban,SHJ-2,13.96,Light,Clear,Electric Van,Standard,Grocery,2.18,Medium,Cash on Delivery,2,5,91.0,28.8,Local Roads,Verified,Moderate,70,63.6
+DLV0012170,2026-09-17,18,23,Sharjah,Urban,SHJ-1,12.32,Heavy,Dust,Motorcycle,Standard,Food,0.73,Small,Cash on Delivery,5,14,112.0,41.3,Highway,Verified,Difficult,93,99.5
+DLV0245457,2025-06-02,8,6,Sharjah,Urban,SHJ-1,14.88,Light,Hot,Car,Standard,Grocery,2.82,Medium,Prepaid,7,18,91.0,26.8,Highway,Verified,Easy,96,62.2
+DLV0224545,2026-01-22,15,44,Abu Dhabi,Suburban,AUH-2,16.92,Heavy,Hot,Motorcycle,Standard,Documents,0.1,Small,Prepaid,4,2,117.0,27.3,Highway,Verified,Moderate,105,73.4
+DLV0148322,2026-06-21,16,31,Dubai,Urban,DXB-1,12.79,Moderate,Clear,Motorcycle,Standard,Grocery,2.32,Medium,Prepaid,5,4,98.0,37.4,Highway,Verified,Easy,88,35.4
+DLV0152598,2024-11-03,12,32,Ajman,Suburban,AJM-3,29.5,Moderate,Clear,Motorcycle,Express,Household,2.73,Medium,Cash on Delivery,2,15,104.0,24.9,Highway,Verified,Easy,67,73.3
+DLV0065699,2024-04-09,12,53,Umm Al Quwain,Rural,UAQ-1,18.98,Light,Hot,Motorcycle,Express,Grocery,1.01,Small,Prepaid,2,11,83.0,22.6,Mixed,Verified,Moderate,57,51.1
+DLV0207740,2026-02-10,15,23,Dubai,Urban,DXB-1,2.84,Heavy,Clear,Car,Standard,Documents,0.29,Small,Prepaid,5,5,80.0,36.1,Highway,Verified,Easy,66,42.1
+DLV0245043,2025-10-17,22,45,Ajman,Suburban,AJM-2,20.19,Light,Dust,Car,Same Day,Documents,0.12,Small,Prepaid,1,1,7.0,32.1,Highway,Verified,Difficult,82,40.9
+DLV0136023,2026-01-16,18,28,Sharjah,Urban,SHJ-3,22.85,Light,Clear,Car,Standard,Electronics,1.33,Small,Prepaid,4,6,,44.5,Mixed,Partial,Easy,100,57.3
+DLV0126633,2024-09-16,21,44,Abu Dhabi,Urban,AUH-3,11.07,Moderate,Rain,Van,Same Day,Grocery,0.83,Small,Prepaid,2,15,79.0,35.9,Highway,Verified,Moderate,64,62.7
+DLV0025769,2025-05-10,15,15,Umm Al Quwain,Suburban,UAQ-1,20.93,Moderate,Rain,Van,Standard,Electronics,2.22,Medium,Cash on Delivery,6,8,40.0,46.0,Local Roads,Verified,Easy,101,94.9
+DLV0013837,2024-03-19,15,11,Ajman,Urban,AJM-3,5.23,Moderate,Hot,Motorcycle,Same Day,Grocery,1.42,Small,Cash on Delivery,3,18,3.0,41.2,Highway,Verified,Difficult,56,55.7
+DLV0023318,2024-03-05,18,6,Dubai,Urban,DXB-1,10.77,Moderate,Hot,Motorcycle,Express,Grocery,2.77,Medium,Prepaid,1,1,8.0,45.5,Mixed,Verified,Moderate,42,45.0
+DLV0035158,2025-03-05,12,28,Abu Dhabi,Suburban,AUH-1,19.64,Light,Clear,Motorcycle,Same Day,Food,0.58,Small,Prepaid,4,5,48.0,30.3,Local Roads,Verified,Difficult,97,64.9
+DLV0032435,2024-05-23,8,45,Sharjah,Urban,SHJ-2,3.68,Heavy,Clear,Car,Standard,Documents,0.39,Small,Cash on Delivery,6,8,68.0,30.4,Mixed,Verified,Easy,81,61.6
+DLV0140733,2024-07-06,21,39,Abu Dhabi,Urban,AUH-3,6.57,Light,Hot,Van,Standard,Household,5.64,Medium,Prepaid,5,18,143.0,30.8,Mixed,Verified,Moderate,80,-30.0
+DLV0201243,2026-07-11,11,37,Ajman,Urban,AJM-1,20.65,Moderate,Clear,Car,Express,Clothing,1.09,Small,Cash on Delivery,2,6,28.0,40.1,Highway,Verified,Moderate,73,59.4
+DLV0244679,2024-12-25,21,12,Abu Dhabi,Urban,AUH-1,22.8,Heavy,Hot,Electric Van,Standard,Documents,0.46,Small,Prepaid,6,10,119.0,25.3,Local Roads,Verified,Moderate,105,120.1
+DLV0153587,2025-02-27,14,17,Sharjah,Urban,SHJ-3,7.43,Heavy,Hot,Motorcycle,Same Day,Electronics,3.55,Medium,Prepaid,0,13,49.0,38.8,Local Roads,Verified,Difficult,41,46.3
+DLV0190271,2024-02-10,10,33,Sharjah,Urban,SHJ-3,9.07,Heavy,Clear,Van,Standard,Electronics,2.34,Medium,Prepaid,7,10,9.0,33.8,Local Roads,Verified,Easy,75,96.8
+DLV0157461,2025-01-20,12,2,Sharjah,Suburban,SHJ-2,22.5,Moderate,Clear,Motorcycle,Express,Household,5.42,Medium,Prepaid,1,7,104.0,30.3,Highway,Verified,Easy,69,71.6
+DLV0016350,2024-03-04,15,32,Dubai,Suburban,DXB-3,15.7,Light,Hot,Motorcycle,Same Day,Documents,0.24,Small,Prepaid,5,18,21.0,35.3,Highway,Verified,Easy,83,48.7
+DLV0108700,2026-05-22,19,35,Dubai,Urban,DXB-3,14.78,Light,Fog,Motorcycle,Standard,Electronics,1.94,Medium,Prepaid,5,3,-12.0,40.9,Mixed,Partial,Moderate,100,64.2
+DLV0092499,2024-09-08,17,14,Abu Dhabi,Urban,AUH-3,23.15,Heavy,Clear,Electric Van,Standard,Grocery,0.91,Small,Prepaid,2,17,28.0,43.8,Mixed,Verified,Difficult,80,138.0
+DLV0229442,2024-03-01,18,49,Dubai,Rural,DXB-2,21.01,Heavy,Hot,Car,Standard,Household,6.13,Large,Prepaid,0,18,125.0,15.0,Mixed,Verified,Easy,78,56.8
+DLV0109061,2024-08-01,16,8,Ajman,Urban,AJM-2,3.39,Light,Hot,Van,Standard,Grocery,1.03,Small,Prepaid,0,16,78.0,34.1,Mixed,Verified,Easy,33,21.8
+DLV0079696,2024-02-19,7,5,Abu Dhabi,Urban,AUH-2,7.66,Light,Hot,Van,Standard,Clothing,0.79,Small,Prepaid,4,16,56.0,41.3,Mixed,Verified,Easy,79,53.2
+DLV0240597,2026-06-04,20,27,Abu Dhabi,Urban,AUH-1,18.23,Light,Hot,Van,Standard,Electronics,0.59,Small,Cash on Delivery,4,12,45.0,43.7,Highway,Verified,Easy,98,63.7
+DLV0026044,2025-01-09,16,38,Fujairah,Urban,FUJ-2,8.87,Heavy,Rain,Van,Standard,Food,1.37,Small,Prepaid,4,12,19.0,43.3,Local Roads,Partial,Easy,60,64.7
+DLV0067045,2024-01-15,17,34,Ras Al Khaimah,Urban,RAK-1,4.78,Heavy,Hot,Motorcycle,Standard,Household,7.11,Large,Card on Delivery,4,15,117.0,27.7,Mixed,Verified,Easy,74,60.1
+DLV0092102,2024-11-07,7,28,Sharjah,Urban,SHJ-1,5.63,Heavy,Rain,Motorcycle,Standard,Documents,0.09,Small,Prepaid,5,3,101.0,24.6,Mixed,Verified,Easy,79,65.7
+DLV0054550,2024-04-06,14,57,Sharjah,Urban,SHJ-3,15.2,Light,Clear,Van,Express,Grocery,1.28,Small,Prepaid,2,11,20.0,20.1,Local Roads,Partial,Difficult,62,44.7
+DLV0237243,2024-07-12,15,50,Dubai,Urban,DXB-3,3.42,Light,Clear,Van,Same Day,Grocery,1.93,Medium,Cash on Delivery,4,7,40.0,43.0,Highway,Verified,Easy,53,47.9
+DLV0164684,2026-03-15,18,34,Abu Dhabi,Urban,AUH-2,6.48,Moderate,Hot,Van,Standard,Food,0.34,Small,Prepaid,0,5,89.0,39.8,Mixed,Verified,Easy,41,
+DLV0164500,2025-12-30,15,56,Fujairah,Urban,FUJ-3,4.38,Moderate,Hot,Electric Van,Express,Documents,0.46,Small,Cash on Delivery,2,4,124.0,18.0,Highway,Verified,Difficult,28,40.8
+DLV0023241,2026-04-24,16,59,Fujairah,Urban,FUJ-1,16.82,Light,Clear,Electric Van,Standard,Clothing,1.1,Small,Prepaid,0,12,122.0,32.4,Highway,Verified,Easy,58,29.3
+DLV0015126,2026-05-22,10,23,Dubai,Suburban,DXB-2,27.36,Moderate,Clear,Electric Van,Standard,Electronics,0.57,Small,Prepaid,2,1,78.0,29.7,Highway,Verified,Easy,92,35.7
+DLV0246415,2024-03-17,21,0,Abu Dhabi,Suburban,AUH-2,23.86,Moderate,Hot,Van,Standard,Grocery,1.38,Small,Cash on Delivery,7,12,83.0,37.0,Highway,Verified,Easy,121,74.5
+DLV0090496,2025-10-06,21,34,Sharjah,Urban,SHJ-3,14.61,Light,Clear,Electric Van,standard ,Food,0.9,Small,Card on Delivery,3,15,84.0,30.3,Highway,Verified,Easy,67,67.6
+DLV0119954,2026-02-15,16,24,Dubai,Suburban,DXB-2,21.84,Heavy,Hot,Electric Van,Standard,Food,0.88,Small,Prepaid,2,1,100.0,45.2,Local Roads,Verified,Easy,91,96.4
+DLV0221508,2024-09-29,19,47,Abu Dhabi,Suburban,AUH-2,10.94,Heavy,Rain,Motorcycle,Same Day,Grocery,0.71,Small,Cash on Delivery,1,10,138.0,48.2,Mixed,Verified,Moderate,62,69.2
+DLV0034692,2024-07-15,19,30,Ras Al Khaimah,Suburban,RAK-3,,Light,Rain,Car,Standard,Household,4.83,Medium,Prepaid,2,12,78.0,24.4,Local Roads,Verified,Easy,81,52.6
+DLV0001186,2025-09-11,8,44,Ajman,Urban,AJM-2,6.43,Light,Fog,Van,Standard,Clothing,0.76,Small,Prepaid,4,18,122.0,43.3,Highway,Verified,Moderate,55,-30.0
+DLV0039899,2024-05-02,18,43,Abu Dhabi,Suburban,AUH-3,7.61,Heavy,Clear,Motorcycle,Express,Grocery,0.7,Small,Cash on Delivery,0,2,55.0,37.4,Mixed,Verified,Easy,24,43.2
+DLV0045555,2026-08-01,7,15,Dubai,Urban,DXB-2,11.69,Light,Clear,Electric Van,Standard,Clothing,1.56,Medium,Prepaid,2,6,116.0,35.5,Local Roads,Partial,Easy,67,46.7
+DLV0039422,2025-04-03,21,17,Abu Dhabi,Urban,AUH-1,13.55,Heavy,Clear,Electric Van,Standard,Household,6.29,Large,Prepaid,6,14,1.0,42.9,Mixed,Verified,Difficult,78,111.0
+DLV0090399,2025-03-15,7,51,Abu Dhabi,Rural,AUH-2,37.09,Heavy,Hot,Van,Standard,Electronics,1.32,Small,Cash on Delivery,6,17,28.0,28.8,Mixed,Verified,Difficult,138,161.1
+DLV0244678,2026-09-05,11,48,Sharjah,Suburban,SHJ-1,25.56,Moderate,Clear,Van,Standard,Clothing,0.63,Small,Cash on Delivery,7,7,77.0,44.0,Mixed,Verified,Easy,129,109.0
+DLV0079082,2026-07-16,20,26,Ajman,Urban,AJM-1,10.57,Heavy,Clear,Motorcycle,Express,Electronics,1.66,Medium,Cash on Delivery,2,14,60.0,29.3,Highway,Verified,Easy,45,53.3
+DLV0066722,2025-09-15,12,15,Dubai,Suburban,DXB-1,23.79,Light,Hot,Electric Van,Standard,Food,1.4,Small,Prepaid,5,14,68.0,36.3,Local Roads,Verified,Moderate,105,88.3
+DLV0177729,2025-11-18,20,9,Dubai,Urban,DXB-1,14.29,Light,Clear,Motorcycle,Standard,Food,0.71,Small,Card on Delivery,3,5,143.0,35.5,Mixed,Verified,Difficult,77,53.9
+DLV0135705,2025-10-04,22,35,Abu Dhabi,Rural,AUH-1,17.01,Light,Clear,Van,Same Day,Grocery,2.46,Medium,Prepaid,3,10,132.0,18.6,Local Roads,Verified,Easy,92,61.1
+DLV0000796,2026-02-26,13,30,Dubai,Urban,DXB-1,3.6,Light,Clear,Van,Standard,Clothing,1.53,Medium,Prepaid,6,18,83.0,39.4,Highway,Partial,Easy,56,69.7
+DLV0003695,2026-04-16,21,54,Sharjah,Suburban,SHJ-2,29.37,Light,Hot,Van,Standard,Grocery,0.91,Small,Prepaid,1,1,57.0,22.5,Local Roads,Verified,Easy,96,55.0
+DLV0128554,2026-04-03,7,0,Abu Dhabi,Suburban,AUH-3,24.96,Heavy,Hot,Car,Same Day,Household,8.72,Large,Prepaid,3,17,51.0,41.6,Local Roads,Verified,Moderate,92,146.9
+DLV0138413,2024-03-01,11,27,Dubai,Urban,DXB-1,23.3,Light,Clear,Car,Express,Food,2.3,Medium,Cash on Delivery,1,6,129.0,37.4,Local Roads,Verified,Moderate,53,54.5
+DLV0084559,2024-09-16,11,43,Abu Dhabi,Rural,AUH-3,22.84,Light,Clear,Car,Standard,Clothing,1.87,Medium,Prepaid,1,3,100.0,28.7,Highway,,Easy,91,23.7
+DLV0145903,2025-12-04,9,51,Sharjah,Urban,SHJ-2,19.48,Heavy,Clear,Motorcycle,Standard,Household,2.67 kg,Medium,Cash on Delivery,1,9,29.0,38.1,Local Roads,Verified,Moderate,82,113.3
+DLV0216244,2024-12-06,18,17,Sharjah,Urban,SHJ-2,2.46,Heavy,Hot,Motorcycle,Standard,Clothing,2.52,Medium,Prepaid,7,17,49.0,26.4,Highway,Verified,Easy,71,61.0
+DLV0230929,2025-04-25,9,10,Sharjah,Suburban,SHJ-3,17.38,Heavy,Hot,Car,Same Day,Grocery,0.88,Small,Prepaid,6,12,85.0,44.3,Highway,Verified,Moderate,91,99.8
+DLV0026491,2026-02-17,22,30,Abu Dhabi,Urban,AUH-1,16.79,Moderate,Hot,Motorcycle,Standard,Documents,0.36,Small,Cash on Delivery,2,11,89.0,40.8,Mixed,Partial,Difficult,80,79.5
+DLV0149977,2024-12-20,15,30,Umm Al Quwain,Urban,UAQ-1,2.21,Moderate,Hot,Car,Same Day,Household,5.96,Medium,Cash on Delivery,5,8,50.0,25.7,Local Roads,Verified,Moderate,58,62.9
+DLV0078745,2024-09-22,18,41,Sharjah,Rural,SHJ-1,27.22,Heavy,Clear,Motorcycle,Standard,Documents,0.18,Small,Card on Delivery,1,18,82.0,27.4,Mixed,Verified,Moderate,91,117.2
+DLV0017968,2025-01-17,17,14,Dubai,Urban,DXB-2,16.81,Light,Clear,Electric Van,Same Day,Household,4.53,Medium,Cash on Delivery,5,3,58.0,33.2,Mixed,Verified,Moderate,101,60.3
+DLV0053300,2025-01-29,15,16,Abu Dhabi,Suburban,AUH-3,12.11,Heavy,Clear,Electric Van,Express,Grocery,0.59,Small,Prepaid,1,12,55.0,46.7,Highway,Verified,Easy,37,59.4
+DLV0014709,2025-06-06,21,37,Dubai,Urban,DXB-3,8.48,Moderate,Clear,Car,Express,Food,2.03,Medium,Prepaid,0,13,62.0,32.1,Local Roads,Verified,Easy,22,27.8
+DLV0178884,2025-07-19,13,27,Sharjah,Urban,SHJ-1,17.43,Moderate,Hot,Car,Standard,Grocery,0.57,Small,Prepaid,6,9,32.0,27.0,Highway,Verified,Easy,95,71.7
+DLV0104911,2024-10-12,10,44,Dubai,Urban,DXB-3,9.99,Heavy,Clear,Motorcycle,Same Day,Documents,0.42,Small,Prepaid,7,7,30.0,36.7,Local Roads,Verified,Difficult,97,106.3
+DLV0109632,2025-07-07,19,54,Ajman,Urban,AJM-1,9.97,Heavy,Clear,Van,Standard,Grocery,1.38,Small,Prepaid,3,15,-12.0,39.4,Mixed,Verified,Easy,69,66.2
+DLV0148940,2025-06-26,9,34,Sharjah,Suburban,SHJ-3,17.5,Light,Clear,Van,Express,Clothing,2.08,Medium,Prepaid,2,17,31.0,45.0,Mixed,Verified,Easy,61,47.8
+DLV0046111,2026-08-19,7,33,Dubai,Urban,DXB-1,13.78,Heavy,Clear,Van,Standard,Food,0.73,Small,Cash on Delivery,2,13,76.0,35.9,Mixed,Verified,Moderate,76,83.7
+DLV0043458,2024-06-16,10,25,Sharjah,Urban,SHJ-2,2.48,Heavy,Clear,Electric Van,Same Day,Grocery,2.49,Medium,Prepaid,0,11,142.0,28.6,Mixed,Verified,Difficult,35,43.6
+DLV0095207,2024-11-09,19,24,Dubai,Rural,DXB-1,16.96,Heavy,Clear,Car,Same Day,Food,1.48,Small,Card on Delivery,5,1,121.0,35.7,Local Roads,Verified,Moderate,84,97.9
+DLV0077444,2024-03-07,15,51,Abu Dhabi,Urban,AUH-1,15.11,Light,Hot,Car,Standard,Food,0.25,Small,Cash on Delivery,5,12,26.0,38.2,Mixed,Partial,Moderate,87,76.8
+DLV0113113,2024-05-08,17,24,Abu Dhabi,Urban,AUH-1,7.16,Heavy,Clear,Motorcycle,Same Day,Grocery,0.82,Small,Prepaid,6,6,45.0,46.6,Mixed,Verified,Easy,72,79.3
+DLV0243239,2024-08-04,8,48,Sharjah,Suburban,SHJ-2,6.0,Moderate,Rain,Motorcycle,Standard,Household,7.89,Large,Prepaid,4,15,133.0,28.3,Local Roads,Verified,Easy,49,68.0
+DLV0036962,2026-08-28,11,33,Dubai,Urban,DXB-3,3.24,Moderate,Rain,Car,Standard,Grocery,1.53,Medium,Prepaid,0,7,134.0,42.2,Mixed,Partial,Moderate,40,35.0
+DLV0082859,2026-02-15,10,0,Dubai,Urban,DXB-2,4.5,Moderate,Clear,Motorcycle,Same Day,Electronics,3.25,Medium,Prepaid,6,14,85.0,38.0,Local Roads,Verified,Easy,83,85.1
+DLV0070138,2025-11-24,21,30,Ras Al Khaimah,Suburban,RAK-1,11.51,Light,Hot,Motorcycle,Standard,Grocery,2.65,Medium,Prepaid,1,8,20.0,36.0,Local Roads,Verified,Moderate,54,48.0
+DLV0141998,2026-01-18,18,33,Umm Al Quwain,Suburban,UAQ-3,31.64,Heavy,Clear,Motorcycle,Same Day,Grocery,0.83,Small,Prepaid,4,4,27.0,31.2,Mixed,Verified,Easy,116,118.7
+DLV0055772,2026-06-23,7,49,Ajman,Urban,AJM-3,2.21,Heavy,Clear,Van,Standard,Grocery,1.62,Medium,Prepaid,0,18,12.0,34.2,Mixed,Verified,Easy,43,53.2
+DLV0080424,2026-06-20,15,1,Ras Al Khaimah,Suburban,RAK-2,,Moderate,Clear,Motorcycle,Standard,Grocery,1.38,Small,Prepaid,6,15,106.0,36.3,Mixed,Verified,Easy,99,66.6
+DLV0018382,2025-03-12,11,30,Abu Dhabi,Urban,AUH-1,8.76,Moderate,Dust,Van,Standard,Electronics,1.04,Small,Prepaid,6,5,,36.0,Mixed,Verified,Easy,84,53.1
+DLV0170859,2025-05-16,9,1,Ajman,Suburban,AJM-3,31.54,Heavy,Clear,Van,Express,Grocery,1.55,Medium,Prepaid,1,1,75.0,31.1,Mixed,Verified,Easy,84,90.7
+DLV0115700,2024-06-19,19,0,Dubai,Urban,DXB-1,5.2,Heavy,Hot,Van,Standard,Household,8.2,Large,Prepaid,3,7,127.0,25.0,Mixed,Verified,Moderate,60,59.1
+DLV0224976,2024-11-30,20,26,Dubai,Suburban,DXB-2,21.95,Moderate,Fog,Van,Same Day,Household,9.26,Large,Cash on Delivery,6,16,143.0,32.3,Mixed,Unverified,Moderate,120,148.7
+DLV0028242,2025-04-16,16,25,Abu Dhabi,Urban,AUH-3,17.37,Light,Clear,Motorcycle,Standard,Grocery,4.05,Medium,Cash on Delivery,1,1,55.0,32.5,Highway,Verified,Easy,79,37.4
+DLV0128108,2025-06-12,19,19,Dubai,Urban,DXB-1,11.72,Light,Clear,Van,Standard,Documents,0.42,Small,Prepaid,6,9,55.0,51.6,Local Roads,Verified,Easy,88,58.9
+DLV0096796,2025-04-19,22,33,Abu Dhabi,Suburban,AUH-2,22.7,Moderate,Clear,Van,Express,Household,4.31,Medium,Prepaid,2,3,54.0,31.7,Local Roads,Verified,Easy,60,98.1
+DLV0006577,2025-10-30,15,40,Dubai,Suburban,DXB-2,25.07,Light,Dust,Car,Express,Documents,0.24,Small,Card on Delivery,1,5,137.0,26.2,Highway,Verified,Moderate,61,55.4
+DLV0008940,2025-05-01,18,46,Fujairah,Rural,FUJ-1,19.31,Heavy,Clear,Motorcycle,Standard,Documents,0.52,Small,Prepaid,3,15,114.0,22.2,Highway,Verified,Difficult,99,93.2
+DLV0022734,2024-06-09,15,10,Dubai,Suburban,DXB-1,8.04,Moderate,Dust,Van,Same Day,Food,1.79,Medium,Card on Delivery,0,1,141.0,21.1,Local Roads,Verified,Easy,53,35.1
+DLV0060036,2024-12-13,13,36,Abu Dhabi,Urban,AUH-1,10.94 km,Light,Clear,Van,Same Day,Grocery,0.92,Small,Cash on Delivery,3,12,34.0,25.8,Mixed,Partial,Moderate,80,69.2
+DLV0132462,2024-08-09,21,18,Sharjah,Urban,SHJ-1,6.97,Moderate,Hot,Electric Van,Standard,Documents,0.2,Small,Cash on Delivery,0,6,109.0,35.7,Mixed,Verified,Easy,48,42.8
+DLV0135229,2025-12-04,13,19,Abu Dhabi,Suburban,AUH-1,26.61,Light,Clear,Van,Standard,Food,3.61,Medium,Prepaid,2,13,140.0,29.0,Highway,Verified,Easy,103,62.5
+DLV0196388,2025-10-29,15,52,Ajman,Suburban,AJM-2,18.28,Moderate,Clear,Electric Van,Standard,Food,1.67,Medium,Prepaid,0,18,13.0,32.8,Mixed,Verified,Easy,66,56.4
+DLV0075106,2025-03-03,9,52,Umm Al Quwain,Urban,UAQ-3,4.49,Moderate,Clear,Van,Standard,Electronics,0.61,Small,Prepaid,4,8,5.0,46.5,Mixed,Verified,Difficult,71,43.1
+DLV0189845,2024-02-20,13,27,Abu Dhabi,Urban,AUH-3,3.26,Moderate,Clear,Van,Standard,Grocery,0.82,Small,Prepaid,2,7,116.0,34.5,Mixed,Verified,Difficult,61,39.2 min
+DLV0001636,2024-01-10,16,50,Dubai,Urban,DXB-2,10.43,Light,Hot,Car,Express,Documents,0.13,Small,Cash on Delivery,0,15,14.0,33.7,Mixed,Partial,Difficult,30,41.7
+DLV0012119,2026-01-19,22,27,Abu Dhabi,Urban,AUH-2,13.08,Light,Clear,Car,Standard,Household,15.74,Large,Prepaid,7,7,41.0,39.6,Highway,Verified,Easy,100,61.6
+DLV0161857,2026-07-08,14,16,Dubai,Urban,DXB-3,7.14,HEAVY ,Clear,Van,Express,Household,2.58,Medium,Prepaid,2,12,43.0,20.3,Mixed,Verified,Moderate,35,69.2
+DLV0072209,2024-05-29,16,36,Fujairah,Urban,FUJ-1,11.55,Heavy,Fog,Motorcycle,Express,Clothing,1.43,Small,Prepaid,1,10,112.0,34.6,Highway,Verified,Easy,40,66.8
+DLV0141647,2024-08-29,11,45,Dubai,Urban,DXB-1,19.87,Light,Hot,Motorcycle,Express,Grocery,0.39,Small,Prepaid,1,14,49.0,34.6,Highway,Verified,Moderate,44,54.8
+DLV0100241,2026-01-25,13,29,Ras Al Khaimah,Suburban,RAK-2,16.53,Moderate,Clear,Van,Same Day,Household,4.56,Medium,Prepaid,5,7,75.0,19.9,Mixed,Verified,Difficult,95,93.7
+DLV0242889,2025-12-28,7,25,Dubai,Urban,DXB-1,16.54,Heavy,Hot,Car,Standard,Grocery,1.04,Small,Cash on Delivery,7,12,111.0,28.5,Mixed,Verified,Easy,115,106.8
+DLV0104683,2025-09-03,16,19,Dubai,Urban,DXB-2,17.47,Light,Clear,Van,Standard,Grocery,2.46,Medium,Prepaid,5,14,50.0,30.6,Mixed,Verified,Moderate,89,64.4
+DLV0046342,2025-03-27,8,39,Sharjah,Suburban,SHJ-3,14.94,Heavy,Clear,Motorcycle,Standard,Food,1.97,Medium,Prepaid,2,5,8.0,38.1,Local Roads,Unverified,Easy,82,109.3
+DLV0101574,2026-08-15,21,24,Abu Dhabi,Urban,AUH-3,14.82,Light,Hot,Van,Standard,Food,0.85,Small,Prepaid,5,15,74.0,36.1,Local Roads,Verified,Moderate,91,78.9
+DLV0000257,2025-03-14,19,3,Ajman,Suburban,AJM-1,11.95,Heavy,Clear,Car,Standard,Electronics,1.19,Small,Prepaid,4,2,144.0,35.3,Mixed,Verified,Easy,73,81.9
+DLV0150897,2026-02-09,17,13,Dubai,Urban,DXB-3,5.47,Heavy,Clear,Motorcycle,Standard,Documents,0.36,Small,Prepaid,6,6,45.0,40.4,Mixed,Partial,Moderate,73,64.7
+DLV0057359,2025-02-05,22,58,Abu Dhabi,Suburban,AUH-1,9.4,Light,Hot,Car,Same Day,Electronics,0.99,Small,Prepaid,2,3,90.0,44.6,Highway,Verified,Easy,61,46.4
+DLV0235680,2024-11-14,20,13,Abu Dhabi,Urban,AUH-1,20.88,Light,Hot,Motorcycle,Standard,Household,3.19,Medium,Prepaid,6,6,130.0,32.6,Mixed,Verified,Difficult,117,89.2
+DLV0088058,2025-12-23,7,25,Sharjah,Urban,SHJ-2,20.93,Light,Clear,Electric Van,Standard,Clothing,0.81,Small,Prepaid,5,4,118.0,38.9,Mixed,Unverified,Easy,105,74.5
+DLV0225997,2024-04-10,7,59,Dubai,Urban,DXB-3,5.95,Heavy,Hot,Motorcycle,Standard,Documents,0.21 kg,Small,Prepaid,7,3,81.0,30.1,Local Roads,Verified,Easy,91,230.3
+DLV0134232,2024-02-24,15,31,Dubai,Urban,DXB-3,6.94,Moderate,Clear,Van,Same Day,Food,1.73,Medium,Prepaid,5,9,113.0,31.8,Highway,Verified,Difficult,83,53.0
+DLV0244434,2026-06-10,21,17,Abu Dhabi,Suburban,AUH-3,7.88,Moderate,Clear,Motorcycle,Express,Household,3.39,Medium,Prepaid,1,10,128.0,37.9,Local Roads,Partial,Easy,34,37.2
+DLV0094886,2024-04-17,16,39,Dubai,Urban,DXB-1,8.38,Heavy,Clear,Van,Same Day,Grocery,2.82,Medium,Prepaid,1,4,138.0,44.6,Highway,Verified,Easy,50,49.6
+DLV0042782,2026-07-22,20,21,Ras Al Khaimah,Urban,RAK-1,18.79,Light,Hot,Van,Express,Household,1.21,Small,Prepaid,1,13,63.0,33.3,Highway,Verified,Easy,67,24.8
+DLV0062548,2024-10-23,7,36,Dubai,Suburban,DXB-2,18.38,Moderate,Clear,Electric Van,Standard,Household,2.2,Medium,Cash on Delivery,4,2,44.0,34.3,Mixed,Verified,Difficult,83,185.0
+DLV0232370,2026-01-26,22,7,Dubai,Urban,DXB-2,16.16,Heavy,Clear,Motorcycle,Standard,Documents,0.25,Small,Prepaid,5,2,26.0,40.6,Local Roads,Verified,Moderate,98,77.2
+DLV0247505,2025-09-01,11,56,Sharjah,Urban,SHJ-2,39.85,Light,Clear,Motorcycle,Same Day,Electronics,0.43,Small,Prepaid,2,8,138.0,31.7,Mixed,Partial,Moderate,119,87.6
+DLV0156532,2026-06-14,10,40,Dubai,Urban,DXB-3,6.19,Moderate,Clear,Motorcycle,Express,Grocery,2.57,Medium,Prepaid,1,16,3.0,38.2,Local Roads,Verified,Easy,15,38.3
+DLV0231894,2025-01-19,8,17,Dubai,Urban,DXB-1,8.87,Heavy,Hot,Motorcycle,Standard,Documents,0.05,Small,Prepaid,7,12,64.0,23.9,Mixed,Verified,Moderate,78,74.6
+DLV0055303,2024-10-25,7,35,Sharjah,Rural,SHJ-1,17.13,Light,Hot,Van,Standard,Clothing,1.39,Small,Prepaid,7,12,88.0,29.8,Local Roads,Verified,Easy,116,74.8
+DLV0130212,2024-07-15,15,57,Abu Dhabi,Suburban,AUH-3,51.92,Moderate,Clear,Van,Same Day,Grocery,0.77,Small,Prepaid,7,14,2.0,49.1,Highway,Verified,Moderate,175,139.1
+DLV0193550,2024-08-30,11,16,Sharjah,Urban,SHJ-1,6.4,Moderate,Clear,Electric Van,Same Day,Grocery,0.98,Small,Cash on Delivery,3,12,80.0,38.5,Highway,Verified,Easy,78,47.0
+DLV0227364,2024-05-31,19,59,Ras Al Khaimah,Urban,RAK-1,15.93,Heavy,Fog,Motorcycle,Standard,Documents,0.23,Small,Cash on Delivery,2,6,62.0,50.9,Highway,Verified,Moderate,72,84.1
+DLV0100380,2024-02-06,10,46,Ajman,Urban,AJM-2,8.62 km,Light,Clear,Van,Express,Documents,0.27,Small,Prepaid,2,11,82.0,35.6,Mixed,Verified,Easy,46,40.2
+DLV0043688,2024-10-05,19,9,Abu Dhabi,Urban,AUH-2,8.14,Moderate,Hot,Motorcycle,Standard,Documents,0.37,Small,Cash on Delivery,7,4,60.0,30.2,Local Roads,Verified,Moderate,72,54.9
+DLV0173720,2026-01-08,8,13,Dubai,Urban,DXB-3,8.22,Moderate,Hot,Electric Van,Standard,Grocery,3.73,Medium,Prepaid,0,5,21.0,16.9,Highway,Verified,Moderate,50,41.6
+DLV0153981,2025-09-02,13,26,Abu Dhabi,Urban,AUH-1,25.98,Moderate,Clear,Motorcycle,Standard,Clothing,1.06,Small,Prepaid,3,11,51.0,35.4,Highway,Verified,Moderate,99,71.3
+DLV0188072,2025-09-05,16,34,Dubai,Rural,DXB-2,24.56,Heavy,Clear,Van,Standard,Documents,0.24,Small,Prepaid,2,12,114.0,15.5,Highway,Verified,Easy,78,113.4
+DLV0172547,2026-03-28,17,34,Abu Dhabi,Suburban,AUH-2,15.58,Heavy,Hot,Motorcycle,Express,Food,0.91,Small,Prepaid,2,9,46.0,27.5,Mixed,Verified,Moderate,57,49.5
+DLV0055392,2026-02-27,10,41,Dubai,Urban,DXB-3,6.85,Moderate,Clear,Van,Same Day,Grocery,4.93,Medium,Card on Delivery,2,5,96.0,30.3,Local Roads,Verified,Difficult,49,69.4
+DLV0104944,2026-04-16,21,7,Umm Al Quwain,Urban,UAQ-2,13.64,Heavy,Clear,Van,Standard,Household,19.57,Large,Prepaid,7,18,143.0,41.4,Highway,Partial,Easy,91,94.0
+DLV0244039,2025-05-30,7,34,Ras Al Khaimah,Urban,RAK-3,6.56,Moderate,Hot,Electric Van,Standard,Food,0.96,Small,Cash on Delivery,3,5,37.0,17.9,Local Roads,Verified,Easy,57,30.3
+DLV0191301,2024-12-31,20,50,Abu Dhabi,Urban,AUH-1,11.51,Moderate,Hot,Motorcycle,Standard,Food,3.31,Medium,Prepaid,4,2,34.0,32.4,Highway,Verified,Easy,78,48.1
+DLV0204137,2026-08-18,19,11,Abu Dhabi,Urban,AUH-2,18.39,Heavy,Hot,Electric Van,Standard,Grocery,3.08,Medium,Card on Delivery,5,10,116.0,36.3,Local Roads,Unverified,Easy,95,111.0
+DLV0081019,2024-05-31,14,30,Dubai,Suburban,DXB-1,-7.5,Moderate,Hot,Electric Van,Standard,Electronics,2.27,Medium,Prepaid,3,1,72.0,33.6,Mixed,Partial,Easy,124,93.0
+DLV0196976,2025-03-29,11,16,Dubai,Suburban,DXB-3,14.07,Moderate,Hot,Car,standard ,Documents,1.19,Small,Prepaid,7,9,121.0,30.2,Mixed,Verified,Easy,85,60.2
+DLV0070901,2026-04-03,10,33,Sharjah,Suburban,SHJ-3,18.3,Light,Clear,Electric Van,Standard,Documents,0.18,Small,Prepaid,4,4,66.0,33.9,Mixed,Verified,Easy,82,63.9
+DLV0092315,2024-01-04,11,2,Dubai,Urban,DXB-2,6.28,Light,Clear,Motorcycle,Standard,Grocery,1.55,Medium,Prepaid,5,5,33.0,23.2,Highway,Verified,Difficult,75,41.2
+DLV0050551,2025-12-09,11,25,Sharjah,Urban,SHJ-3,7.94,Moderate,Rain,Van,Standard,Clothing,2.01,Medium,Prepaid,6,6,97.0,38.6,Local Roads,Partial,Moderate,96,76.7
+DLV0182028,2024-05-03,17,33,Fujairah,Urban,FUJ-3,12.63,Heavy,Hot,Van,Same Day,Documents,0.46,Small,Prepaid,4,12,92.0,31.6,Highway,Partial,Easy,82,78.8
+DLV0148222,2025-10-24,19,27,Sharjah,Urban,SHJ-2,10.45,Heavy,Rain,Car,Same Day,Food,3.26,Medium,Prepaid,3,14,94.0,48.8,Mixed,Verified,Easy,68,76.1
+DLV0162663,2026-01-14,13,41,Fujairah,Urban,FUJ-3,15.05,Light,Clear,Car,Standard,Food,2.51,Medium,Prepaid,5,4,17.0,36.9,Highway,Verified,Moderate,82,68.6
+DLV0246472,14/10/2024,15,43,Dubai,Urban,DXB-2,11.75,Heavy,Clear,Motorcycle,Standard,Household,5.98,Medium,Cash on Delivery,7,6,68.0,36.0,Mixed,Verified,Easy,80,77.0
+DLV0052031,2024-05-28,13,31,Umm Al Quwain,Urban,UAQ-2,31.84,Light,Fog,Motorcycle,Standard,Household,9.08,Large,Cash on Delivery,3,15,90.0,42.9,Highway,Verified,Easy,107,95.8
+DLV0029465,2024-08-02,20,39,Dubai,Rural,DXB-3,23.52,Heavy,Rain,Car,Express,Grocery,2.51,Medium,Prepaid,2,16,31.0,39.6,Highway,Partial,Easy,64,106.3
+DLV0049406,2025-01-03,18,59,Sharjah,Urban,SHJ-2,19.4,,Clear,Van,Standard,Grocery,1.19,Small,Cash on Delivery,4,14,93.0,29.2,Highway,Verified,Moderate,102,102.5
+DLV0157437,2024-07-07,22,43,Abu Dhabi,Urban,AUH-3,13.89,Moderate,Clear,Car,Express,Food,1.92,Medium,Prepaid,0,11,5.0,48.0,Highway,Verified,Easy,51,54.3
+DLV0204497,2025-02-22,13,12,Abu Dhabi,Urban,AUH-2,3.24,Moderate,Hot,Motorcycle,Standard,Household,5.29,Medium,Prepaid,7,8,66.0,33.1,Mixed,Verified,Easy,74,53.3
+DLV0122740,2024-10-11,12,23,Ajman,Urban,AJM-1,10.22,Light,Hot,Motorcycle,Standard,Household,5.29,Medium,Card on Delivery,6,3,120.0,35.5,Mixed,Verified,Easy,87,47.5
+DLV0080372,2025-03-14,15,2,Sharjah,Urban,SHJ-2,11.21,Moderate,Dust,Motorcycle,Standard,Electronics,4.51,Medium,Prepaid,4,4,82.0,43.3,Local Roads,Verified,Easy,70,76.9
+DLV0122599,2024-06-29,7,40,Abu Dhabi,Urban,AUH-3,23.74,Moderate,Clear,Car,Standard,Electronics,,Medium,Prepaid,3,13,46.0,44.0,Local Roads,Verified,Easy,98,72.3
+DLV0193038,2026-01-30,9,48,Abu Dhabi,Urban,AUH-1,19.99,Heavy,Hot,Motorcycle,Same Day,Clothing,0.68,Small,Prepaid,1,12,144.0,52.5,Mixed,Verified,Easy,70,64.1
+DLV0169970,2026-05-15,22,43,Fujairah,Rural,FUJ-3,13.53,Heavy,Clear,Van,Standard,Grocery,1.38,Small,Prepaid,1,15,131.0,27.3,Mixed,Verified,Difficult,67,90.6
+DLV0170627,2025-08-09,14,16,Ajman,Rural,AJM-3,18.55,Light,Clear,Motorcycle,Standard,Clothing,1.05,Small,Prepaid,2,7,20.0,30.0,Mixed,Verified,Difficult,80,78.5
+DLV0051514,2026-08-20,7,34,Ras Al Khaimah,Urban,RAK-1,5.68,Heavy,Clear,Van,Same Day,Grocery,0.27,Small,Cash on Delivery,4,3,,28.8,Local Roads,Verified,Easy,56,56.8
+DLV0005800,2025-08-30,15,11,Dubai,Urban,DXB-1,38.33,Moderate,Clear,Van,Standard,Electronics,3.25,Medium,Prepaid,4,7,123.0,31.6,Highway,Verified,Moderate,118,86.5
+DLV0142176,2024-03-23,12,52,Ajman,Rural,AJM-2,17.72,Moderate,Clear,Car,Same Day,Grocery,1.19,Small,Prepaid,2,17,13.0,29.6,Mixed,,Easy,86,70.3
+DLV0010050,2024-07-22,11,18,Sharjah,Suburban,SHJ-3,8.68,Light,Clear,Van,standard ,Electronics,0.7,Small,Cash on Delivery,5,13,24.0,38.3,Mixed,Verified,Easy,62,56.1
+DLV0001117,2025-03-27,16,44,Abu Dhabi,Urban,AUH-1,9.09,Moderate,Clear,Electric Van,Standard,Household,4.64,Medium,Prepaid,3,9,87.0,42.3,Highway,Verified,Moderate,71,72.4
+DLV0132553,2024-02-01,10,1,Abu Dhabi,Rural,AUH-2,21.15,Moderate,Clear,Car,Standard,Grocery,0.93,Small,Prepaid,2,4,135.0,39.9,Highway,Verified,Easy,94,61.2
+DLV0053911,2024-07-13,8,10,Fujairah,Urban,FUJ-1,17.23,Heavy,Clear,Van,Standard,Food,1.16,Small,Prepaid,2,5,71.0,18.9,Mixed,Partial,Easy,73,60.4
+DLV0041448,2025-09-15,17,36,Dubai,Suburban,DXB-1,14.84,Heavy,Hot,Van,Standard,Grocery,0.44,Small,Prepaid,3,2,130.0,30.9,Highway,Partial,Moderate,76,72.9
+DLV0184942,2026-03-29,10,49,Abu Dhabi,Urban,AUH-1,15.35,Moderate,Hot,Motorcycle,Standard,Clothing,0.84,Small,Prepaid,4,17,23.0,42.1,Mixed,Verified,Moderate,85,70.4
+DLV0001399,2024-11-25,9,50,Dubai,Urban,DXB-3,8.23,Light,Clear,Van,Standard,Household,4.84,Medium,Cash on Delivery,5,18,89.0,20.7,Highway,Verified,Difficult,65,56.2
+DLV0014431,2024-07-02,17,12,Dubai,Urban,DXB-2,27.61,Heavy,Clear,Motorcycle,Standard,Grocery,1.51,Medium,Prepaid,4,8,124.0,23.4,Local Roads,Unverified,Easy,115,151.6
+DLV0114736,2026-08-26,17,40,Dubai,Urban,DXB-2,4.0,Heavy,Hot,Van,Standard,Electronics,0.57,Small,Card on Delivery,7,8,31.0,36.4,Highway,Verified,Easy,73,56.4
+DLV0205030,2025-10-12,14,20,Abu Dhabi,Urban,AUH-2,24.27,Moderate,Hot,Electric Van,Standard,Grocery,0.77,Small,Prepaid,3,5,113.0,15.9,Local Roads,Verified,Easy,107,73.1
+DLV0158105,2025-07-05,18,20,Sharjah,Urban,SHJ-1,5.59,Heavy,Clear,Motorcycle,Standard,Household,2.38,Medium,Prepaid,6,3,16.0,31.5,Local Roads,Verified,Moderate,72,67.1
+DLV0066326,2024-09-25,18,39,Ras Al Khaimah,Suburban,RAK-2,21.47,Heavy,Clear,Car,Standard,Food,1.9,Medium,Prepaid,5,10,102.0,27.8,Highway,Verified,Difficult,101,119.4
+DLV0153741,2025-07-05,9,36,Sharjah,Urban,SHJ-2,9.91,Light,Hot,Motorcycle,Standard,Electronics,1.7,Medium,Cash on Delivery,0,14,6.0,29.8,Mixed,Verified,Moderate,53,42.7
+DLV0150136,2024-03-23,15,30,Fujairah,Urban,FUJ-1,2.8,Moderate,Clear,Electric Van,Standard,Electronics,0.53,Small,Prepaid,4,11,50.0,20.9,Local Roads,Verified,Difficult,74,52.5
+DLV0069509,2025-07-31,16,46,Umm Al Quwain,Urban,UAQ-2,9.89,Moderate,Dust,Electric Van,Standard,Electronics,0.76,Small,Cash on Delivery,0,2,135.0,28.5,Highway,Verified,Moderate,68,40.0
+DLV0036579,2024-11-19,19,49,Abu Dhabi,Suburban,AUH-3,14.71,Moderate,Clear,Van,Standard,Grocery,1.72,Medium,Prepaid,0,15,55.0,33.1,Local Roads,Verified,Easy,64,69.7
+DLV0086911,2024-10-13,14,42,Abu Dhabi,Urban,AUH-3,4.87,Light,Hot,Car,Standard,Food,1.87,Medium,Prepaid,4,6,36.0,35.2,Highway,Verified,Easy,61,33.6
+DLV0214986,2024-02-07,17,0,Ras Al Khaimah,Suburban,RAK-3,24.46,Light,Clear,Car,Standard,Food,1.2,Small,Prepaid,7,9,77.0,16.0,Local Roads,Verified,Easy,119,94.3
+DLV0059353,2026-09-02,12,29,Dubai,Urban,DXB-3,10.77,Light,Clear,Van,Standard,Clothing,1.71,Medium,Card on Delivery,4,8,85.0,29.3,Highway,Verified,Easy,77,31.4
+DLV0026630,2025-03-19,11,36,Ras Al Khaimah,Suburban,RAK-2,11.25,Light,Clear,Van,Standard,Household,6.39,Large,Cash on Delivery,3,12,127.0,25.5,Mixed,Verified,Easy,72,221.5
+DLV0003916,2024-09-27,11,19,Dubai,Suburban,DXB-2,15.8,Moderate,Clear,Van,Standard,Grocery,3.86,Medium,Prepaid,0,2,84.0,19.8,Highway,Verified,Easy,67,39.8
+DLV0046477,2025-06-05,22,14,Ras Al Khaimah,Rural,RAK-1,24.49,Moderate,Clear,Electric Van,Standard,Household,14.76,Large,Prepaid,0,12,121.0,43.8,Highway,Verified,Difficult,90,83.7
+DLV0035829,2025-01-19,11,35,Dubai,Urban,DXB-1,10.47,Moderate,Clear,Van,Standard,Electronics,3.54,Medium,Card on Delivery,3,16,11.0,35.5,Mixed,Partial,Difficult,67,71.2
+DLV0060463,2026-05-04,19,14,Abu Dhabi,Suburban,AUH-3,9.28,Heavy,Clear,Motorcycle,Same Day,Clothing,0.52,Small,Prepaid,7,1,66.0,31.2,Mixed,Verified,Difficult,87,83.1
+DLV0148625,2026-02-14,13,16,Dubai,Rural,DXB-3,18.0,,Hot,Electric Van,Same Day,Food,1.67,Medium,Prepaid,5,1,85.0,27.8,Mixed,Verified,Moderate,92,59.2
+DLV0185276,2026-08-18,10,50,Dubai,Urban,DXB-3,5.39,Heavy,Dust,Motorcycle,Standard,Food,1.28,Small,Prepaid,5,10,68.0,35.6,Local Roads,Verified,Easy,71,65.5
+DLV0230554,2024-11-04,22,24,Ras Al Khaimah,Urban,RAK-3,15.46,Light,Clear,Van,Standard,Electronics,1.36,Small,Prepaid,4,2,91.0,35.8,Highway,Verified,Easy,80,48.9
+DLV0104023,2026-03-04,8,7,Sharjah,Suburban,SHJ-1,11.44,Heavy,Clear,Car,Standard,Clothing,5.05,Medium,Cash on Delivery,5,12,33.0,21.9,Local Roads,Verified,Easy,70,87.6
+DLV0086934,2025-05-02,7,39,Abu Dhabi,Urban,AUH-3,13.28,Heavy,Clear,Car,Express,Food,1.85,Medium,Cash on Delivery,0,7,118.0,29.7,Mixed,Verified,Easy,39,85.2
+DLV0169598,2025-06-20,22,34,Dubai,Urban,DXB-1,11.05,Heavy,Clear,Van,Standard,Documents,0.2,Small,Prepaid,6,11,11.0,31.7,Mixed,Verified,Moderate,88,84.4
+DLV0203979,2026-06-30,16,22,Abu Dhabi,Rural,AUH-3,26.67,Light,Clear,Van,Same Day,Food,0.45,Small,Prepaid,2,1,121.0,30.3,Mixed,Verified,Moderate,95,59.7
+DLV0009255,2026-04-18,11,23,Ajman,Suburban,AJM-1,9.58,Heavy,Hot,Van,Standard,Electronics,2.18,Medium,Prepaid,2,18,32.0,33.1,Mixed,Verified,Easy,62,81.2
+DLV0022325,2024-11-17,18,39,Sharjah,Rural,SHJ-3,30.04,Heavy,Clear,Van,Standard,Electronics,0.76,Small,Prepaid,6,4,107.0,42.1,Local Roads,Unverified,Moderate,109,141.3
+DLV0027901,2026-01-02,22,13,Sharjah,Urban,SHJ-2,16.11,Moderate,Hot,Electric Van,Standard,Food,1.07,Small,Cash on Delivery,5,9,113.0,34.7,Local Roads,Verified,Easy,92,88.3
+DLV0013663,2025-07-02,16,28,Fujairah,Urban,FUJ-2,38.87,Heavy,Clear,Van,Standard,Food,1.97 kg,Medium,Prepaid,2,5,42.0,39.1,Mixed,Verified,Easy,109,145.4
+DLV0081374,2026-07-22,10,43,Dubai,Urban,DXB-1,4.19,Moderate,Hot,Car,Standard,Grocery,1.15,Small,Prepaid,1,17,14.0,36.2,Highway,Verified,Easy,58,40.2
+DLV0197885,2025-10-22,15,35,Abu Dhabi,Urban,AUH-2,14.87,Light,Hot,Motorcycle,Same Day,Household,3.08,Medium,Prepaid,1,9,49.0,33.2,Mixed,Partial,Easy,51,55.7
+DLV0001544,2025-08-14,19,30,Abu Dhabi,Rural,AUH-2,40.22,Light,Hot,Electric Van,Standard,Documents,0.12,Small,Prepaid,1,7,117.0,39.6,Highway,Verified,Easy,118,70.5
+DLV0185740,2024-02-23,19,35,Dubai,Urban,DXB-3,3.2,Light,Hot,Car,Standard,Household,5.25,Medium,Card on Delivery,3,6,-12.0,26.9,Mixed,Verified,Easy,66,43.1
+DLV0083868,2025-01-10,11,14,Abu Dhabi,Suburban,AUH-2,41.7,Heavy,Hot,Electric Van,Standard,Clothing,1.86,Medium,Prepaid,1,1,119.0,32.1,Mixed,Partial,Easy,126,163.2
+DLV0154827,2026-03-03,22,49,Ajman,Suburban,AJM-3,9.29,Heavy,Hot,Motorcycle,Express,Grocery,1.54,Medium,Prepaid,2,15,4.0,43.7,Local Roads,Partial,Easy,37,76.8
+DLV0107581,2024-02-12,11,43,Umm Al Quwain,Urban,UAQ-2,9.43,Moderate,Clear,Motorcycle,Same Day,Clothing,1.39,Small,Prepaid,1,5,78.0,31.5,Local Roads,Verified,Easy,55,58.2
+DLV0223037,2026-06-10,12,18,Abu Dhabi,Urban,AUH-1,15.6 km,Heavy,Clear,Motorcycle,Standard,Documents,0.24,Small,Prepaid,3,18,16.0,44.4,Mixed,Verified,Easy,82,82.4
+DLV0009482,2025-06-24,18,4,Dubai,Suburban,DXB-2,25.16,Light,Clear,Van,Standard,Documents,0.05,Small,Prepaid,7,6,88.0,28.0,Highway,Verified,Easy,115,85.4
+DLV0021610,2026-02-23,13,31,Dubai,Suburban,DXB-1,6.76,Light,Clear,Motorcycle,Standard,Clothing,0.66,Small,Prepaid,0,14,127.0,27.1,Highway,Verified,Moderate,46,29.7
+DLV0152168,2024-06-05,11,37,Ajman,Urban,AJM-3,5.77,Light,Clear,Motorcycle,Standard,Clothing,0.37,Small,Card on Delivery,4,4,81.0,35.2,Mixed,Verified,Easy,74,47.7
+DLV0100203,2024-10-28,19,36,Fujairah,Urban,FUJ-3,13.38,Moderate,Hot,Motorcycle,Standard,Grocery,0.42,Small,Prepaid,2,9,36.0,39.1,Mixed,Verified,Easy,82,50.4
+DLV0139511,2025-09-25,11,24,Sharjah,Suburban,SHJ-3,13.96,Moderate,Hot,Van,Standard,Clothing,3.59,Medium,Card on Delivery,1,11,4.0,50.8,Mixed,Verified,Easy,75,69.1
+DLV0132429,2024-10-22,8,35,Dubai,Urban,DXB-3,17.64,Light,Clear,Car,Same Day,Electronics,0.35,Small,Prepaid,6,2,70.0,45.3,Mixed,Verified,Difficult,101,87.9
+DLV0187613,2025-02-24,20,26,Abu Dhabi,Urban,AUH-1,16.05,Heavy,Hot,Motorcycle,Express,Grocery,1.35,Small,Prepaid,2,2,136.0,34.8,Local Roads,Partial,Difficult,59,73.0
+DLV0043018,2024-06-03,8,20,Ras Al Khaimah,Urban,RAK-1,1.73,Heavy,Clear,Motorcycle,Standard,Documents,0.18,Small,Card on Delivery,5,4,32.0,26.5,Local Roads,Verified,Easy,67,58.1
+DLV0205576,2024-04-11,22,24,Abu Dhabi,Urban,AUH-1,10.77,Light,Clear,Van,Standard,Household,,Medium,Card on Delivery,3,16,54.0,46.5,Local Roads,Verified,Moderate,74,74.5
+DLV0027262,2026-02-21,9,49,Dubai,Urban,DXB-3,36.63,Heavy,Hot,Motorcycle,Same Day,Food,1.41,Small,Prepaid,2,10,51.0,26.2,Mixed,Verified,Easy,99,134.5
+DLV0076650,2025-11-08,15,59,Abu Dhabi,Rural,AUH-1,21.36,Moderate,Clear,Motorcycle,Standard,Grocery,0.34,Small,Prepaid,0,1,22.0,41.7,Local Roads,Verified,Easy,69,61.0
+DLV0217353,2026-08-14,22,11,Dubai,Suburban,DXB-1,34.74,Heavy,Clear,Van,Standard,Clothing,1.24,Small,Card on Delivery,7,4,122.0,44.3,Local Roads,Verified,Easy,135,189.0
+DLV0058816,2026-02-17,20,41,Dubai,Urban,DXB-3,49.42,Light,Hot,Van,Express,Food,0.45,Small,Prepaid,1,17,39.0,41.9,Local Roads,Verified,Easy,97,103.5
+DLV0056352,2024-09-11,18,20,Sharjah,Urban,SHJ-2,8.66,Light,Clear,Car,Standard,Household,3.22 kg,Medium,Prepaid,2,2,36.0,41.2,Local Roads,Verified,Easy,74,56.3
+DLV0237093,2026-03-19,9,3,Dubai,Urban,DXB-1,21.12,Light,Hot,Motorcycle,Standard,Clothing,1.43,Small,Prepaid,0,16,49.0,42.1,Highway,Partial,Easy,62,56.5
+DLV0221882,2025-10-26,13,15,Dubai,Rural,DXB-1,22.02,Moderate,Rain,Van,Standard,Grocery,1.36,Small,Cash on Delivery,7,10,49.0,40.9,Highway,Verified,Easy,116,96.7
+DLV0052949,2025-02-18,7,46,Abu Dhabi,Urban,AUH-2,8.74,Light,Hot,Motorcycle,Same Day,Food,1.72,Medium,Card on Delivery,2,16,36.0,40.4,Local Roads,Verified,Moderate,62,61.6
+DLV0157380,2025-10-29,10,48,Sharjah,Urban,SHJ-3,6.01,Light,Clear,Electric Van,Standard,Grocery,4.34,Medium,Prepaid,7,6,112.0,30.2,Highway,Verified,Easy,78,62.5
+DLV0185140,2026-02-25,8,14,Dubai,Urban,DXB-3,22.91,Moderate,Clear,Van,Standard,Grocery,1.72,Medium,Prepaid,7,1,102.0,27.9,Highway,Verified,Easy,109,83.9
+DLV0193962,2024-09-11,11,10,Sharjah,Suburban,SHJ-3,27.66,Moderate,Clear,Van,Standard,Food,0.26,Small,Cash on Delivery,2,13,143.0,23.7,Local Roads,Partial,Moderate,98,90.2
+DLV0078331,2024-02-11,8,21,Ajman,Urban,AJM-3,19.17,Heavy,Clear,Van,Standard,Electronics,2.99,Medium,Prepaid,2,1,92.0,28.9,Highway,Verified,Easy,78,72.3
+DLV0034407,2024-06-14,15,10,Sharjah,Urban,SHJ-1,3.66,Light,Hot,Van,Same Day,Food,0.49,Small,Prepaid,1,10,33.0,49.0,Local Roads,Verified,Easy,29,30.3
+DLV0032441,2024-01-15,22,10,Ras Al Khaimah,Suburban,RAK-3,13.22,Light,Hot,Motorcycle,Standard,Electronics,1.28,Small,Prepaid,1,15,120.0,35.8,Local Roads,Partial,Easy,51,46.0
+DLV0134454,2026-04-04,17,35,Abu Dhabi,Rural,AUH-1,46.0,Heavy,Hot,Van,Standard,Clothing,9.12,Large,Prepaid,2,11,62.0,44.5,Mixed,Verified,Moderate,127,216.4
+DLV0229006,2026-09-24,19,34,Abu Dhabi,Urban,AUH-2,17.94,Light,Hot,Car,Express,Electronics,1.63,Medium,Prepaid,2,16,79.0,43.5,Highway,Partial,Moderate,46,64.0
+DLV0146470,2024-12-01,8,42,Dubai,Urban,DXB-2,,Heavy,Hot,Motorcycle,Standard,Grocery,2.93,Medium,Cash on Delivery,4,17,140.0,31.3,Local Roads,Verified,Moderate,113,128.7
+DLV0071654,2024-08-27,13,9,Fujairah,Urban,FUJ-1,8.22,Moderate,Hot,Car,Standard,Clothing,0.57,Small,Prepaid,3,4,61.0,33.6,Mixed,Verified,Moderate,64,178.1
+DLV0146886,2026-08-27,19,57,Dubai,Urban,DXB-3,11.83,Moderate,Clear,Car,Same Day,Documents,0.32,Small,Prepaid,1,18,5.0,42.4,Mixed,Partial,Moderate,59,74.8
+DLV0117482,2024-10-07,15,16,Abu Dhabi,Urban,AUH-3,36.56,Heavy,Clear,Van,Express,Food,1.89,Medium,Prepaid,1,13,50.0,35.0,Mixed,Verified,Easy,89,140.0
+DLV0072377,2024-08-26,13,4,Dubai,Urban,DXB-1,25.33,Light,Dust,Motorcycle,Standard,Electronics,0.96,Small,Prepaid,6,9,87.0,21.3,Mixed,Verified,Moderate,104,75.0
+DLV0044355,2024-06-12,20,40,Abu Dhabi,Urban,AUH-1,3.91,Light,Clear,Van,Standard,Household,5.11,Medium,Card on Delivery,6,7,25.0,25.5,Mixed,Verified,Easy,76,60.5
+DLV0052975,2025-09-03,12,30,Abu Dhabi,Urban,AUH-1,9.95,Heavy,Clear,Van,Standard,Electronics,3.35,Medium,Card on Delivery,0,9,110.0,26.0,Local Roads,Verified,Moderate,55,64.4
+DLV0122960,2024-05-28,9,50,Sharjah,Urban,SHJ-3,37.14,Heavy,Hot,Car,Express,Grocery,0.88,Small,Prepaid,0,11,140.0,39.7,Local Roads,Verified,Moderate,78,113.5
+DLV0094694,2024-10-06,8,53,Abu Dhabi,Urban,AUH-1,16.19,Heavy,Clear,Electric Van,Same Day,Food,0.88,Small,Prepaid,3,18,51.0,35.1,Highway,Verified,Easy,73,82.6
+DLV0088227,2025-05-06,14,22,Ras Al Khaimah,Urban,RAK-2,1.96,Moderate,Hot,Motorcycle,Standard,Grocery,1.96,Medium,Prepaid,0,3,44.0,34.6,Local Roads,Partial,Moderate,45,24.1
+DLV0081290,2024-07-17,21,1,Abu Dhabi,Rural,AUH-2,28.22,Moderate,Clear,Van,Standard,Household,1.59,Medium,Prepaid,3,12,79.0,39.5,Highway,,Moderate,105,105.6
+DLV0225382,2024-07-23,7,48,Abu Dhabi,Urban,AUH-2,7.19,Heavy,Hot,Motorcycle,Same Day,Grocery,0.96,Small,Prepaid,1,12,85.0,30.6,Mixed,Partial,Moderate,55,65.3
+DLV0183062,2024-12-20,17,40,Dubai,Urban,DXB-1,12.11,Heavy,Hot,Motorcycle,Standard,Grocery,2.76,Medium,Prepaid,5,18,128.0,42.7,Mixed,Verified,Moderate,85,94.3
+DLV0105002,2026-04-28,16,30,Ajman,Urban,AJM-3,12.94,Moderate,Rain,Van,Same Day,Grocery,1.67,Medium,Card on Delivery,0,15,20.0,28.3,Highway,Partial,Easy,69,71.3
+DLV0240487,2025-02-26,22,38,Abu Dhabi,Urban,AUH-1,6.39,Moderate,Dust,Motorcycle,Standard,Clothing,0.98,Small,Card on Delivery,2,12,2.0,40.1,Mixed,Verified,Moderate,51,56.9
+DLV0016895,2026-01-14,21,40,Abu Dhabi,Urban,AUH-2,10.53,Heavy,Clear,Van,Standard,Food,2.43,Medium,Prepaid,5,16,26.0,35.6,Local Roads,Verified,Difficult,76,96.8
+DLV0035980,2025-01-18,16,56,Sharjah,Urban,SHJ-1,3.53,Heavy,Clear,Motorcycle,Standard,Electronics,2.89,Medium,Prepaid,4,16,89.0,39.3,Highway,Verified,Difficult,61,56.4
+DLV0108199,2024-08-14,12,41,Dubai,Suburban,DXB-1,31.63,Heavy,Clear,Motorcycle,Standard,Electronics,1.66,Medium,Prepaid,3,9,59.0,22.7,Mixed,Verified,Easy,129,97.2
+DLV0221828,2024-06-22,22,5,Fujairah,Rural,FUJ-1,26.04,Light,Hot,Van,Standard,Food,2.01,Medium,Prepaid,3,18,38.0,35.9,Local Roads,Partial,Moderate,97,80.4
+DLV0000791,2026-07-27,21,30,Abu Dhabi,Suburban,AUH-1,7.92,Light,Hot,Van,Standard,Grocery,0.5,Small,Prepaid,7,3,38.0,40.6,Highway,Verified,Easy,101,55.2
+DLV0173799,2024-08-03,12,8,Dubai,Urban,DXB-3,14.04,Light,Hot,Van,Express,Food,1.42,Small,Cash on Delivery,2,3,27.0,42.6,Mixed,Verified,Moderate,59,66.2 min
+DLV0113623,2024-07-31,22,9,Abu Dhabi,Urban,AUH-1,11.12,Light,Hot,Motorcycle,Same Day,Documents,0.14,Small,Cash on Delivery,0,15,94.0,34.3,Mixed,Verified,Difficult,58,44.3
+DLV0203206,2025-08-21,20,35,Sharjah,Urban,SHJ-1,8.57,Heavy,Hot,Electric Van,Standard,Clothing,6.28,Large,Prepaid,0,14,103.0,41.5,Local Roads,Verified,Easy,49,65.7
+DLV0198798,2025-02-01,21,32,Umm Al Quwain,Urban,UAQ-3,22.4,Heavy,Clear,Electric Van,Standard,Grocery,6.66,Large,Cash on Delivery,5,8,24.0,24.9,Highway,Verified,Easy,97,74.4
+DLV0058129,2025-06-22,7,37,Dubai,Suburban,DXB-2,13.48,Heavy,Hot,Electric Van,Same Day,Food,1.12,Small,Cash on Delivery,4,17,115.0,17.1,Local Roads,Unverified,Easy,77,115.6
+DLV0075006,2025-10-01,21,45,Abu Dhabi,Urban,AUH-3,30.37,Heavy,Rain,Motorcycle,Same Day,Food,1.65,Medium,Prepaid,2,11,48.0,36.3,Local Roads,Verified,Difficult,110,174.3
+DLV0067942,2025-01-24,22,28,Abu Dhabi,Urban,AUH-2,2.29,Light,Clear,Van,Standard,Electronics,1.84,Medium,Prepaid,7,6,86.0,32.0,Mixed,Verified,Easy,83,54.7
+DLV0143884,2026-09-03,14,8,Abu Dhabi,Suburban,AUH-2,13.61,Light,Clear,Van,Standard,Electronics,3.06,Medium,Prepaid,4,4,116.0,30.1,Mixed,Verified,Easy,89,36.9
+DLV0238618,2025-11-23,12,4,Dubai,Urban,DXB-2,,Moderate,Dust,Motorcycle,Standard,Electronics,1.71,Medium,Cash on Delivery,1,12,115.0,29.0,Local Roads,Verified,Easy,38,37.1
+DLV0102515,2026-05-23,12,55,Umm Al Quwain,Urban,UAQ-1,19.36,Light,Clear,Car,Same Day,Food,0.51,Small,Prepaid,5,6,63.0,28.5,Local Roads,Verified,Moderate,104,67.8
+DLV0200923,2026-05-27,15,40,Ajman,Suburban,AJM-1,13.01,Light,Clear,Electric Van,Standard,Grocery,0.22,Small,Card on Delivery,7,1,132.0,24.7,Mixed,Verified,Difficult,92,70.8
+DLV0192109,2026-04-20,20,56,Dubai,Urban,DXB-1,19.64,Heavy,Hot,Van,Same Day,Food,0.5,Small,Prepaid,4,2,140.0,25.1,Local Roads,Verified,Difficult,96,111.5
+DLV0168908,2024-02-02,17,49,Abu Dhabi,Urban,AUH-1,16.24,Moderate,Clear,Van,Standard,Clothing,1.76,Medium,Cash on Delivery,7,15,9.0,34.2,Mixed,Verified,Easy,109,213.8
+DLV0084505,2026-09-22,18,37,Abu Dhabi,Suburban,AUH-3,15.54,Moderate,,Motorcycle,Standard,Electronics,1.12,Small,Prepaid,4,3,134.0,31.3,Local Roads,Verified,Easy,74,47.7
+DLV0226493,2025-06-29,22,43,Sharjah,Urban,SHJ-1,10.87,Moderate,Rain,Car,Same Day,Grocery,0.86,Small,Prepaid,5,9,5.0,31.6,Mixed,Verified,Easy,78,70.0
+DLV0075660,2026-01-10,18,33,Sharjah,Suburban,SHJ-3,26.25,Moderate,Clear,Motorcycle,Standard,Grocery,,Small,Cash on Delivery,6,1,10.0,44.6,Mixed,Verified,Difficult,108,109.7
+DLV0060787,2025-05-24,13,23,Abu Dhabi,Urban,AUH-2,6.56,Light,Clear,Van,Express,Grocery,2.18,Medium,Prepaid,0,9,107.0,37.3,Local Roads,Verified,Moderate,21,25.9
+DLV0034508,2026-02-16,17,54,Dubai,Urban,DXB-1,4.2,Heavy,Hot,Motorcycle,Express,Food,2.42,Medium,Cash on Delivery,0,17,58.0,46.2,Local Roads,Verified,Difficult,23,49.6
+DLV0097402,2024-04-14,20,38,Dubai,Urban,DXB-1,23.42,Light,Hot,Van,Standard,Grocery,1.76,Medium,Cash on Delivery,7,14,58.0,37.9,Local Roads,Verified,Moderate,121,
+DLV0018598,2026-08-28,20,15,Dubai,Urban,DXB-1,9.65,Heavy,Clear,Motorcycle,Express,Grocery,0.61,Small,Prepaid,0,3,31.0,41.9,Highway,Partial,Easy,32,40.2
+DLV0216056,2026-01-19,21,15,Ras Al Khaimah,Urban,RAK-3,4.17,Light,Hot,Motorcycle,Standard,Household,4.14,Medium,Card on Delivery,3,8,72.0,39.7,Mixed,Verified,Moderate,54,49.0
+DLV0115281,2025-03-17,12,6,Dubai,Urban,DXB-1,4.07,Light,Hot,Van,Same Day,Documents,0.13,Small,Prepaid,4,13,113.0,26.8,Highway,Verified,Difficult,52,55.1
+DLV0206789,2026-04-14,15,32,Abu Dhabi,Urban,AUH-1,13.77,Moderate,Clear,motor cycle,Same Day,Grocery,1.2,Small,Cash on Delivery,0,15,137.0,43.3,Mixed,Verified,Easy,62,62.7
+DLV0076559,2025-10-12,7,15,Dubai,Urban,DXB-2,4.31,Moderate,Clear,Motorcycle,Express,Grocery,1.06,Small,Prepaid,0,8,63.0,27.6,Mixed,Verified,Easy,17,25.3
+DLV0009018,2025-09-24,20,36,Dubai,Urban,DXB-2,8.11,Light,Hot,Van,Express,Documents,0.11,Small,Prepaid,0,18,141.0,45.2,Highway,Verified,Easy,34,39.5
+DLV0086439,2024-04-23,16,54,Dubai,Urban,DXB-2,13.57,Light,Hot,Electric Van,Standard,Clothing,1.42,Small,Prepaid,3,11,4.0,53.9,Highway,Verified,Moderate,70,55.0
+DLV0015974,2025-04-15,16,54,Dubai,Suburban,DXB-1,19.37,Heavy,Clear,Van,Standard,Food,1.18,Small,Card on Delivery,2,8,128.0,28.6,Mixed,Verified,Easy,81,72.9
+DLV0122364,2024-07-04,8,57,Abu Dhabi,Suburban,AUH-1,27.52,Heavy,Clear,Car,Standard,Household,2.18,Medium,Prepaid,0,11,64.0,28.3,Mixed,Partial,Easy,85,102.8
+DLV0014054,2024-12-01,16,45,Ajman,Urban,AJM-1,11.56,Heavy,Hot,Car,Standard,Household,2.76,Medium,Cash on Delivery,2,8,13.0,34.1,Local Roads,Verified,Easy,71,84.5
+DLV0211356,2025-09-14,15,34,Abu Dhabi,Urban,AUH-3,2.19,Moderate,Hot,Car,Standard,Household,3.5,Medium,Prepaid,3,18,26.0,46.4,Local Roads,Verified,Easy,52,43.5
+DLV0090435,2024-10-27,8,1,Sharjah,Urban,SHJ-1,46.68,Moderate,Clear,Car,Same Day,Household,7.05,Large,Prepaid,3,12,14.0,39.3,Local Roads,Verified,Easy,138,133.9
+DLV0063375,2025-03-09,15,48,Abu Dhabi,Suburban,AUH-1,26.76,Moderate,Clear,Electric Van,Standard,Clothing,2.29,Medium,Prepaid,1,5,1.0,50.4,Mixed,Verified,Easy,87,77.5
+DLV0212602,2024-07-09,15,47,Umm Al Quwain,Urban,UAQ-3,3.0,Heavy,Clear,Car,Same Day,Household,7.87,Large,Prepaid,4,17,113.0,30.9,Local Roads,Partial,Easy,40,67.0
+DLV0138759,2026-01-27,18,59,Dubai,Urban,DXB-3,24.75,Heavy,Hot,Motorcycle,Express,Electronics,0.25,Small,Prepaid,1,17,71.0,29.0,Highway,Verified,Easy,74,66.0
+DLV0035145,2024-03-08,16,4,Dubai,Suburban,DXB-2,10.11,Light,Hot,Motorcycle,Standard,Documents,0.19,Small,Prepaid,3,12,105.0,38.8,Mixed,Verified,Moderate,75,60.4
+DLV0047845,23/06/2024,19,55,Sharjah,Urban,SHJ-2,8.28,Heavy,Clear,Motorcycle,Standard,Documents,0.98,Small,Prepaid,2,9,19.0,39.2,Highway,Verified,Moderate,63,52.5
+DLV0068075,2025-12-23,13,23,Sharjah,Urban,SHJ-1,28.86,Moderate,Clear,Motorcycle,Standard,Clothing,1.55,Medium,Cash on Delivery,5,13,123.0,38.3,Mixed,Verified,Easy,119,105.8
+DLV0034091,2025-03-04,22,33,Sharjah,Rural,SHJ-2,22.45,Light,Clear,Motorcycle,Standard,Grocery,2.61,Medium,Prepaid,1,8,125.0,38.3,Local Roads,Verified,Moderate,94,78.6
+DLV0141790,2025-03-30,12,5,Ras Al Khaimah,Urban,RAK-2,16.61,Moderate,Clear,Van,Standard,Household,2.55,Medium,Prepaid,5,17,93.0,35.3,Highway,Verified,Moderate,79,63.7
+DLV0239440,2024-09-12,11,38,Dubai,Suburban,DXB-3,9.89,Heavy,Hot,Car,Standard,Food,0.95,Small,Prepaid,1,17,67.0,33.2,Highway,Partial,Easy,57,41.3
+DLV0064036,2025-04-02,18,35,Dubai,Urban,DXB-2,6.27 km,Moderate,Clear,Van,Express,Household,3.48,Medium,Prepaid,0,3,127.0,26.0,Mixed,Verified,Easy,33,18.2
+DLV0040599,2025-10-18,16,25,Abu Dhabi,Urban,AUH-2,9.85,Heavy,Clear,Electric Van,Standard,Grocery,1.51,Medium,Prepaid,1,17,77.0,33.2,Highway,Verified,Easy,55,54.8
+DLV0218704,2024-09-08,15,37,Abu Dhabi,Rural,AUH-3,28.18,Moderate,Clear,Van,Same Day,Grocery,0.62,Small,Prepaid,1,13,92.0,25.8,Local Roads,Verified,Easy,100,93.5
+DLV0105324,2024-03-15,16,41,Ajman,Urban,AJM-1,15.71,Heavy,Clear,Motorcycle,Express,Household,5.33,Medium,Prepaid,2,18,40.0,43.7,Highway,Verified,Easy,55,63.4
+DLV0081621,2025-04-24,15,31,Dubai,Suburban,DXB-2,5.94,Moderate,Clear,Motorcycle,Same Day,Electronics,2.12,Medium,Cash on Delivery,6,12,32.0,44.6,Mixed,Verified,Easy,79,66.9
+DLV0232127,2026-09-29,9,33,Abu Dhabi,Suburban,AUH-2,19.55,Light,Hot,Electric Van,Same Day,Household,1.96,Medium,Prepaid,6,7,50.0,31.5,Highway,Partial,Moderate,119,82.9
+DLV0163421,2025-03-04,16,30,Sharjah,Urban,SHJ-2,0.78,Heavy,Clear,Van,Same Day,Food,0.78,Small,Prepaid,7,13,33.0,50.5,Local Roads,Verified,Moderate,48,46.7
+DLV0195796,2026-09-19,8,27,Abu Dhabi,Suburban,AUH-3,9.69,Moderate,Clear,Van,Standard,Electronics,0.84,Small,Prepaid,7,1,91.0,29.0,Mixed,Verified,Easy,92,66.5
+DLV0105380,2024-07-03,14,58,Dubai,Urban,DXB-1,9.01,HEAVY ,Hot,Motorcycle,Standard,Household,4.95,Medium,Prepaid,7,16,37.0,31.3,Local Roads,Unverified,Easy,79,107.8
+DLV0166741,2025-01-05,22,49,Abu Dhabi,Urban,AUH-1,20.61,Light,Clear,Motorcycle,Same Day,Food,0.86,Small,Prepaid,1,6,91.0,28.8,Local Roads,Partial,Difficult,80,77.6
+DLV0050596,2025-03-16,10,23,Sharjah,Urban,SHJ-2,19.49,Light,Clear,Van,Same Day,Electronics,3.06,Medium,Prepaid,6,16,2.0,48.2,Highway,Verified,Moderate,98,68.1
+DLV0077453,2026-08-11,12,22,Abu Dhabi,Urban,AUH-2,16.33,Heavy,Hot,Car,Same Day,Grocery,2.98,Medium,Prepaid,3,7,98.0,36.4,Local Roads,Verified,Easy,73,107.3
+DLV0201732,2025-04-11,12,1,Dubai,Urban,DXB-2,6.07,Moderate,Clear,Van,Standard,Clothing,1.48,Small,Prepaid,1,7,26.0,36.2,Highway,Verified,Easy,45,16.0
+DLV0079849,2025-03-01,12,20,Ajman,Suburban,AJM-3,6.04,Moderate,Clear,Electric Van,Express,Electronics,5.49,Medium,Prepaid,2,6,114.0,42.6,Local Roads,Verified,Moderate,38,38.5
+DLV0133982,2025-08-02,9,27,Dubai,Suburban,DXB-2,17.5,Light,Clear,Motorcycle,Standard,Household,2.57,Medium,Cash on Delivery,4,3,89.0,39.3,Local Roads,Verified,Easy,75,52.8
+DLV0190929,2024-06-25,11,5,Sharjah,Urban,SHJ-3,20.2,Light,Clear,Car,Express,Grocery,2.63,Medium,Prepaid,1,14,106.0,33.6,Mixed,Partial,Easy,53,49.2
+DLV0040555,2024-07-15,8,57,Abu Dhabi,Urban,AUH-2,6.43,Heavy,Clear,Motorcycle,Standard,Household,6.25,Large,Prepaid,7,16,7.0,35.3,Local Roads,Verified,Easy,77,62.9
+DLV0205178,2025-01-09,18,56,Abu Dhabi,Urban,AUH-1,29.6,Moderate,Rain,Car,Standard,Clothing,1.57,Medium,Prepaid,6,10,37.0,47.4,Local Roads,Partial,Easy,124,131.8
+DLV0181907,2026-01-02,10,7,Abu Dhabi,Urban,AUH-1,28.2,Light,Clear,Car,Same Day,Food,2.16,Medium,Cash on Delivery,5,1,49.0,27.4,Highway,Verified,Easy,108,65.3
+DLV0206523,2026-06-22,16,5,Fujairah,Suburban,FUJ-3,23.6,Heavy,Hot,Car,Express,Grocery,2.11,Medium,Prepaid,1,16,78.0,47.2,Highway,Verified,Moderate,51,107.7
+DLV0060814,2024-09-20,16,18,Ras Al Khaimah,Urban,RAK-3,4.34,Moderate,Hot,Car,Standard,Food,2.45,Medium,Card on Delivery,0,10,46.0,41.6,Mixed,Verified,Easy,40,42.7
+DLV0075489,2026-05-14,13,26,Sharjah,Suburban,SHJ-2,9.23,Moderate,Hot,Motorcycle,Standard,Household,2.21,Medium,Prepaid,4,12,116.0,34.8,Local Roads,Verified,Easy,68,51.7
+DLV0229950,2024-07-03,13,47,Dubai,Urban,DXB-3,5.17,Moderate,Clear,Motorcycle,Standard,Electronics,1.24,Small,Prepaid,4,8,20.0,32.2,Local Roads,Partial,Moderate,73,54.8
+DLV0213842,2024-07-18,11,6,Sharjah,Urban,SHJ-3,16.24 km,Light,Rain,Motorcycle,Standard,Household,6.2,Large,Prepaid,1,2,98.0,33.8,Local Roads,Verified,Difficult,72,38.6
+DLV0174628,2026-02-11,11,21,Fujairah,Urban,FUJ-1,3.57,Light,Clear,Motorcycle,Standard,Electronics,0.49,Small,Prepaid,4,10,142.0,33.9,Highway,Verified,Moderate,63,49.4
+DLV0133467,2026-04-25,9,33,Abu Dhabi,Suburban,AUH-3,13.73,Light,Hot,Motorcycle,Express,Household,4.68,Medium,Prepaid,1,9,106.0,32.7,Mixed,Verified,Moderate,56,-30.0
+DLV0203550,2026-02-14,10,44,Ras Al Khaimah,Urban,RAK-1,22.81,Heavy,Hot,Motorcycle,Standard,Clothing,3.99,Medium,Cash on Delivery,4,5,120.0,34.2,Local Roads,Verified,Moderate,97,109.6
+DLV0236338,2025-02-05,11,28,Ajman,Urban,AJM-3,13.15,Heavy,Fog,Electric Van,Standard,Electronics,0.9,Small,Prepaid,3,14,93.0,36.3,Local Roads,Verified,Easy,66,113.5
+DLV0102873,2024-06-11,8,57,Dubai,Urban,DXB-2,24.32,Heavy,Hot,Van,Standard,Food,0.5,Small,Prepaid,1,12,123.0,23.6,Mixed,Verified,Easy,80,100.3
+DLV0070140,2026-02-28,7,3,Dubai,Urban,DXB-3,31.36,Heavy,Rain,Motorcycle,Standard,Clothing,2.17,Medium,Cash on Delivery,0,7,14.0,33.5,Highway,Partial,Easy,81,123.1
+DLV0218721,2024-12-22,20,11,Dubai,Urban,DXB-2,36.63,Heavy,Clear,Car,Same Day,Grocery,2.04,Medium,Prepaid,0,7,67.0,32.4,Mixed,Verified,Easy,114,127.9
+DLV0097653,2025-04-01,11,35,Abu Dhabi,Urban,AUH-2,69.65,Light,Clear,Motorcycle,Standard,Food,2.95,Medium,Cash on Delivery,1,17,19.0,24.5,Local Roads,Verified,Easy,172,139.1
+DLV0232111,2024-12-25,11,31,Dubai,Suburban,DXB-3,21.05,Moderate,Clear,Electric Van,Express,electronicS,0.51,Small,Prepaid,2,11,138.0,26.5,Mixed,Verified,Moderate,68,88.5
+DLV0006661,2024-06-04,10,9,Dubai,Urban,DXB-1,11.61,Light,Clear,Car,Standard,Clothing,4.96,Medium,Prepaid,7,3,39.0,39.2,Mixed,Verified,Easy,101,39.1
+DLV0019838,2025-06-15,11,8,Dubai,Urban,DXB-3,4.85,Moderate,Clear,Motorcycle,Standard,Grocery,0.97,Small,Prepaid,6,13,59.0,30.7,Mixed,Verified,Moderate,83,61.2 min
+DLV0008326,2025-11-23,13,55,Abu Dhabi,Urban,AUH-3,7.49,Light,Hot,Van,Standard,Food,1.53,Medium,Cash on Delivery,4,11,12.0,,Mixed,Verified,Easy,65,52.7
+DLV0179640,2025-11-22,21,37,Abu Dhabi,Urban,AUH-1,13.43,Moderate,Rain,Electric Van,Standard,Documents,0.42,Small,Prepaid,2,9,16.0,28.6,Highway,Verified,Easy,68,73.0
+DLV0195898,2026-05-25,22,31,Abu Dhabi,Urban,AUH-2,20.54,Moderate,Dust,Van,Standard,Food,0.29,Small,Prepaid,4,6,26.0,26.4,Local Roads,Verified,Easy,113,92.8
+DLV0189382,2026-01-15,10,9,Abu Dhabi,Suburban,AUH-2,24.23,Heavy,Clear,Car,Same Day,Electronics,0.68,Small,Prepaid,3,3,38.0,24.5,Local Roads,Verified,Moderate,91,121.8
+DLV0049328,2024-03-18,18,23,Dubai,Urban,DXB-2,19.14,Moderate,Clear,Motorcycle,Standard,Grocery,0.4,Small,Prepaid,1,5,133.0,25.7,Mixed,Verified,Easy,77,38.6
+DLV0120443,2025-03-24,22,59,Abu Dhabi,Urban,AUH-1,19.4,Moderate,Clear,Car,Standard,Household,2.42,Medium,Cash on Delivery,3,9,140.0,33.3,Highway,Verified,Easy,77,71.6
+DLV0045427,2024-03-19,10,37,Abu Dhabi,Urban,AUH-2,12.71,Heavy,Hot,Van,Express,Food,1.77,Medium,Prepaid,0,14,31.0,46.6,Local Roads,Verified,Easy,40,62.4
+DLV0034439,2024-07-18,13,24,Dubai,Urban,DXB-3,30.55,Light,Clear,Van,Same Day,Food,4.43,Medium,Prepaid,5,10,42.0,26.7,Mixed,Verified,Easy,125,83.2
+DLV0230964,2025-01-22,12,8,Abu Dhabi,Suburban,AUH-3,10.44,Moderate,Clear,Van,Express,Electronics,0.59,Small,Prepaid,1,13,102.0,30.8,Mixed,Verified,Easy,44,34.6
+DLV0085409,2026-03-20,13,6,Fujairah,Urban,FUJ-1,14.92,Moderate,Dust,Van,Express,Electronics,0.62,Small,Cash on Delivery,2,1,101.0,42.6,Local Roads,Verified,Moderate,59,81.4
+DLV0093978,2024-08-12,8,15,Sharjah,Suburban,SHJ-1,10.4,Heavy,Hot,Car,Standard,Household,21.21,Large,Prepaid,1,6,86.0,29.3,Mixed,Partial,Moderate,56,99.0
+DLV0060961,2026-03-26,12,14,Sharjah,Urban,SHJ-2,7.67,Heavy,Clear,Van,Standard,Electronics,0.2,Small,Prepaid,7,9,56.0,38.5,Local Roads,Verified,Moderate,81,108.5
+DLV0045275,2026-07-12,12,44,Abu Dhabi,Suburban,AUH-1,17.63,Heavy,Hot,Electric Van,Express,Grocery,1.12,Small,Card on Delivery,1,15,51.0,34.0,Highway,Verified,Easy,56,64.9
+DLV0230066,2024-06-18,9,19,Dubai,Urban,DXB-1,37.02,Heavy,Clear,Car,Express,Household,4.94,Medium,Prepaid,1,12,130.0,31.8,Mixed,Verified,Easy,83,131.3
+DLV0144070,2025-03-31,8,6,Abu Dhabi,Urban,AUH-1,16.47,Light,Rain,Car,Standard,Household,7.24,Large,Prepaid,1,4,63.0,34.7,Local Roads,Verified,Easy,58,48.4
+DLV0058238,2025-11-30,16,28,Sharjah,Urban,SHJ-1,23.42,Moderate,Clear,Motorcycle,Express,Grocery,2.9,Medium,Prepaid,1,15,103.0,23.6,Mixed,Verified,Moderate,61,38.2
+DLV0161745,2025-11-13,14,14,Sharjah,Rural,SHJ-2,25.13,Light,Hot,Motorcycle,Standard,Documents,0.26,Small,Prepaid,2,10,30.0,42.5,Local Roads,Partial,Easy,101,59.3
+DLV0014557,2025-09-24,9,55,Abu Dhabi,Urban,AUH-3,6.25,Heavy,Hot,Motorcycle,Same Day,Grocery,2.54,Medium,Prepaid,7,10,67.0,41.9,Highway,Partial,Easy,69,79.0
+DLV0160128,2025-06-12,10,49,Ajman,Urban,AJM-2,24.76,Moderate,Hot,Car,Standard,Clothing,2.65,Medium,Prepaid,0,11,53.0,32.2,Local Roads,Verified,Easy,84,94.3
+DLV0203438,2026-02-14,7,8,Abu Dhabi,Urban,AUH-3,5.53,Moderate,Hot,Car,Same Day,Household,4.37,Medium,Cash on Delivery,7,10,99.0,28.4,Mixed,Verified,Easy,69,63.5
+DLV0025469,2024-01-17,14,4,Abu Dhabi,Suburban,AUH-2,23.81,Heavy,Hot,Van,Standard,Clothing,1.41,Small,Prepaid,0,9,34.0,33.4,Local Roads,Verified,Moderate,78,136.4
+DLV0167270,2024-01-27,15,34,Abu Dhabi,Urban,AUH-1,4.53,Moderate,Fog,Van,Standard,Documents,0.28,Small,Prepaid,4,2,58.0,43.0,Local Roads,Partial,Moderate,60,56.5
+DLV0021296,2025-01-18,18,6,Sharjah,Urban,SHJ-1,8.54,Heavy,Hot,Van,Same Day,Household,1.17,Small,Prepaid,5,14,97.0,26.5,Highway,Verified,Easy,70,74.9
+DLV0196623,2025-09-23,13,16,Ras Al Khaimah,Suburban,RAK-2,14.02,Moderate,Clear,Car,Standard,Electronics,0.92,Small,Prepaid,5,18,142.0,34.7,Mixed,Verified,Easy,79,79.2
+DLV0129575,2025-08-12,9,59,Umm Al Quwain,Urban,UAQ-1,13.61,Heavy,Clear,Motorcycle,Standard,Household,4.78,Medium,Prepaid,3,2,94.0,39.4,Local Roads,Verified,Easy,62,89.3
+DLV0226087,2024-10-25,19,41,Abu Dhabi,Suburban,AUH-3,29.59,Heavy,Clear,Car,Express,Grocery,0.57,Small,Prepaid,2,16,29.0,49.5,Mixed,Verified,Moderate,78,109.0
+DLV0244225,2025-02-26,10,5,Fujairah,Urban,FUJ-3,17.37,Light,Hot,Motorcycle,Standard,Clothing,0.38,Small,Prepaid,0,16,84.0,24.4,Highway,Verified,Difficult,66,60.8
+DLV0005811,2025-09-09,19,25,Dubai,Suburban,DXB-2,14.14,Moderate,Clear,Car,Standard,Clothing,3.49,Medium,Prepaid,5,12,99.0,40.9,Mixed,Verified,Moderate,100,69.0
+DLV0002194,2024-02-11,10,0,Abu Dhabi,Suburban,AUH-2,24.98,Heavy,Clear,Van,Express,Food,1.84,Medium,Prepaid,2,6,65.0,41.5,Mixed,Verified,Difficult,75,121.3
+DLV0099947,2025-11-10,21,2,Abu Dhabi,Rural,AUH-1,25.94,Moderate,Clear,Motorcycle,Express,Food,3.29,Medium,Prepaid,1,16,80.0,20.5,Mixed,Partial,Moderate,67,61.2
+DLV0043919,2024-11-07,15,56,Dubai,Urban,DXB-2,4.11,Moderate,Clear,Car,Standard,Grocery,2.27,Medium,Cash on Delivery,3,2,63.0,32.5,Local Roads,Verified,Easy,48,66.4
+DLV0218762,2026-06-09,16,37,Sharjah,Suburban,SHJ-2,17.35,Light,Hot,Car,Same Day,Grocery,1.08,Small,Card on Delivery,5,11,71.0,38.8,Mixed,Verified,Easy,92,80.1
+DLV0227872,2024-03-29,10,56,Ras Al Khaimah,Urban,RAK-1,13.69,Moderate,Clear,Van,Standard,Electronics,1.38,Small,Cash on Delivery,5,10,25.0,28.0,Mixed,Partial,Easy,89,69.0
+DLV0190086,2026-02-08,11,53,Dubai,Rural,DXB-2,17.2,Light,Hot,Van,Express,Household,3.96,Medium,Prepaid,1,14,96.0,29.6,Mixed,Verified,Easy,43,40.5
+DLV0096939,2024-04-17,8,6,Abu Dhabi,Urban,AUH-3,11.89,Heavy,Clear,Motorcycle,Standard,Food,2.07,Medium,Card on Delivery,5,3,69.0,21.1,Local Roads,Verified,Easy,88,77.7
+DLV0050216,2025-08-25,7,2,Dubai,Suburban,DXB-2,25.63,Heavy,Hot,Electric Van,Same Day,Household,7.5,Large,Prepaid,5,6,31.0,41.1,Highway,Verified,Moderate,121,112.2
+DLV0117259,2026-08-02,17,49,Dubai,Urban,DXB-3,23.61,Heavy,Hot,Motorcycle,Express,Food,3.61,Medium,Prepaid,0,18,114.0,24.8,Mixed,Verified,Easy,58,62.1
+DLV0173300,2025-01-25,15,6,Sharjah,Suburban,SHJ-3,11.91,Moderate,Hot,Van,Express,Food,1.03,Small,Card on Delivery,1,9,56.0,44.2,Mixed,Verified,Easy,40,30.1
+DLV0054028,2025-03-14,12,6,Abu Dhabi,Urban,AUH-3,6.55,Light,Dust,Electric Van,Standard,Electronics,3.36,Medium,Prepaid,4,14,111.0,32.1,Mixed,Partial,Easy,71,66.3
+DLV0197904,2025-06-12,9,5,Abu Dhabi,Urban,AUH-2,12.61,Light,Clear,Car,Standard,Grocery,0.84,Small,Prepaid,7,1,60.0,30.9,Local Roads,Verified,Easy,95,37.6
+DLV0099480,2025-04-17,21,36,Abu Dhabi,Urban,AUH-1,22.89,Light,Hot,Motorcycle,Standard,Household,6.68,Large,Card on Delivery,5,7,58.0,38.7,Highway,Verified,Easy,107,75.1
+DLV0179688,2026-04-29,8,35,Ras Al Khaimah,Suburban,RAK-3,12.38,Heavy,Hot,Car,Standard,Household,2.53,Medium,Prepaid,3,11,51.0,25.6,Highway,Verified,Moderate,78,91.1
+DLV0011268,2026-01-27,12,40,Sharjah,Urban,SHJ-1,11.17,Light,Hot,Van,Standard,Grocery,0.34,Small,Prepaid,4,8,109.0,34.3,Mixed,Verified,Easy,63,59.5
+DLV0247141,2024-02-22,19,1,Abu Dhabi,Suburban,AUH-2,24.02,Heavy,Hot,Car,Standard,Clothing,0.6,Small,Cash on Delivery,0,10,59.0,32.6,Mixed,Unverified,Easy,85,94.0
+DLV0078064,09/01/2026,7,43,Dubai,Suburban,DXB-1,20.79,Heavy,Rain,Motorcycle,Same Day,Grocery,1.09,Small,Prepaid,7,18,16.0,43.4,Mixed,Verified,Easy,117,170.1
+DLV0109030,2024-10-29,17,5,Dubai,Suburban,DXB-1,12.05 km,Light,Clear,Van,Same Day,Household,2.2,Medium,Prepaid,7,14,142.0,46.1,Mixed,Verified,Easy,91,75.8
+DLV0198663,2024-09-27,18,31,Fujairah,Urban,FUJ-3,23.09,Moderate,Hot,Car,Standard,Clothing,2.99,Medium,Prepaid,1,12,43.0,36.1,Mixed,Verified,Moderate,93,62.2
+DLV0167044,2024-08-17,21,47,Dubai,Suburban,DXB-2,25.03,Moderate,Hot,Electric Van,Standard,Grocery,1.4,Small,Prepaid,5,15,112.0,34.9,Mixed,Verified,Easy,112,80.7
+DLV0094571,2024-10-04,22,26,Fujairah,Suburban,FUJ-2,12.19,Moderate,Hot,Motorcycle,Express,Clothing,2.73,Medium,Prepaid,2,7,66.0,28.6,Mixed,Partial,Easy,46,35.9
+DLV0013280,2025-07-10,12,7,Dubai,Urban,DXB-1,14.92,Heavy,Hot,Car,Same Day,Grocery,2.19,Medium,Prepaid,2,8,67.0,34.9,Mixed,Verified,Moderate,80,56.7
+DLV0234814,2025-10-20,17,53,Sharjah,Urban,SHJ-1,4.75,Light,Fog,Motorcycle,Standard,Clothing,1.06,Small,Cash on Delivery,2,4,96.0,36.6,Highway,Partial,Easy,49,37.1
+DLV0178938,2025-04-29,18,19,Ras Al Khaimah,Urban,RAK-3,10.2,Heavy,Hot,Motorcycle,Standard,Documents,0.08,Small,Card on Delivery,3,11,7.0,53.1,Highway,Verified,Moderate,72,81.6
+DLV0181538,2024-07-04,19,4,Abu Dhabi,Urban,AUH-2,16.61,Light,Hot,Car,Standard,Food,0.88,Small,Card on Delivery,5,8,67.0,28.9,Mixed,Verified,Easy,95,60.3
+DLV0197713,2025-04-18,21,14,Sharjah,Suburban,SHJ-2,8.12,Light,Hot,Motorcycle,Standard,Food,3.03,Medium,Prepaid,2,16,116.0,36.1,Mixed,Verified,Easy,57,43.8
+DLV0229146,2025-08-31,11,58,Fujairah,Rural,FUJ-1,23.29,Heavy,Hot,Motorcycle,Standard,Electronics,1.19,Small,Prepaid,5,4,49.0,44.4,Mixed,Verified,Moderate,104,101.2
+DLV0128775,2025-01-28,9,43,Dubai,Urban,DXB-3,15.61,Heavy,Clear,Motorcycle,Standard,Electronics,2.01,Medium,Cash on Delivery,1,15,124.0,22.8,Highway,Verified,Easy,65,40.5
+DLV0065173,2026-04-24,10,48,Dubai,Urban,DXB-1,21.67,Heavy,Rain,Van,Standard,Electronics,0.4,Small,Prepaid,6,8,135.0,26.5,Mixed,Verified,Difficult,97,118.1
+DLV0181077,2025-12-15,16,26,Umm Al Quwain,Urban,UAQ-2,7.95,Heavy,Hot,Car,Standard,Grocery,1.38,Small,Prepaid,1,17,59.0,29.6,Mixed,Verified,Easy,47,78.0
+DLV0101950,2024-01-19,7,58,Abu Dhabi,Urban,AUH-3,7.19,Heavy,Clear,Car,Express,Documents,0.11,Small,Prepaid,0,2,37.0,42.4,Local Roads,Verified,Easy,21,47.2
+DLV0051788,2025-12-17,8,4,Abu Dhabi,Urban,AUH-3,10.54,Heavy,Clear,Motorcycle,Express,Food,2.51,Medium,Prepaid,2,12,124.0,33.9,Mixed,Partial,Easy,54,64.1
+DLV0148708,2024-07-18,8,55,Dubai,Suburban,DXB-1,11.49,Heavy,Hot,Motorcycle,Standard,Documents,0.33,Small,Cash on Delivery,1,6,32.0,34.3,Mixed,Verified,Easy,60,73.1
+DLV0097281,2025-08-21,22,19,Dubai,Urban,DXB-2,22.59,Heavy,Clear,Motorcycle,Express,Grocery,2.44,Medium,Prepaid,1,15,104.0,46.5,Highway,Verified,Easy,53,73.3
+DLV0044447,2025-12-27,12,13,Dubai,Urban,DXB-3,5.12,Heavy,Clear,Van,Standard,Grocery,0.65,Small,Cash on Delivery,5,13,8.0,31.1,Mixed,Verified,Moderate,78,74.9
+DLV0003964,2025-11-15,9,57,Abu Dhabi,Suburban,AUH-2,-7.5,Light,Hot,Van,Same Day,Clothing,1.05,Small,Card on Delivery,4,9,28.0,50.7,Local Roads,Verified,Moderate,56,58.4
+DLV0079891,2025-02-03,19,50,Dubai,Urban,DXB-3,4.81,Heavy,Clear,Motorcycle,Same Day,Clothing,1.75,Medium,Prepaid,7,12,111.0,38.7,Highway,Verified,Moderate,82,68.4
+DLV0015296,2024-02-23,20,23,Abu Dhabi,Urban,AUH-2,11.25,Moderate,Hot,Van,Express,Electronics,1.11,Small,Prepaid,0,16,12.0,38.6,Mixed,Partial,Moderate,36,69.9
+DLV0218374,2024-08-25,16,24,Dubai,Rural,DXB-3,27.05,Light,Hot,Van,Express,Food,2.34,Medium,Cash on Delivery,0,14,125.0,32.2,Mixed,Verified,Easy,53,54.8
+DLV0165698,2026-09-02,22,23,Abu Dhabi,Urban,AUH-3,6.65,Light,Hot,Motorcycle,Standard,Documents,0.07,Small,Prepaid,4,13,27.0,43.8,Mixed,Verified,Moderate,64,54.1

@@ -1,0 +1,11 @@
+,correlation
+promised_delivery_minutes,0.6090376125961826
+planned_stops_before_delivery,0.32030205982987975
+distance_km,0.2737755006561926
+driver_workload,0.1017324606822502
+driver_prior_avg_delivery_minutes,0.032633531279713655
+dispatch_hour,-0.024598399756401865
+package_weight_kg,0.023883783011778563
+dispatch_hour_cos,0.011422021938090023
+driver_experience_months,-0.011036482394496666
+dispatch_hour_sin,0.010124131555884186

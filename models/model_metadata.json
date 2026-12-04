@@ -1,0 +1,106 @@
+{
+  "model_name": "Tuned Random Forest",
+  "feature_columns": [
+    "dispatch_hour",
+    "dispatch_minute",
+    "distance_km",
+    "package_weight_kg",
+    "planned_stops_before_delivery",
+    "driver_workload",
+    "driver_experience_months",
+    "driver_prior_avg_delivery_minutes",
+    "promised_delivery_minutes",
+    "dispatch_year",
+    "dispatch_month",
+    "dispatch_dayofweek",
+    "dispatch_is_weekend",
+    "dispatch_hour_sin",
+    "dispatch_hour_cos",
+    "emirate",
+    "delivery_zone",
+    "hub_code",
+    "traffic_level",
+    "weather_condition",
+    "vehicle_type",
+    "service_type",
+    "package_category",
+    "package_size",
+    "payment_method",
+    "road_type",
+    "address_quality",
+    "building_access"
+  ],
+  "numeric_features": [
+    "dispatch_hour",
+    "dispatch_minute",
+    "distance_km",
+    "package_weight_kg",
+    "planned_stops_before_delivery",
+    "driver_workload",
+    "driver_experience_months",
+    "driver_prior_avg_delivery_minutes",
+    "promised_delivery_minutes",
+    "dispatch_year",
+    "dispatch_month",
+    "dispatch_dayofweek",
+    "dispatch_is_weekend",
+    "dispatch_hour_sin",
+    "dispatch_hour_cos"
+  ],
+  "categorical_features": [
+    "emirate",
+    "delivery_zone",
+    "hub_code",
+    "traffic_level",
+    "weather_condition",
+    "vehicle_type",
+    "service_type",
+    "package_category",
+    "package_size",
+    "payment_method",
+    "road_type",
+    "address_quality",
+    "building_access"
+  ],
+  "best_params": [
+    {
+      "Model": "Tuned Decision Tree",
+      "Best parameters": "{\"model__max_depth\": 12, \"model__min_samples_leaf\": 5}",
+      "Best CV RMSE": 22.741095478626747
+    },
+    {
+      "Model": "Tuned Random Forest",
+      "Best parameters": "{\"model__max_depth\": null, \"model__min_samples_leaf\": 3, \"model__n_estimators\": 60}",
+      "Best CV RMSE": 19.5919115147862
+    },
+    {
+      "Model": "Tuned Extra Trees",
+      "Best parameters": "{\"model__max_depth\": null, \"model__min_samples_leaf\": 3, \"model__n_estimators\": 60}",
+      "Best CV RMSE": 19.629378477903757
+    }
+  ],
+  "split": {
+    "train": "64%",
+    "validation": "16%",
+    "test": "20%",
+    "selection_rule": "lowest validation RMSE",
+    "test_reserved_until_selection": true
+  },
+  "target": "delivery_time_minutes",
+  "promised_feature_included": true,
+  "outlier_policy": "Remove non-positive targets and >720-minute impossible injected extremes; retain positive 180\u2013720 minute long deliveries.",
+  "validation_best": {
+    "Model": "Tuned Random Forest",
+    "Selection set": "Validation (16%)",
+    "MAE": 11.958919225751744,
+    "MSE": 345.1327028577575,
+    "RMSE": 18.577747518409154,
+    "R2": 0.6812282576257533
+  },
+  "test_metrics_selected_model": {
+    "MAE": 11.780322717282717,
+    "MSE": 359.8397200702902,
+    "RMSE": 18.96944174377017,
+    "R2": 0.6721349127333607
+  }
+}

@@ -1,0 +1,4 @@
+Model,Feature configuration,Evaluation set,MAE,MSE,RMSE,R2
+Promised delivery duration baseline,Direct promised duration,Final chronological test (20%),19.77381437003867,738.5452084266233,27.17618826153924,0.3270804313546778
+Tuned Random Forest,Promised feature included,Final chronological test (20%),11.780322717282717,359.8397200702902,18.96944174377017,0.6721349127333607
+Tuned Random Forest,Promised feature excluded,Final chronological test (20%),11.817400802240432,363.46117076632487,19.064657635696605,0.6688352568525278

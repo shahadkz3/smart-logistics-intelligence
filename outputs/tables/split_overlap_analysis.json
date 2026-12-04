@@ -1,0 +1,12 @@
+{
+  "previous_split": "Chronological 80% train / 20% holdout on the prior 246,000-row cleaned universe",
+  "current_split": "Chronological 64% train / 16% validation / 20% final test on the current 245,650-row cleaned universe",
+  "previous_holdout_rows": 49200,
+  "current_test_rows": 49130,
+  "excluded_extreme_rows_not_in_current_clean_data": 350,
+  "holdout_overlap_rows": 49126,
+  "holdout_overlap_percent_of_previous_holdout": 99.8496,
+  "previous_holdout_rows_not_in_current_test": 74,
+  "current_test_rows_not_in_previous_holdout": 4,
+  "interpretation": "The previous holdout and current final test overlap in delivery IDs because both are chronological end-period slices, but the boundaries differ after the new cleaning rule removed >720-minute records and after the 64/16/20 split was introduced. No previous holdout result was reused for current model selection or final evaluation."
+}

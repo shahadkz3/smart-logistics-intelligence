@@ -1,0 +1,15 @@
+{
+  "raw_rows": 250000,
+  "raw_columns": 25,
+  "raw_missing_cells": 17700,
+  "exact_duplicates_removed": 2000,
+  "invalid_or_future_dates": 7708,
+  "target_missing_or_unparseable": 1500,
+  "target_nonpositive_removed": 500,
+  "target_impossible_over_720_removed": 350,
+  "target_genuine_long_deliveries_retained_180_to_720": 3089,
+  "clean_rows": 245650,
+  "clean_missing_cells": 0,
+  "target_min": 5.0,
+  "target_max": 423.8
+}

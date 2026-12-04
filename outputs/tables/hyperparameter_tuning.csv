@@ -1,0 +1,4 @@
+Model,Best parameters,Best CV RMSE
+Tuned Decision Tree,"{""model__max_depth"": 12, ""model__min_samples_leaf"": 5}",22.741095478626747
+Tuned Random Forest,"{""model__max_depth"": null, ""model__min_samples_leaf"": 3, ""model__n_estimators"": 60}",19.5919115147862
+Tuned Extra Trees,"{""model__max_depth"": null, ""model__min_samples_leaf"": 3, ""model__n_estimators"": 60}",19.629378477903757
