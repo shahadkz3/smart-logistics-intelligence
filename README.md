@@ -36,7 +36,7 @@ The executed results are stored in [`outputs/tables/model_evaluation.csv`](outpu
 
 ## Streamlit Community Cloud readiness
 
-The app uses relative paths, `requirements.txt`, cached loading and no secrets. The compressed saved joblib model is approximately 85 MB and is below GitHub's 100 MB per-file limit. Publication has intentionally not been performed. Keep `.venv/`, credentials and temporary model files excluded; the synthetic raw/processed data and compressed model are included so the application has its required local artifacts after cloning.
+The app uses relative paths, `requirements.txt`, cached loading and no secrets. The compressed saved joblib model is approximately 85 MB and is below GitHub's 100 MB per-file limit. The project is uploaded to the Shahad-owned GitHub repository; Streamlit Community Cloud publication remains intentionally pending. Keep `.venv/`, credentials and temporary model files excluded; the synthetic raw/processed data and compressed model are included so the application has its required local artifacts after cloning.
 
 ## AI coding assistance declaration
 
