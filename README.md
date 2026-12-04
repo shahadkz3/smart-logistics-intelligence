@@ -40,6 +40,11 @@ The app uses relative paths, `requirements.txt`, cached loading and no secrets. 
 
 The saved model was verified in the project environment with Python 3.13.16, scikit-learn 1.9.1 and joblib 1.6.0. The artifact does not store a standalone training-environment manifest, so these are the verified project runtime versions rather than metadata recovered from the pickle. Streamlit Community Cloud supports Python 3.13; select Python 3.13 in its advanced deployment settings so the pinned dependencies match the tested environment.
 
+## Public project links
+
+- Live application: <https://smart-logistics-intelligence.streamlit.app/>
+- GitHub repository: <https://github.com/shahadkz3/smart-logistics-intelligence>
+
 ## AI coding assistance declaration
 
 AI coding assistance supported scaffolding, code review, debugging suggestions and documentation structure. The student reviewed and executed the code, inspected the real outputs, and remains responsible for all technical decisions. In accordance with the CDS4003 policy, AI-generated prose must not be submitted as the student's individual written assessment; the individual report and reflection must be written independently and honestly.
